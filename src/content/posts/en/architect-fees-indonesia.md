@@ -71,7 +71,7 @@ A package with 3D images but no working drawings is cheaper, but often leads to 
 
 - Prepare a **total budget** and a list of room needs before meeting the architect.
 - Ask for a **written scope**, including revisions and drawing delivery dates.
-- Compare portfolios, not just prices.
+- Compare portfolios, not just prices — see examples of our work in the [Inland project gallery](/en/gallery/).
 - Where possible, use an **architect and contractor on one team** so the design stays realistic for the budget.
 
 ## Talk to Inland

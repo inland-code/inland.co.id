@@ -54,7 +54,7 @@ Tangga memakan luas yang cukup besar dan memengaruhi alur seluruh rumah. Letakka
 
 ## 4. Gaya minimalis yang tetap hangat
 
-Minimalis bukan berarti kosong. Garis tegas, palet warna netral, dan material alami seperti kayu atau roster memberi karakter tanpa ramai. Interiornya bisa dilanjutkan dengan panduan [desain interior rumah minimalis](/desain-interior-rumah-minimalis/).
+Minimalis bukan berarti kosong (lihat contohnya di [galeri proyek Inland](/galeri-inland/)). Garis tegas, palet warna netral, dan material alami seperti kayu atau roster memberi karakter tanpa ramai. Interiornya bisa dilanjutkan dengan panduan [desain interior rumah minimalis](/desain-interior-rumah-minimalis/).
 
 ## 5. Hal teknis yang sering terlupa
 

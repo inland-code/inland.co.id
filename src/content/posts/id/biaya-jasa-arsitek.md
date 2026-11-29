@@ -71,7 +71,7 @@ Paket yang hanya berisi gambar 3D tanpa gambar kerja memang lebih murah, tetapi 
 
 - Siapkan **anggaran total** dan daftar kebutuhan ruang sebelum bertemu arsitek.
 - Minta **lingkup kerja tertulis**, termasuk jumlah revisi dan jadwal penyerahan gambar.
-- Bandingkan portofolio, bukan hanya harga.
+- Bandingkan portofolio, bukan hanya harga — lihat contoh karya kami di [galeri proyek Inland](/galeri-inland/).
 - Bila memungkinkan, pakai **arsitek dan kontraktor dalam satu tim** agar desain realistis terhadap anggaran.
 
 ## Konsultasi dengan Inland

@@ -109,6 +109,29 @@
       ]
     },
     {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan tentang Renovasi Bangunan",
+      "items": [
+        {
+          "q": "Apa bedanya renovasi bangunan komersial dan renovasi rumah?",
+          "a": "Renovasi komersial biasanya melibatkan jadwal yang menyesuaikan operasional, standar keselamatan kerja yang lebih ketat, koordinasi dengan pengelola gedung, serta dokumen perizinan dan laporan yang lebih lengkap."
+        },
+        {
+          "q": "Apakah Inland menangani perkuatan struktur?",
+          "a": "Ya, perkuatan struktur dikerjakan berdasarkan pemeriksaan kondisi dan perhitungan oleh tenaga ahli, lalu dilaksanakan sesuai gambar kerja yang disetujui."
+        },
+        {
+          "q": "Apakah renovasi fasad gedung tinggi memerlukan perancah?",
+          "a": "Tidak selalu. Banyak pekerjaan fasad, sealant, dan pembersihan kaca dapat dikerjakan dengan rope access sehingga lebih cepat dan hemat dibanding perancah."
+        },
+        {
+          "q": "Bagaimana dengan izin renovasi bangunan?",
+          "a": "Perubahan struktur, fungsi, luas, atau fasad umumnya memerlukan PBG dan dokumen teknis. Kebutuhan izin diperiksa sejak tahap perencanaan."
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Konsultasi Renovasi Bangunan Gratis",
       "text": "Ceritakan rencana Anda dan dapatkan survei serta estimasi biaya renovasi bangunan dari tim Inland.",
@@ -118,5 +141,7 @@
       },
       "tone": "light"
     }
-  ]
+  ],
+  "relatedPosts": ["tahapan-renovasi-rumah", "jadwal-perawatan-gedung", "penyebab-kaca-gedung-bocor", "cara-memilih-kontraktor-rumah"],
+  "updatedAt": "2026-11-29"
 }

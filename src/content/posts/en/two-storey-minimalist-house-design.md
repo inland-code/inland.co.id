@@ -54,7 +54,7 @@ Stairs take up significant space and affect circulation through the whole house.
 
 ## 4. Minimalist but warm
 
-Minimalist does not mean empty. Clean lines, a neutral palette, and natural materials such as wood or breeze blocks add character without clutter. Continue inside with [minimalist home interior design](/en/minimalist-home-interior-design/).
+Minimalist does not mean empty (see examples in the [Inland project gallery](/en/gallery/)). Clean lines, a neutral palette, and natural materials such as wood or breeze blocks add character without clutter. Continue inside with [minimalist home interior design](/en/minimalist-home-interior-design/).
 
 ## 5. Often-forgotten technical details
 

@@ -21,6 +21,26 @@ export function organizationSchema() {
     email: site.email,
     telephone: site.phoneE164,
     slogan: 'Architect, Build And Maintenance',
+    description:
+      'Inland adalah perusahaan jasa arsitek, kontraktor bangun & renovasi rumah, serta perawatan gedung (pembersihan kaca, sealant, rope access) di Jabodetabek.',
+    knowsAbout: [
+      'Jasa arsitek',
+      'Desain interior',
+      'Pembangunan rumah',
+      'Renovasi rumah',
+      'Pembersihan kaca gedung',
+      'Sealant kaca gedung',
+      'Rope access',
+      'Perawatan gedung',
+    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: site.phoneE164,
+      email: site.email,
+      contactType: 'customer service',
+      areaServed: 'ID',
+      availableLanguage: ['id', 'en'],
+    },
     // Brand pelatihan & jasa rope access dalam grup Inland.
     subOrganization: {
       '@type': 'EducationalOrganization',
