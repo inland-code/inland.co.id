@@ -211,3 +211,15 @@ Status: **LIVE di https://inland.co.id** (Fase 9 selesai) · Terakhir diperbarui
 - ✅ 5 artikel baru (ID & EN, total 19 per bahasa) memakai foto proyek yang ada: biaya jasa arsitek (acuan tabel IAI,
   kisaran pasar) · tahapan renovasi rumah · atap rumah bocor · desain rumah 2 lantai minimalis · jadwal perawatan gedung
   (Permen PU 24/PRT/M/2008). Tautan "Baca juga" ditambahkan ke 3 artikel lama (ID & EN).
+
+## Audit SEO & GEO/AI (2026-11-29)
+
+- Sudah baik: robots.txt mengizinkan crawler AI, `llms.txt` + `llms-full.txt` + versi `.md`, canonical & hreflang, meta robots
+  `max-snippet:-1`, OG/Twitter, JSON-LD (GeneralContractor, Service, FAQPage, BlogPosting + citation, Breadcrumb), sitemap,
+  IndexNow, semua gambar punya alt & dimensi.
+- ✅ Ditambahkan: organisasi `description`, `knowsAbout`, `contactPoint`; BlogPosting `isPartOf`, `articleSection`, `wordCount`;
+  `x-default` untuk 20 halaman yang hanya berbahasa Indonesia (renovasi per kota/jenis); bagian **Fakta singkat** + media sosial
+  di `llms.txt`; FAQ + artikel terkait di `/jasa-renovasi/` dan `/jasa-renovasi-bangunan/` (sebelumnya konten tipis);
+  tautan kontekstual ke galeri dari 2 artikel (ID & EN).
+- ⏳ Pemilik: cek Cloudflare → Security → Bots (**Block AI bots** nonaktif), daftarkan di **Bing Webmaster Tools**,
+  dan lengkapi **Google Business Profile**.

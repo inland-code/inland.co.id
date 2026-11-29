@@ -109,6 +109,33 @@
       ]
     },
     {
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "title": "Pertanyaan tentang Jasa Renovasi",
+      "items": [
+        {
+          "q": "Bangunan apa saja yang bisa direnovasi Inland?",
+          "a": "Rumah tinggal, kantor, ruko, apartemen, dan bangunan komersial di Jabodetabek, mulai dari renovasi ringan seperti pengecatan dan lantai sampai renovasi total atau penambahan lantai."
+        },
+        {
+          "q": "Bagaimana cara menghitung biaya renovasi?",
+          "a": "Biaya dihitung dari volume setiap pekerjaan dikali harga satuan material dan upah, lalu dirinci dalam RAB setelah survei lokasi. Gambaran harga pasar per meter tersedia di artikel biaya renovasi rumah per meter."
+        },
+        {
+          "q": "Apakah renovasi perlu izin PBG?",
+          "a": "Renovasi yang mengubah struktur, menambah luas atau lantai, atau mengubah fasad umumnya memerlukan PBG. Pekerjaan kosmetik biasanya tidak. Tim kami membantu memeriksa kebutuhan izinnya."
+        },
+        {
+          "q": "Apakah bisa renovasi sambil rumah atau kantor tetap dipakai?",
+          "a": "Bisa untuk banyak jenis pekerjaan. Jadwal dan area kerja diatur bertahap agar aktivitas tetap berjalan, dengan pengamanan area dan kebersihan harian."
+        },
+        {
+          "q": "Berapa lama proses renovasi?",
+          "a": "Tergantung luas dan jenis pekerjaan: renovasi ringan bisa beberapa minggu, renovasi total atau penambahan lantai bisa beberapa bulan. Jadwal rinci disusun setelah survei."
+        }
+      ]
+    },
+    {
       "type": "cta",
       "title": "Konsultasi Jasa Renovasi Gratis",
       "text": "Ceritakan rencana Anda dan dapatkan survei serta estimasi biaya jasa renovasi dari tim Inland.",
@@ -118,5 +145,7 @@
       },
       "tone": "light"
     }
-  ]
+  ],
+  "relatedPosts": ["tahapan-renovasi-rumah", "biaya-renovasi-rumah-per-meter", "cara-memilih-kontraktor-rumah", "atap-rumah-bocor"],
+  "updatedAt": "2026-11-29"
 }
