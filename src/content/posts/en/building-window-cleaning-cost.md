@@ -95,4 +95,4 @@ Before comparing prices, make sure the scope of work is the same:
 
 Inland provides [building glass cleaning](/en/building-glass-cleaning-services/) using [rope access](/en/rope-access-services/) for offices, apartments, hotels, and commercial buildings across Greater Jakarta. [Contact us](/en/contact/) for a survey and quote.
 
-**Read also:** [What is rope access: how it works and safety standards](/en/what-is-rope-access/) · [Why building glass leaks](/en/why-building-glass-leaks/) · Related service: [building maintenance](/en/building-maintenance-services/).
+**Read also:** [What is rope access: how it works and safety standards](/en/what-is-rope-access/) · [Why building glass leaks](/en/why-building-glass-leaks/) · Related service: [building maintenance](/en/building-maintenance-services/). · [building maintenance schedule](/en/building-maintenance-schedule/)
