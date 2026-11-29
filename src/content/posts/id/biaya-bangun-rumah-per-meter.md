@@ -112,4 +112,4 @@ Inland menyediakan [jasa pembangunan rumah](/jasa-pembangunan-rumah/) dari nol h
 
 Inland melayani pembangunan dan [renovasi rumah](/jasa-renovasi-rumah/) di [Jakarta](/jasa-renovasi-rumah-jakarta/), [Depok](/jasa-renovasi-rumah-depok/), [Bekasi](/jasa-renovasi-rumah-bekasi/), [Bogor](/jasa-renovasi-rumah-bogor/), [Tangerang](/jasa-renovasi-rumah-tangerang/), [Tangerang Selatan](/jasa-renovasi-rumah-tangerang-selatan/), dan [BSD](/jasa-renovasi-rumah-bsd/).
 
-**Baca juga:** [Biaya renovasi rumah per meter](/biaya-renovasi-rumah-per-meter/) · [Desain rumah tropis modern](/rumah-tropis-modern/) · [Syarat dan alur PBG](/pbg-pengganti-imb/)
+**Baca juga:** [Biaya renovasi rumah per meter](/biaya-renovasi-rumah-per-meter/) · [Desain rumah tropis modern](/rumah-tropis-modern/) · [Syarat dan alur PBG](/pbg-pengganti-imb/) · [biaya jasa arsitek](/biaya-jasa-arsitek/) · [desain rumah 2 lantai minimalis](/desain-rumah-2-lantai-minimalis/)

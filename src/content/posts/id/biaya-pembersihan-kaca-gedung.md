@@ -95,4 +95,4 @@ Sebelum membandingkan harga, pastikan lingkup pekerjaan yang ditawarkan sama:
 
 Inland menyediakan [jasa pembersihan kaca gedung](/jasa-pembersihan-kaca-gedung/) dengan [metode akses tali](/jasa-pembersihan-kaca-gedung-dengan-metode-akses-tali-rope-access/) untuk perkantoran, apartemen, hotel, dan gedung komersial di Jabodetabek. [Hubungi kami](/kontak-inland/) untuk survei dan penawaran harga.
 
-**Baca juga:** [Rope access adalah: cara kerja & standar K3](/rope-access-adalah/) · [Penyebab kaca gedung bocor](/penyebab-kaca-gedung-bocor/) · Layanan terkait: [jasa rope access](/jasa-rope-access/) dan [perawatan gedung](/jasa-perawatan-gedung/).
+**Baca juga:** [Rope access adalah: cara kerja & standar K3](/rope-access-adalah/) · [Penyebab kaca gedung bocor](/penyebab-kaca-gedung-bocor/) · Layanan terkait: [jasa rope access](/jasa-rope-access/) dan [perawatan gedung](/jasa-perawatan-gedung/). · [jadwal perawatan gedung](/jadwal-perawatan-gedung/)

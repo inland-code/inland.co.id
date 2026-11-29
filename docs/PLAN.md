@@ -205,3 +205,9 @@ Status: **LIVE di https://inland.co.id** (Fase 9 selesai) · Terakhir diperbarui
   Kiriman pertama berisi semua URL. Tabel dibuat otomatis oleh Worker (`migrations/0002_indexnow.sql` untuk catatan).
 - Google tidak memakai IndexNow; Google tetap membaca `sitemap_index.xml`.
 - Cek hasil: Cloudflare → Workers → inland-co-id → **Logs** (cari `[indexnow]`), atau Bing Webmaster Tools → IndexNow.
+
+## Artikel tambahan (2026-11-29)
+
+- ✅ 5 artikel baru (ID & EN, total 19 per bahasa) memakai foto proyek yang ada: biaya jasa arsitek (acuan tabel IAI,
+  kisaran pasar) · tahapan renovasi rumah · atap rumah bocor · desain rumah 2 lantai minimalis · jadwal perawatan gedung
+  (Permen PU 24/PRT/M/2008). Tautan "Baca juga" ditambahkan ke 3 artikel lama (ID & EN).

@@ -110,4 +110,4 @@ Other considerations:
 
 Inland provides [house construction services](/en/house-construction-services/) from bare land to move-in ready, including [house design](/en/house-design-services/) and a detailed cost estimate. We build and [renovate homes](/en/house-renovation-services/) across Greater Jakarta—Jakarta, Depok, Bekasi, Bogor, Tangerang, South Tangerang, and BSD. [Discuss your plans with us](/en/contact/) and get an estimate based on your design and location.
 
-**Read also:** [House renovation cost per square meter](/en/house-renovation-cost-per-square-meter/) · [Modern tropical house design](/en/modern-tropical-house-design/) · [PBG requirements and process](/en/pbg-building-approval-indonesia/)
+**Read also:** [House renovation cost per square meter](/en/house-renovation-cost-per-square-meter/) · [Modern tropical house design](/en/modern-tropical-house-design/) · [PBG requirements and process](/en/pbg-building-approval-indonesia/) · [architect fees in Indonesia](/en/architect-fees-indonesia/) · [two-storey minimalist house design](/en/two-storey-minimalist-house-design/)

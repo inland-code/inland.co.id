@@ -112,4 +112,4 @@ This has the highest cost per m² because it involves assessing the existing str
 
 Inland's [house renovation team](/en/house-renovation-services/) surveys your home, prepares a transparent itemised cost estimate, and handles interior and facade renovation, extra rooms, and structural repairs across Greater Jakarta—including Jakarta, Depok, Bekasi, Bogor, Tangerang, South Tangerang, and BSD. [Contact us](/en/contact/) for a free consultation and site survey.
 
-**Read also:** [How to prepare a house construction budget (RAB)](/en/house-construction-budget-rab/) · [How to choose a home contractor](/en/how-to-choose-a-home-contractor/) · [Does a renovation need a PBG?](/en/pbg-building-approval-indonesia/)
+**Read also:** [How to prepare a house construction budget (RAB)](/en/house-construction-budget-rab/) · [How to choose a home contractor](/en/how-to-choose-a-home-contractor/) · [Does a renovation need a PBG?](/en/pbg-building-approval-indonesia/) · [house renovation steps](/en/house-renovation-steps/) · [leaking roof causes and fixes](/en/leaking-roof-causes-fixes/)
