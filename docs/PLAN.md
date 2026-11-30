@@ -223,3 +223,8 @@ Status: **LIVE di https://inland.co.id** (Fase 9 selesai) · Terakhir diperbarui
   tautan kontekstual ke galeri dari 2 artikel (ID & EN).
 - ⏳ Pemilik: cek Cloudflare → Security → Bots (**Block AI bots** nonaktif), daftarkan di **Bing Webmaster Tools**,
   dan lengkapi **Google Business Profile**.
+
+## Artikel tambahan (2026-11-30)
+
+- ✅ 5 artikel baru (ID & EN, total 24 per bahasa) memakai foto yang ada: dinding rumah lembap · renovasi dapur ·
+  jenis pondasi rumah · memilih genteng rumah · pengecatan fasad gedung. Tautan "Baca juga" di 4 artikel lama (ID & EN).

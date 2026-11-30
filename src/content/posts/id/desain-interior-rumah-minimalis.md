@@ -94,4 +94,4 @@ Gunakan kaca partisi shower alih-alih tirai, keramik ukuran besar agar nat lebih
 
 Tim [jasa desain interior](/jasa-desain-interior/) Inland membantu dari konsultasi, desain konseptual, visualisasi 3D, hingga pengawasan pelaksanaan. Ingin sekaligus merancang bangunannya? Lihat juga [jasa desain rumah](/jasa-desain-rumah/) dan inspirasi [rumah tropis modern](/rumah-tropis-modern/). [Hubungi kami](/kontak-inland/) untuk konsultasi.
 
-**Baca juga:** [Rumah tropis modern](/rumah-tropis-modern/) · [Biaya renovasi rumah per meter](/biaya-renovasi-rumah-per-meter/) · Layanan terkait: [renovasi kamar](/jasa-renovasi-kamar/), [renovasi apartemen](/jasa-renovasi-apartemen/), dan [jasa arsitek](/jasa-arsitek/).
+**Baca juga:** [Rumah tropis modern](/rumah-tropis-modern/) · [Biaya renovasi rumah per meter](/biaya-renovasi-rumah-per-meter/) · Layanan terkait: [renovasi kamar](/jasa-renovasi-kamar/), [renovasi apartemen](/jasa-renovasi-apartemen/), dan [jasa arsitek](/jasa-arsitek/). · [renovasi dapur](/renovasi-dapur/)

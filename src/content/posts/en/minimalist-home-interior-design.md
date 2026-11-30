@@ -96,4 +96,4 @@ Good daylight and ventilation are not just about looks: Indonesia's housing heal
 
 Inland's [interior design team](/en/interior-design-services/) helps from consultation and concept design to 3D visualisation and supervising the build. Want to design the house itself too? See our [house design services](/en/house-design-services/) and ideas for a [modern tropical house](/en/modern-tropical-house-design/). [Contact us](/en/contact/) for a consultation.
 
-**Read also:** [Modern tropical house design](/en/modern-tropical-house-design/) · [House renovation cost per square meter](/en/house-renovation-cost-per-square-meter/) · Related services: [house renovation](/en/house-renovation-services/) and [architects](/en/architect-services/).
+**Read also:** [Modern tropical house design](/en/modern-tropical-house-design/) · [House renovation cost per square meter](/en/house-renovation-cost-per-square-meter/) · Related services: [house renovation](/en/house-renovation-services/) and [architects](/en/architect-services/). · [kitchen renovation guide](/en/kitchen-renovation-guide/)
