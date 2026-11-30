@@ -70,3 +70,5 @@ Naik ke atap licin saat musim hujan berisiko jatuh. Gunakan tangga yang kokoh, j
 ## Perbaikan bersama Inland
 
 Inland menangani perbaikan atap sebagai bagian dari [renovasi rumah](/jasa-renovasi-rumah/), serta [perawatan gedung](/jasa-perawatan-gedung/) untuk bangunan bertingkat. Untuk kebocoran pada kaca gedung, baca [penyebab kaca gedung bocor](/penyebab-kaca-gedung-bocor/). [Hubungi kami](/kontak-inland/) untuk survei.
+
+**Baca juga:** [memilih genteng rumah](/memilih-genteng-rumah/) · [dinding rumah lembap](/dinding-rumah-lembap/)

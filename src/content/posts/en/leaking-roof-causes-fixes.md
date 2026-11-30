@@ -70,3 +70,5 @@ Climbing onto a slippery roof in the rainy season risks a fall. Use a sturdy lad
 ## Repairs with Inland
 
 Inland handles roof repairs as part of [house renovation](/en/house-renovation-services/), and [building maintenance](/en/building-maintenance-services/) for multi-storey buildings. For leaks in building glass, read [why building glass leaks](/en/why-building-glass-leaks/). [Contact us](/en/contact/) for a survey.
+
+**Read also:** [choosing roof tiles](/en/choosing-roof-tiles/) · [damp walls causes and fixes](/en/damp-walls-causes-fixes/)

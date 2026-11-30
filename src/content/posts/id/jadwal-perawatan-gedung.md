@@ -67,3 +67,5 @@ Untuk pekerjaan di ketinggian, pastikan vendor memakai teknisi bersertifikat Kem
 ## Perawatan bersama Inland
 
 Inland menyediakan [jasa perawatan gedung](/jasa-perawatan-gedung/), [pembersihan kaca gedung](/jasa-pembersihan-kaca-gedung/), dan [sealant kaca gedung](/jasa-sealant-kaca-gedung-jakarta-profesional/) di Jabodetabek. [Hubungi kami](/kontak-inland/) untuk menyusun jadwal perawatan gedung Anda.
+
+**Baca juga:** [pengecatan fasad gedung](/pengecatan-fasad-gedung/)

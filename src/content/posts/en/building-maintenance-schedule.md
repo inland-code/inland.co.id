@@ -67,3 +67,5 @@ For work at height, make sure contractors use Kemnaker-certified technicians. Th
 ## Maintenance with Inland
 
 Inland provides [building maintenance](/en/building-maintenance-services/), [building glass cleaning](/en/building-glass-cleaning-services/), and [building glass sealant](/en/building-glass-sealant-jakarta/) services in Greater Jakarta. [Contact us](/en/contact/) to plan your building's maintenance schedule.
+
+**Read also:** [building facade painting](/en/building-facade-painting/)
