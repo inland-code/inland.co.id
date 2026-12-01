@@ -228,3 +228,8 @@ Status: **LIVE di https://inland.co.id** (Fase 9 selesai) · Terakhir diperbarui
 
 - ✅ 5 artikel baru (ID & EN, total 24 per bahasa) memakai foto yang ada: dinding rumah lembap · renovasi dapur ·
   jenis pondasi rumah · memilih genteng rumah · pengecatan fasad gedung. Tautan "Baca juga" di 4 artikel lama (ID & EN).
+
+## Artikel tambahan (2026-12-01)
+
+- ✅ 5 artikel baru (ID & EN, total 29 per bahasa): jenis plafon rumah · kamar mandi bocor merembes · renovasi rumah
+  subsidi tipe 36 · perawatan fasad ACP (menautkan ke RAC) · waterproofing dak beton (faktor biaya, tanpa angka harga).

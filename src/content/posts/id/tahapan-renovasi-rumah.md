@@ -74,3 +74,5 @@ Periksa bersama kontraktor: fungsi listrik dan air, kerapian finishing, dan kebo
 ## Renovasi bersama Inland
 
 Inland menangani [renovasi rumah](/jasa-renovasi-rumah/) dari survei, desain, RAB, hingga pelaksanaan di Jabodetabek. Sebelum memilih pelaksana, baca juga [cara memilih kontraktor rumah](/cara-memilih-kontraktor-rumah/). [Konsultasikan rencana Anda](/kontak-inland/) — survei dan penawaran tanpa biaya.
+
+**Baca juga:** [renovasi rumah subsidi tipe 36](/renovasi-rumah-subsidi/)

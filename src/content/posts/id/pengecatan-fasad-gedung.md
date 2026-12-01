@@ -69,3 +69,5 @@ Pedoman pemeliharaan bangunan gedung (Permen PU 24/PRT/M/2008) mengarahkan penge
 ## Bersama Inland
 
 Inland menyediakan [jasa perawatan gedung](/jasa-perawatan-gedung/), termasuk pengecatan fasad dengan rope access di Jabodetabek. [Hubungi kami](/kontak-inland/) untuk survei kondisi fasad.
+
+**Baca juga:** [perawatan fasad ACP](/perawatan-fasad-acp/)

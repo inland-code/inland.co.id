@@ -69,3 +69,5 @@ Mengecat ulang tanpa menangani sumbernya hanya membuat masalah muncul lagi dalam
 ## Kapan perlu bantuan profesional
 
 Bila noda meluas cepat, plester rontok di banyak titik, atau sumber air tidak ditemukan, sebaiknya periksakan secara menyeluruh. Perbaikan dinding lembap sering menjadi bagian dari [renovasi rumah](/jasa-renovasi-rumah/) — urutan kerjanya ada di [tahapan renovasi rumah](/tahapan-renovasi-rumah/). Untuk gedung, lihat [jasa perawatan gedung](/jasa-perawatan-gedung/). [Hubungi kami](/kontak-inland/) untuk survei.
+
+**Baca juga:** [kamar mandi bocor merembes](/kamar-mandi-bocor-rembes/)
