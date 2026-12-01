@@ -74,3 +74,5 @@ Walk through with the contractor: electrical and water function, finish quality,
 ## Renovate with Inland
 
 Inland handles [house renovation](/en/house-renovation-services/) from survey, design, and budget through to construction in Greater Jakarta. Before choosing a builder, read [how to choose a home contractor](/en/how-to-choose-a-home-contractor/). [Discuss your plans](/en/contact/) — survey and quotation free of charge.
+
+**Read also:** [subsidized house renovation](/en/subsidized-house-renovation/)

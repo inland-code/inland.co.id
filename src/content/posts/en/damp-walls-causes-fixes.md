@@ -69,3 +69,5 @@ Repainting without dealing with the source only brings the problem back within m
 ## When to call a professional
 
 If stains spread quickly, plaster falls off in many places, or the source can't be found, have the house checked properly. Damp repair is often part of a [house renovation](/en/house-renovation-services/) — the order of works is in [house renovation steps](/en/house-renovation-steps/). For buildings, see [building maintenance](/en/building-maintenance-services/). [Contact us](/en/contact/) for a survey.
+
+**Read also:** [bathroom leaking into the ceiling below](/en/bathroom-leak-seeping-below/)
