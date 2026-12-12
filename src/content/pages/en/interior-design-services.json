@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -162,7 +162,7 @@
       "title": "Start an Interior Design Discussion",
       "text": "Send the floor plan or room dimensions, photos of the current space, style references, and a budget range. The Inland team will help discuss your interior design needs.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

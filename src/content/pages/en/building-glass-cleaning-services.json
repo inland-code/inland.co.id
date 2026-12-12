@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -135,7 +135,7 @@
       "title": "Send Your Building Details for an Initial Review",
       "text": "The Inland team will discuss possible work methods and the technical information needed.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

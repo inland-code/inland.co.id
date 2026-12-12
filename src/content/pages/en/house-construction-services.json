@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -107,7 +107,7 @@
       "title": "Plan Your Build with Clear Data",
       "text": "Contact Inland and send your land size and building needs.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -291,7 +291,7 @@
       "title": "Tell Us About Your Project",
       "text": "Send the location, photos of the building, approximate area, and type of work on WhatsApp so the first consultation is focused.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

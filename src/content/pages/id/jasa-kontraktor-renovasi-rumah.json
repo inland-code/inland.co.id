@@ -21,7 +21,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -127,7 +127,7 @@
       "title": "Jadwalkan Konsultasi Renovasi",
       "text": "Kirim foto area renovasi, alamat proyek, luas area, dan daftar masalah yang ingin diperbaiki. Jadwalkan konsultasi awal bersama Inland.",
       "button": {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp"
       },
       "tone": "light"

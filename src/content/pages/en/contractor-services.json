@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -119,7 +119,7 @@
       "title": "Discuss Your Construction Project",
       "text": "Send the location, photos of the building, plans if available, and your goals. Inland will help discuss the survey and project scope.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

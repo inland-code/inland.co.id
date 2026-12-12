@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -132,7 +132,7 @@
       "title": "Not Sure Which Service You Need?",
       "text": "Send photos, the location, and a short description of the building’s condition. The Inland team will help identify the right first step.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

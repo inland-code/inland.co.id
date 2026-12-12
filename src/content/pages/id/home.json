@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -291,7 +291,7 @@
       "title": "Ceritakan Kebutuhan Proyek Anda",
       "text": "Kirim lokasi, foto kondisi bangunan, perkiraan luas, dan jenis pekerjaan melalui WhatsApp agar konsultasi awal lebih terarah.",
       "button": {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp"
       },
       "tone": "light"
