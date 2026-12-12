@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -126,7 +126,7 @@
       "title": "Find the Right Service",
       "text": "Want to know which service fits your property? Contact Inland with a short description of your project to start the conversation.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

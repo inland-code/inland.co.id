@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -120,7 +120,7 @@
       "title": "Bahas Proyek Konstruksi Anda",
       "text": "Kirim lokasi, foto kondisi bangunan, gambar rencana bila tersedia, dan target pekerjaan. Inland akan membantu membahas kebutuhan survei serta lingkup proyek.",
       "button": {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp"
       },
       "tone": "light"

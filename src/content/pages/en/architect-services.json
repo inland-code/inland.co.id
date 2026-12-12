@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -123,7 +123,7 @@
       "title": "Plan Your Building with Inland",
       "text": "Send the land size, location, space requirements, and design references to start the consultation.",
       "button": {
-        "label": "Discuss Your Project",
+        "label": "Free Consultation",
         "href": "#whatsapp"
       },
       "tone": "light"

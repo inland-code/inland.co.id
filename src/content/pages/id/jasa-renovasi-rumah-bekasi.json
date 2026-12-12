@@ -21,7 +21,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -180,7 +180,7 @@
     },
     {
       "type": "cta",
-      "title": "Konsultasi Renovasi Rumah di Bekasi",
+      "title": "Konsultasi Renovasi Rumah di Bekasi Gratis",
       "text": "Ceritakan rencana Anda dan dapatkan survei serta estimasi biaya renovasi rumah di bekasi dari tim Inland.",
       "button": {
         "label": "Konsultasi Sekarang",

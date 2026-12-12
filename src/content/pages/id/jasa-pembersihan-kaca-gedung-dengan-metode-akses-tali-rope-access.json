@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -135,7 +135,7 @@
       "title": "Kirim Detail Gedung untuk Peninjauan Awal",
       "text": "Tim Inland akan membahas kemungkinan metode kerja dan informasi teknis yang diperlukan.",
       "button": {
-        "label": "Konsultasikan Proyek Anda",
+        "label": "Konsultasi Gratis",
         "href": "#whatsapp"
       },
       "tone": "light"
