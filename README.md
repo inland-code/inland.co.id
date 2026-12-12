@@ -4,6 +4,9 @@ Situs resmi **Inland — Jasa Arsitek, Kontraktor & Perawatan Gedung**: Astro (s
 dengan dashboard pemilik di `/admin`. Rencana & status: [`docs/PLAN.md`](docs/PLAN.md) ·
 Dashboard: [`docs/DASHBOARD.md`](docs/DASHBOARD.md).
 
+> **Developer/engineer baru?** Mulai dari [`docs/DEVELOPER.md`](docs/DEVELOPER.md): aturan wajib, arsitektur,
+> model konten, alur kerja, dan masalah umum untuk ketiga situs grup Inland.
+
 ## Perintah
 
 ```bash
