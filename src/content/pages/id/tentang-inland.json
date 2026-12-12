@@ -4,12 +4,12 @@
   "template": "about",
   "slugVerified": true,
   "seo": {
-    "title": "Tentang Inland - Arsitek, Kontraktor & Maintenance",
-    "description": "Kenali Inland: perusahaan arsitektur, konstruksi, dan maintenance dengan visi, misi, dan nilai integritas, kualitas, serta keberlanjutan."
+    "title": "Tentang Inland | Arsitektur, Konstruksi & Maintenance",
+    "description": "Kenali Inland, penyedia layanan arsitektur, konstruksi, dan maintenance gedung. Pelajari fokus layanan, cara kerja, serta brand dalam grup Inland."
   },
   "hero": {
     "title": "Tentang Inland",
-    "body": "Inland adalah perusahaan yang bergerak di bidang arsitektur, konstruksi, dan maintenance, berkomitmen untuk memberikan solusi terbaik dalam setiap aspek pembangunan. Kami melayani kebutuhan individu dan bisnis dengan pendekatan profesional dan berorientasi pada kualitas.",
+    "body": "Inland bergerak di bidang arsitektur, konstruksi, dan maintenance gedung. Kami membantu kebutuhan proyek hunian maupun komersial melalui layanan perencanaan, pembangunan, renovasi, dan perawatan bangunan.",
     "image": "about/hero-rumah-klasik.jpg",
     "imageAlt": "Fasad rumah bergaya klasik modern rancangan Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Hubungi Kami",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -30,72 +30,32 @@
       "type": "value-cards",
       "items": [
         {
-          "title": "Visi",
-          "text": "Menjadi pemimpin di industri arsitektur, konstruksi, dan maintenance dengan memberikan hasil yang melebihi ekspektasi klien."
+          "title": "Apa yang Kami Kerjakan",
+          "text": "Layanan Inland mencakup jasa arsitek dan desain interior, pembangunan serta renovasi, hingga perawatan gedung dan pekerjaan fasad. Setiap pekerjaan dimulai dengan memahami fungsi bangunan, kondisi lokasi, target klien, dan lingkup yang dibutuhkan.",
+          "bullets": []
         },
         {
-          "title": "Misi",
+          "title": "Prinsip Kerja",
           "bullets": [
             {
-              "title": "Inovasi Desain",
-              "text": "Menghadirkan desain arsitektur yang modern, kreatif, dan fungsional untuk hunian dan bisnis."
+              "title": "Transparansi",
+              "text": "Lingkup pekerjaan, spesifikasi, dan biaya dibahas sebelum pekerjaan disepakati."
             },
             {
-              "title": "Konstruksi Berkualitas",
-              "text": "Menyelesaikan proyek konstruksi dengan standar tertinggi dalam hal keamanan, kenyamanan, dan estetika."
+              "title": "Ketelitian",
+              "text": "Detail desain, material, metode kerja, dan kondisi lapangan diperhatikan sesuai jenis proyek."
             },
             {
-              "title": "Layanan Maintenance Terpercaya",
-              "text": "Menyediakan layanan perawatan gedung yang efisien dan handal, menjaga tampilan dan fungsi bangunan tetap optimal."
-            }
-          ]
-        },
-        {
-          "title": "Value",
-          "bullets": [
-            {
-              "title": "Integritas",
-              "text": "Kami selalu menjaga kepercayaan klien dengan memberikan pelayanan yang jujur dan transparan."
-            },
-            {
-              "title": "Kualitas",
-              "text": "Komitmen kami adalah memberikan hasil berkualitas tinggi dalam setiap proyek yang kami kerjakan."
+              "title": "Kolaborasi",
+              "text": "Keputusan penting dibahas bersama klien dan pihak terkait."
             },
             {
               "title": "Keberlanjutan",
-              "text": "Kami memastikan setiap desain dan pembangunan memperhatikan aspek keberlanjutan lingkungan."
+              "text": "Pilihan desain dan pelaksanaan mempertimbangkan fungsi, ketahanan, serta efisiensi penggunaan bangunan."
             }
           ]
         }
       ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Mengapa Inland?",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "about/interior-ruang-makan.jpg",
-      "imageAlt": "Interior ruang makan modern dengan tangga hasil desain Inland",
-      "numbered": false,
-      "items": [
-        {
-          "title": "Pengalaman Luas",
-          "text": "Dengan pengalaman bertahun-tahun, kami telah menangani berbagai proyek mulai dari rumah pribadi hingga gedung komersial."
-        },
-        {
-          "title": "Tim Profesional",
-          "text": "Arsitek, kontraktor, dan teknisi kami terlatih dan berpengalaman, termasuk teknisi rope access bersertifikat untuk pekerjaan di ketinggian."
-        },
-        {
-          "title": "Pendekatan Kustom",
-          "text": "Setiap proyek dirancang khusus sesuai kebutuhan, gaya, dan anggaran Anda, bukan solusi seragam untuk semua."
-        },
-        {
-          "title": "Teknologi Terkini",
-          "text": "Kami memanfaatkan visualisasi 3D, material modern, dan peralatan terbaru agar hasil lebih presisi dan efisien."
-        }
-      ],
-      "eyebrow": "Keunggulan"
     },
     {
       "type": "stats",
@@ -144,7 +104,7 @@
     {
       "type": "cta",
       "title": "Teknisi Bersertifikat & Pelatihan Kemnaker",
-      "text": "Butuh pelatihan TKPK/TKBT bersertifikat Kemnaker RI untuk tim Anda, standby rescue, atau tambahan teknisi akses tali? Hubungi Rope Access Center (RAC), brand pelatihan dan jasa rope access dari grup Inland.",
+      "text": "Rope Access Center (RAC) menyediakan pelatihan dan layanan kerja di ketinggian menggunakan metode akses tali, termasuk pelatihan TKPK/TKBT bersertifikat Kemnaker RI.",
       "button": {
         "label": "Kunjungi Rope Access Center",
         "href": "https://ropeaccesscenter.id/pelatihan/"
@@ -154,7 +114,7 @@
     {
       "type": "cta",
       "title": "Kanopi Kaca Rangka Hollow",
-      "text": "Butuh kanopi kaca untuk teras, carport, ruko, atau gedung? Kanopikaca, brand spesialis kanopi kaca rangka besi hollow dari grup Inland, mengerjakan fabrikasi di workshop sendiri sampai pemasangan.",
+      "text": "Kanopikaca berfokus pada pembuatan dan pemasangan kanopi kaca rangka hollow untuk rumah, carport, ruko, dan gedung.",
       "button": {
         "label": "Kunjungi Kanopikaca",
         "href": "https://kanopikaca.id/"
@@ -163,10 +123,10 @@
     },
     {
       "type": "cta",
-      "title": "Mulai Konsultasi Sekarang",
-      "text": "Siap memulai proyek Anda? Klik tombol di bawah ini untuk berkonsultasi langsung dengan tim kami dan dapatkan solusi yang Anda butuhkan.",
+      "title": "Cari Layanan yang Sesuai",
+      "text": "Ingin mengetahui layanan yang sesuai dengan kebutuhan properti Anda? Hubungi Inland dan sertakan gambaran singkat proyek untuk memulai diskusi.",
       "button": {
-        "label": "Konsultasi Gratis",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"

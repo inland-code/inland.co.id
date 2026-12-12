@@ -4,8 +4,8 @@ slug: arsitektur-sejarah-elemen-dan-peranannya-dalam-perkembangan-peradaban-manu
 slugVerified: true
 title: "Arsitektur: Sejarah, Elemen, dan Peranannya dalam Perkembangan Peradaban Manusia"
 seo:
-  title: "Arsitektur: Sejarah, Elemen & Peran bagi Peradaban"
-  description: Sejarah arsitektur dari peradaban kuno hingga modern, elemen dasarnya seperti ruang, bentuk, struktur, material, dan cahaya, serta fungsinya.
+  title: "Sejarah Arsitektur: Perkembangan, Elemen & Fungsinya"
+  description: "Pelajari sejarah arsitektur dan elemen dasarnya: ruang, bentuk, struktur, material, cahaya, serta hubungan bangunan dengan masyarakat."
 excerpt: Sejarah arsitektur dari masa ke masa, elemen dasarnya, serta fungsi fisik, psikologis, dan sosialnya bagi manusia.
 category: arsitektur
 image: articles/arsitektur-sejarah.jpg

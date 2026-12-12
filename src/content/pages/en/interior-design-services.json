@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Interior Design Services for Homes, Offices & Commercial",
-    "description": "Inland interior design: consultation, concept design, 3D visualisation, furniture procurement and project supervision."
+    "title": "Interior Design for Homes, Apartments & Offices | Inland",
+    "description": "Inland interior design for homes, apartments, offices, and commercial spaces. From concept, layout, and 3D visualisation to support during execution."
   },
   "hero": {
-    "title": "Interior Design Services by Inland",
-    "body": "Inland provides interior design services that combine beauty and function to create comfortable spaces that reflect your character. We believe good design is not only about aesthetics but also how a space supports daily activities, at home or at work.",
+    "title": "Interior Design for Homes and Commercial Spaces",
+    "body": "A comfortable space starts with the right layout. Inland designs interiors around how people use the space, its character, storage needs, lighting, materials, and budget.",
     "image": "interior/hero-dapur.jpg",
     "imageAlt": "Modern white kitchen interior design by Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -28,109 +28,103 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Why Choose Inland for Your Interior Design?",
+      "title": "Scope of Interior Design",
       "tone": "light",
       "imageSide": "right",
       "image": "interior/ruang-keluarga.jpg",
       "imageAlt": "Modern family room with marble panelling",
-      "numbered": false,
+      "numbered": true,
       "items": [
         {
-          "title": "Personal Approach",
-          "text": "Every space has its own story and needs. We work with you to understand your preferences, lifestyle, and how each room is used, so the design truly reflects you."
+          "title": "Consultation",
+          "text": "Discussing your needs and preferred style."
         },
         {
-          "title": "Refined Design",
-          "text": "We blend current trends with timeless principles for spaces that stay elegant for years."
+          "title": "Concept",
+          "text": "Design concept, moodboard, and material palette."
         },
         {
-          "title": "Quality Materials",
-          "text": "We select durable materials suited to each space so interiors stay beautiful and easy to maintain."
+          "title": "Layout",
+          "text": "Furniture and lighting layout."
         },
         {
-          "title": "Precise Details",
-          "text": "Lighting, colour, texture, and furniture layout are planned carefully so every corner feels cohesive."
+          "title": "3D visualisation",
+          "text": "To review the design before work starts."
+        },
+        {
+          "title": "Detail drawings",
+          "text": "Detail drawings and material recommendations within the scope."
+        },
+        {
+          "title": "Execution support",
+          "text": "Furniture procurement or site supervision, if included in the package."
+        }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "title": "Spaces We Can Design",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Homes",
+          "text": "Living rooms, bedrooms, kitchens, and bathrooms.",
+          "links": []
+        },
+        {
+          "icon": "home",
+          "title": "Apartments",
+          "text": "Apartment and high-rise living interiors.",
+          "links": []
+        },
+        {
+          "icon": "office",
+          "title": "Offices",
+          "text": "Offices and workspaces.",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Commercial spaces",
+          "text": "Shops, cafés, restaurants, and other commercial spaces.",
+          "links": []
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Services We Offer",
-      "tone": "brand",
+      "title": "Design Process",
+      "tone": "light",
       "imageSide": "left",
       "image": "interior/dapur-island.jpg",
       "imageAlt": "Kitchen with marble island",
       "numbered": true,
       "items": [
         {
-          "title": "Design Consultation",
-          "text": "We begin every project by understanding your needs in depth and helping you define a design concept that fits your vision and goals."
+          "title": "Discussion",
+          "text": "Needs, activities, dimensions, and budget."
         },
         {
-          "title": "Concept Design",
-          "text": "Moodboards, colour palettes, and layout concepts give a clear direction before details are developed."
+          "title": "Measurement",
+          "text": "Measuring and documenting the space."
         },
         {
-          "title": "3D Visualisation",
-          "text": "See a realistic preview of your space in 3D before work begins, making decisions easier."
+          "title": "Concept and layout",
+          "text": "Preparing the concept and layout."
         },
         {
-          "title": "Furniture & Décor Procurement",
-          "text": "We help select and source furniture, lighting, and décor that match the concept."
+          "title": "Visuals and revisions",
+          "text": "Visualisation and revisions within the package terms."
         },
         {
-          "title": "Project Supervision",
-          "text": "Our team supervises on site so the result matches the design, quality standards, and schedule."
-        }
-      ]
-    },
-    {
-      "type": "service-cards",
-      "title": "Spaces We Design",
-      "items": [
-        {
-          "icon": "home",
-          "title": "Homes",
-          "text": "From living rooms and bedrooms to kitchens, we create designs that fit your lifestyle."
-        },
-        {
-          "icon": "office",
-          "title": "Offices",
-          "text": "Productive, inspiring workplaces through functional and attractive interior design."
-        },
-        {
-          "icon": "store",
-          "title": "Commercial Spaces",
-          "text": "Shops, cafés, and restaurants designed to attract customers and enhance their experience."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Our Process",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "interior/meja-kopi.jpg",
-      "imageAlt": "Glossy black coffee table in a family room",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Initial Consultation",
-          "text": "We listen to your vision and needs and discuss the style and concept you want."
-        },
-        {
-          "title": "Design & Visualisation",
-          "text": "We develop detailed designs and 3D visuals, refining them with you until they are right."
-        },
-        {
-          "title": "Implementation",
-          "text": "An experienced team brings the design to life under close supervision until the space is ready."
+          "title": "Finalisation",
+          "text": "Final drawings and specifications for execution."
         }
       ]
     },
     {
       "type": "table",
-      "title": "Interior Design Cost Guide",
+      "title": "Interior Design Cost",
       "columns": ["Pricing model", "Market range*", "Notes"],
       "rows": [
         ["Design fee per m²", "IDR 150,000 – 1,000,000 / m²", "Depends on complexity and level of luxury"],
@@ -138,24 +132,24 @@
         ["Design + build (turnkey)", "From approx. IDR 2.5 million / m²", "Includes custom furniture and installation"]
       ],
       "note": "*General Greater Jakarta market ranges for 2026 compiled from various providers — not an official Inland quote. Exact pricing follows a site survey.",
-      "eyebrow": "Cost"
+      "eyebrow": "Cost",
+      "intro": "Cost depends on room size, complexity, drawing detail, number of revisions, custom furniture, and whether execution is included. Ask for quotes that list the deliverables and revision limits so providers can be compared fairly."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Frequently Asked Questions",
       "items": [
         {
           "q": "How much does interior design cost?",
-          "a": "As a market guide, design fees are around IDR 150,000–1,000,000 per m² or 5–8% of the project budget, while design-and-build packages start around IDR 2.5 million per m². Inland tailors the package to your needs and budget."
+          "a": "As a market guide, design fees are around Rp150k–Rp1m per m² or 5–8% of the project budget, while design-and-build packages start around Rp2.5m per m². These are not Inland’s rates; Inland’s quote follows a discussion of your needs and scope."
         },
         {
           "q": "What does Inland’s interior design service include?",
-          "a": "Design consultation, concept and moodboards, 3D visualisation, working drawings, material recommendations, furniture and décor procurement, and on-site supervision."
+          "a": "It depends on the package: consultation, concept and moodboard, 3D visuals, detail drawings, material recommendations, and furniture procurement or site supervision if agreed."
         },
         {
           "q": "Can I see the design before work starts?",
-          "a": "Yes. We prepare 3D visuals so you can review and revise the design before any work begins."
+          "a": "Yes. 3D visuals are prepared so you can review and revise the design within the package terms before work begins."
         },
         {
           "q": "Which spaces do you design?",
@@ -165,13 +159,14 @@
     },
     {
       "type": "cta",
-      "title": "Book an Interior Design Consultation",
-      "text": "Ready to create your dream space? Contact the Inland team for a tailored, high-quality interior design consultation.",
+      "title": "Start an Interior Design Discussion",
+      "text": "Send the floor plan or room dimensions, photos of the current space, style references, and a budget range. The Inland team will help discuss your interior design needs.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Interior Design"
 }

@@ -3,8 +3,8 @@ translationKey: post-rumah-tropis-modern
 slug: modern-tropical-house-design
 title: "Modern Tropical House Design: Key Features and Tips for Indonesia's Climate"
 seo:
-  title: "Modern Tropical House Design: Features and Tips"
-  description: What makes a modern tropical house? Wide eaves, cross ventilation, secondary skins, natural materials, and green space for a cooler home in Indonesia.
+  title: "Modern Tropical Houses: Features, Ventilation & Cool Design"
+  description: "Learn the features of a modern tropical house: shade, cross-ventilation, openings, heat control, and materials suited to Indonesia’s climate."
 excerpt: A modern tropical house combines a contemporary look with design that responds to heat, humidity, and heavy rain. Learn its key features, suitable materials, and design tips.
 category: arsitektur
 image: gallery/arsitek-01.jpg

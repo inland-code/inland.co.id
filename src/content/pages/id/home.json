@@ -4,13 +4,12 @@
   "template": "home",
   "slugVerified": true,
   "seo": {
-    "title": "Inland: Jasa Arsitek, Kontraktor & Perawatan Gedung",
-    "description": "Inland adalah mitra terpercaya untuk jasa arsitek, kontraktor pembangunan & renovasi rumah, serta perawatan gedung dan pembersihan kaca di Jabodetabek."
+    "title": "Inland | Jasa Arsitek, Kontraktor & Perawatan Gedung",
+    "description": "Inland melayani jasa arsitek, desain interior, pembangunan dan renovasi rumah, serta perawatan gedung dan pembersihan kaca di Jabodetabek."
   },
   "hero": {
-    "title": "Selamat Datang di Inland",
-    "tagline": "Solusi Terbaik untuk Konstruksi, Arsitektur, dan Maintenance.",
-    "body": "Inland hadir sebagai mitra terpercaya dalam mewujudkan visi pembangunan Anda, mulai dari desain arsitektur, konstruksi, hingga perawatan gedung. Kami memastikan setiap detail proyek Anda ditangani dengan profesionalisme dan dedikasi tinggi.",
+    "title": "Jasa Arsitek, Kontraktor, dan Perawatan Gedung di Jabodetabek",
+    "body": "Rencanakan, bangun, dan rawat properti Anda bersama Inland. Kami menyediakan layanan arsitektur, konstruksi, serta maintenance gedung untuk hunian dan bangunan komersial di Jabodetabek: mulai dari desain dan perencanaan, pelaksanaan pembangunan atau renovasi, hingga perawatan area gedung yang membutuhkan penanganan khusus.",
     "image": "home/hero-rumah-modern-carport.jpg",
     "imageAlt": "Desain rumah modern dua lantai dengan carport hasil karya Inland",
     "ctas": [
@@ -20,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Hubungi Kami",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -31,38 +30,38 @@
       "type": "trust",
       "items": [
         {
-          "icon": "chat",
-          "title": "Konsultasi Gratis",
-          "text": "Diskusikan kebutuhan proyek Anda tanpa biaya."
-        },
-        {
           "icon": "architect",
-          "title": "Desain hingga Konstruksi",
-          "text": "Satu tim untuk arsitektur, bangun, dan renovasi."
+          "title": "Desain sampai Perawatan",
+          "text": "Arsitektur, konstruksi, dan maintenance gedung dalam satu perusahaan."
         },
         {
-          "icon": "shield",
-          "title": "Rope Access Bersertifikat",
-          "text": "Pekerjaan di ketinggian dengan standar keselamatan."
+          "icon": "ruler",
+          "title": "Lingkup Dibahas di Awal",
+          "text": "Lingkup, spesifikasi, dan biaya dibicarakan sebelum pekerjaan disepakati."
         },
         {
-          "icon": "clock",
-          "title": "Tepat Waktu & Anggaran",
-          "text": "Rencana kerja dan biaya yang transparan."
+          "icon": "rope",
+          "title": "Metode Sesuai Lokasi",
+          "text": "Metode akses gedung ditentukan setelah kondisi lokasi ditinjau."
+        },
+        {
+          "icon": "chat",
+          "title": "Mulai dari WhatsApp",
+          "text": "Kirim lokasi dan foto agar pembahasan awal lebih terarah."
         }
       ]
     },
     {
       "type": "service-cards",
       "eyebrow": "Layanan",
-      "title": "Layanan Kami",
-      "intro": "Solusi menyeluruh untuk bangunan Anda: dari gambar desain, proses konstruksi, hingga perawatan rutin.",
+      "title": "Layanan Inland",
+      "intro": "Tiga kelompok layanan untuk merencanakan, membangun, merenovasi, dan merawat bangunan.",
       "items": [
         {
           "icon": "architect",
-          "title": "Jasa Arsitek",
+          "title": "Jasa Arsitek & Desain",
           "href": "service-architect",
-          "text": "Kami menawarkan layanan desain arsitektur yang mencakup interior dan eksterior untuk rumah, kantor, dan gedung. Dengan kreativitas dan perhatian pada detail, kami menciptakan desain yang estetis dan fungsional.",
+          "text": "Perencanaan tata ruang, konsep arsitektur, visualisasi, dan gambar kerja sesuai lingkup proyek. Termasuk desain rumah dan desain interior: konsep ruang, visualisasi 3D, material, dan furnitur.",
           "links": [
             {
               "label": "Jasa Desain Interior",
@@ -76,9 +75,9 @@
         },
         {
           "icon": "contractor",
-          "title": "Jasa Kontraktor",
+          "title": "Kontraktor Bangun & Renovasi",
           "href": "service-contractor",
-          "text": "Inland menyediakan layanan konstruksi, mulai dari pembangunan rumah hingga renovasi gedung. Dengan tim profesional dan material berkualitas tinggi, kami memastikan proyek selesai tepat waktu dan sesuai anggaran.",
+          "text": "Pembangunan rumah, renovasi interior dan eksterior, pekerjaan struktur, serta bangunan komersial.",
           "links": [
             {
               "label": "Jasa Pembangunan Rumah",
@@ -86,19 +85,19 @@
             },
             {
               "label": "Jasa Renovasi Rumah",
-              "href": "service-renovation"
+              "href": "reno-house"
             }
           ]
         },
         {
           "icon": "maintenance",
-          "title": "Jasa Maintenance",
+          "title": "Maintenance Gedung",
           "href": "service-maintenance",
-          "text": "Kami menawarkan jasa perawatan gedung, termasuk pembersihan kaca gedung menggunakan metode akses tali yang aman. Layanan ini dirancang untuk menjaga kebersihan dan keamanan bangunan Anda secara berkala.",
+          "text": "Pembersihan kaca, perawatan fasad, pekerjaan sealant, pengecatan, dan perbaikan area gedung sesuai hasil peninjauan.",
           "links": [
             {
               "label": "Jasa Pembersihan Kaca Gedung",
-              "href": "service-glass-cleaning"
+              "href": "landing-glass-cleaning"
             },
             {
               "label": "Jasa Rope Access",
@@ -110,30 +109,66 @@
     },
     {
       "type": "accordion-media",
-      "eyebrow": "Keunggulan",
-      "title": "Mengapa Inland?",
-      "tone": "brand",
+      "eyebrow": "Cara Kerja",
+      "title": "Satu Alur dari Perencanaan hingga Pelaksanaan",
+      "tone": "light",
       "imageSide": "right",
       "image": "home/interior-ruang-tamu-mewah.jpg",
       "imageAlt": "Interior ruang tamu mewah dengan lampu kristal hasil desain Inland",
+      "numbered": true,
       "items": [
         {
-          "title": "Profesional & Berpengalaman",
-          "text": "Tim kami terdiri dari arsitek, kontraktor, dan teknisi berpengalaman yang siap mewujudkan proyek Anda."
+          "title": "Memahami kebutuhan",
+          "text": "Proyek yang terencana dimulai dari kebutuhan ruang dan kondisi bangunan yang dipahami dengan baik."
         },
         {
-          "title": "Pelayanan Terbaik",
-          "text": "Kami mendampingi Anda sejak konsultasi pertama hingga serah terima, dengan komunikasi yang terbuka dan respons yang cepat."
+          "title": "Menyusun lingkup dan spesifikasi",
+          "text": "Kami membantu menyusun lingkup pekerjaan serta membahas desain dan spesifikasi bersama Anda."
         },
         {
-          "title": "Fokus pada Detail",
-          "text": "Setiap tahap dikerjakan dengan teliti, dari pemilihan material hingga finishing, agar hasil akhir rapi dan tahan lama."
+          "title": "Menyiapkan estimasi biaya",
+          "text": "Estimasi biaya disiapkan sebelum pekerjaan disepakati, agar Anda punya acuan yang jelas."
+        },
+        {
+          "title": "Menjalankan pekerjaan",
+          "text": "Pekerjaan dijalankan sesuai kesepakatan proyek. Untuk maintenance, kebutuhan teknis dan metode akses ditentukan berdasarkan kondisi lokasi."
         }
-      ],
-      "cta": {
-        "label": "Lihat Semua Layanan Kami",
-        "href": "services"
-      }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "title": "Untuk Siapa Layanan Inland?",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Pemilik rumah",
+          "text": "Yang akan membangun atau merenovasi rumah.",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Pemilik properti",
+          "text": "Pemilik apartemen, ruko, kantor, dan properti komersial.",
+          "links": []
+        },
+        {
+          "icon": "maintenance",
+          "title": "Pengelola gedung",
+          "text": "Yang membutuhkan pembersihan kaca, perawatan fasad, atau perbaikan sealant.",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Kontraktor & konsultan",
+          "text": "Pemilik proyek yang membutuhkan dukungan pekerjaan khusus.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "title": "Mengapa Proses yang Jelas Penting?",
+      "text": "Sebelum pekerjaan dimulai, pastikan lingkup, spesifikasi, jadwal, tahapan pembayaran, tanggung jawab, dan mekanisme perubahan pekerjaan tertulis. Kejelasan ini membantu semua pihak memiliki acuan yang sama selama proyek berlangsung."
     },
     {
       "type": "stats",
@@ -222,6 +257,26 @@
       ]
     },
     {
+      "type": "service-cards",
+      "title": "Brand dalam Grup Inland",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Kanopikaca",
+          "text": "Spesialis kanopi kaca rangka hollow, dari fabrikasi rangka hingga pemasangan.",
+          "href": "https://kanopikaca.id/",
+          "links": []
+        },
+        {
+          "icon": "rope",
+          "title": "Rope Access Center",
+          "text": "Pelatihan dan jasa pekerjaan di ketinggian dengan metode akses tali.",
+          "href": "https://ropeaccesscenter.id/",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "latest-posts",
       "eyebrow": "Artikel",
       "title": "Wawasan & Tips Terbaru",
@@ -233,10 +288,10 @@
     },
     {
       "type": "cta",
-      "title": "Mulai Konsultasi Sekarang",
-      "text": "Siap memulai proyek Anda? Klik tombol di bawah ini untuk berkonsultasi langsung dengan tim kami dan dapatkan solusi yang Anda butuhkan.",
+      "title": "Ceritakan Kebutuhan Proyek Anda",
+      "text": "Kirim lokasi, foto kondisi bangunan, perkiraan luas, dan jenis pekerjaan melalui WhatsApp agar konsultasi awal lebih terarah.",
       "button": {
-        "label": "Konsultasi Gratis",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"

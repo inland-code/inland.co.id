@@ -3,8 +3,8 @@ translationKey: post-biaya-pembersihan-kaca-gedung
 slug: biaya-pembersihan-kaca-gedung
 title: "Biaya Pembersihan Kaca Gedung per m² dan Jadwal Ideal Perawatannya"
 seo:
-  title: "Biaya Pembersihan Kaca Gedung per m² 2026"
-  description: Kisaran biaya pembersihan kaca gedung per m² 2026, faktor yang memengaruhi harga, perbandingan metode, dan jadwal ideal membersihkan kaca gedung bertingkat.
+  title: "Biaya Pembersihan Kaca Gedung per m²: Faktor Harga"
+  description: "Ketahui faktor biaya pembersihan kaca gedung: luas, tinggi, akses, tingkat kotoran, metode kerja, dan frekuensi layanan."
 excerpt: Berapa biaya membersihkan kaca gedung? Simak kisaran harga per m², faktor penentu biaya, perbandingan metode, dan seberapa sering kaca gedung sebaiknya dibersihkan.
 category: maintenance
 image: kaca/hero-pembersihan-kaca.jpg

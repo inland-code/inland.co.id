@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Contractor Services: House Construction & Renovation",
-    "description": "Inland contractor services: house construction, renovation, building construction and structural repair, on time and on budget."
+    "title": "House & Building Contractor Services | Inland",
+    "description": "Inland handles house construction and renovation, commercial buildings, and structural work. Discuss scope, cost plan, specifications, and schedule."
   },
   "hero": {
-    "title": "Contractor Services",
-    "body": "Turning a design into reality requires precise, professional execution. As an experienced contractor, Inland offers comprehensive construction services, from building new homes to renovation.",
+    "title": "Contractor Services for Construction and Renovation",
+    "body": "Construction work needs clear planning, specifications, and site coordination. Inland runs construction and renovation projects with the scope and cost reference discussed before work starts.",
     "image": "pembangunan/struktur-bata.jpg",
     "imageAlt": "House construction project by Inland contractor",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -27,76 +27,103 @@
   },
   "sections": [
     {
-      "type": "service-detail",
-      "title": "Contractor Services",
-      "text": "Turning a design into reality takes precise, professional execution. As an experienced contractor, Inland offers comprehensive construction services, from building new homes to renovation. We are committed to high-quality buildings delivered on time and on budget, making Inland the ideal partner for your construction project.",
-      "bars": [
+      "type": "service-cards",
+      "title": "Scope of Work",
+      "items": [
         {
-          "label": "House Construction",
-          "value": 98
+          "icon": "home",
+          "title": "House construction",
+          "text": "From preparation through to finishing.",
+          "href": "service-house-construction",
+          "links": []
         },
         {
-          "label": "House Renovation",
-          "value": 97
+          "icon": "contractor",
+          "title": "House renovation",
+          "text": "Interior and exterior renovation.",
+          "href": "service-renovation",
+          "links": []
         },
         {
-          "label": "Building Construction",
-          "value": 93
+          "icon": "shield",
+          "title": "Structural work",
+          "text": "Repairs based on a technical inspection.",
+          "links": []
         },
         {
-          "label": "Structural Repair & Maintenance",
-          "value": 96
-        }
-      ],
-      "cards": [
-        {
-          "title": "House Construction Services",
-          "text": "We build homes from the ground up to move-in ready, making sure every detail meets the agreed standards. Our process is transparent from planning through execution to completion, so you can follow every step of progress.",
-          "cta": {
-            "label": "View House Construction",
-            "href": "service-house-construction"
-          }
-        },
-        {
-          "title": "House Renovation Services",
-          "text": "Want to refresh or extend your home? Our renovation service transforms your home into a more comfortable, refined place, with full attention to quality and timing.",
-          "cta": {
-            "label": "View House Renovation",
-            "href": "service-renovation"
-          }
+          "icon": "store",
+          "title": "Commercial buildings",
+          "text": "Within capacity and as agreed in the project.",
+          "links": []
         }
       ]
     },
     {
-      "type": "service-cards",
-      "title": "Projects We Handle",
+      "type": "accordion-media",
+      "title": "Documents and Points to Agree",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "pembangunan/struktur-bata.jpg",
+      "imageAlt": "House construction project by Inland contractor",
+      "numbered": true,
       "items": [
         {
-          "icon": "home",
-          "title": "Private Homes",
-          "text": "Comfortable, functional, and beautiful homes built to your preferences."
+          "title": "Drawings and specifications",
+          "text": "Working drawings and work specifications."
         },
         {
-          "icon": "contractor",
-          "title": "Home & Building Renovation",
-          "text": "Refreshed looks, added space, and structural repairs."
+          "title": "Bill of quantities",
+          "text": "Itemised volumes and unit prices."
         },
         {
-          "icon": "office",
-          "title": "Clusters & Housing",
-          "text": "The team and resources for large-scale projects delivered efficiently."
+          "title": "Schedule and payments",
+          "text": "Work schedule and payment stages."
+        },
+        {
+          "title": "Materials",
+          "text": "Materials, brands, or quality standards agreed."
+        },
+        {
+          "title": "Variations",
+          "text": "Scope of added or reduced work and how changes are approved."
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "title": "Project Stages",
+      "text": "A project starts with a survey and needs discussion, then design or working drawings, the quotation, the contract, site preparation, execution, supervision, and inspection of the results. The exact order depends on the project type."
+    },
+    {
+      "type": "accordion-media",
+      "title": "Budget Control",
+      "intro": "See also our articles on house cost plans and building costs.",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "pembangunan/struktur-bata.jpg",
+      "imageAlt": "House construction project by Inland contractor",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Detailed cost plan",
+          "text": "A detailed bill of quantities helps owners understand each cost component."
+        },
+        {
+          "title": "Record every change",
+          "text": "Design changes or hidden site conditions can affect cost. Every change should be recorded and approved before it is carried out."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Ready to Start Your Construction Project?",
-      "text": "Get a transparent schedule and budget from Inland’s contractor team.",
+      "title": "Discuss Your Construction Project",
+      "text": "Send the location, photos of the building, plans if available, and your goals. Inland will help discuss the survey and project scope.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Contractor Services"
 }

@@ -3,8 +3,8 @@ translationKey: post-ceiling-types
 slug: ceiling-types-for-homes
 title: "Ceiling Types for Homes: Gypsum, PVC, GRC, and Wood — Which Fits?"
 seo:
-  title: "Home Ceiling Types: Gypsum vs PVC vs GRC vs Wood"
-  description: "Comparing gypsum, PVC, GRC, and wood ceilings for Indonesian homes: water resistance, finish, upkeep, and the rooms each material suits best."
+  title: "Home Ceiling Types: Gypsum, PVC, GRC & Wood"
+  description: "Compare gypsum, PVC, GRC, and wood ceilings by moisture resistance, appearance, cost, maintenance, and the rooms each one suits."
 excerpt: "Gypsum is smooth, PVC resists water, GRC is tough, wood feels warm. A comparison of home ceiling materials so you choose the right one for each room."
 category: konstruksi
 image: interior/ruang-keluarga.jpg

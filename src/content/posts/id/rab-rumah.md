@@ -3,8 +3,8 @@ translationKey: post-rab-rumah
 slug: rab-rumah
 title: "RAB Rumah: Pengertian, Isi, dan Cara Menyusunnya agar Biaya Tidak Membengkak"
 seo:
-  title: "RAB Rumah: Pengertian, Isi, dan Cara Menyusunnya"
-  description: Apa itu RAB rumah? Pelajari isi RAB, cara menghitung volume dan harga satuan, contoh struktur RAB, serta tips agar biaya bangun atau renovasi tidak membengkak.
+  title: "RAB Rumah: Pengertian, Isi, Contoh & Cara Menghitung"
+  description: "Pelajari isi RAB rumah, cara menghitung volume dan harga satuan, komponen biaya, serta cara mengendalikan perubahan anggaran."
 excerpt: RAB adalah kunci agar biaya bangun atau renovasi rumah terkendali. Pahami isi RAB, cara menyusunnya langkah demi langkah, dan kesalahan yang sering terjadi.
 category: konstruksi
 image: pembangunan/material-bata.jpg

@@ -3,8 +3,8 @@ translationKey: post-rope-access-adalah
 slug: what-is-rope-access
 title: "What Is Rope Access? How It Works, Its Advantages, and Safety Standards"
 seo:
-  title: "What Is Rope Access? How It Works and Safety Standards"
-  description: "Rope access is a method of working at height using a two-rope system. How it works, how it compares with scaffolding and gondolas, and Indonesia's safety rules."
+  title: "Rope Access: How It Works, Uses & Safety"
+  description: "What is rope access? Learn the principles, types of work, risk assessment steps, equipment, and how safety is controlled."
 excerpt: Rope access is the go-to method for cleaning glass, installing sealant, and inspecting high-rise facades. Learn how it works, why it is efficient, and which safety standards apply.
 category: maintenance
 image: kaca/teknisi-rope-access.jpg

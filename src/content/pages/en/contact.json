@@ -4,8 +4,8 @@
   "template": "contact",
   "slugVerified": true,
   "seo": {
-    "title": "Contact Inland - Free Consultation via WhatsApp",
-    "description": "Contact Inland in Pamulang, South Tangerang for a free consultation on architecture, construction and building maintenance services."
+    "title": "Contact Inland | Architect & Contractor Consultation",
+    "description": "Contact Inland about architect services, interior design, construction, renovation, and building maintenance. Send your location and project needs."
   },
   "hero": {
     "title": "Contact Us",
@@ -37,7 +37,7 @@
     {
       "type": "banner",
       "title": "We Are Ready to Help!",
-      "text": "Ready to start a new project or need help maintaining your building? Contact us today for a free consultation!",
+      "text": "Ready to start a new project or need help maintaining your building? Send the location, photos, and type of work on WhatsApp so the first consultation is focused.",
       "button": {
         "label": "WhatsApp Us for Quick Help",
         "href": "#whatsapp"

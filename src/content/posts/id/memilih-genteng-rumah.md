@@ -3,8 +3,8 @@ translationKey: post-roof-tiles
 slug: memilih-genteng-rumah
 title: "Memilih Genteng Rumah: Tanah Liat, Keramik, Beton, atau Metal?"
 seo:
-  title: "Memilih Genteng Rumah: Keramik, Beton, atau Metal?"
-  description: "Perbandingan genteng tanah liat, keramik, beton, dan metal: bobot, ketahanan, panas, kemiringan atap, dan rangka yang dibutuhkan agar atap awet."
+  title: "Jenis Genteng Rumah: Tanah Liat, Beton, Keramik & Metal"
+  description: "Bandingkan genteng tanah liat, beton, keramik, dan metal dari bobot, ketahanan, panas, kemiringan atap, serta kebutuhan rangka."
 excerpt: "Jenis genteng menentukan bobot atap, kebutuhan rangka, panas di dalam rumah, dan risiko bocor. Ini perbandingan jenis genteng yang paling umum di Indonesia."
 category: konstruksi
 image: home/hero-rumah-modern-carport.jpg

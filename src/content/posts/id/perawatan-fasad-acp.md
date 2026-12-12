@@ -3,8 +3,8 @@ translationKey: post-acp-facade-care
 slug: perawatan-fasad-acp
 title: "Perawatan Fasad ACP Gedung: Cara Membersihkan dan Jadwal Rutinnya"
 seo:
-  title: "Perawatan Fasad ACP Gedung: Cara Membersihkan"
-  description: "Cara merawat fasad ACP gedung: bahan pembersih yang aman dan yang dilarang, frekuensi pembersihan, cek sealant, dan metode akses di gedung tinggi."
+  title: "Cara Membersihkan & Merawat Fasad ACP Gedung"
+  description: "Panduan perawatan fasad ACP: metode pembersihan, bahan yang perlu dihindari, pemeriksaan sealant, dan pemilihan akses kerja gedung."
 excerpt: "Fasad ACP tampak awet, tetapi salah bahan pembersih bisa merusak lapisannya. Cara membersihkan yang aman, jadwal rutin, dan hal yang perlu diperiksa."
 category: maintenance
 image: kaca/fasad-louver.jpg

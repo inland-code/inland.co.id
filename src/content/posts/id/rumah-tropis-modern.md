@@ -3,8 +3,8 @@ translationKey: post-rumah-tropis-modern
 slug: rumah-tropis-modern
 title: "Desain Rumah Tropis Modern: Ciri, Material, dan Tips untuk Iklim Indonesia"
 seo:
-  title: "Desain Rumah Tropis Modern: Ciri & Tips Iklim Indonesia"
-  description: Ciri rumah tropis modern — atap lebar, ventilasi silang, bukaan besar, material alami — dan tips merancang rumah sejuk serta hemat energi di Indonesia.
+  title: "Rumah Tropis Modern: Ciri, Ventilasi & Desain Sejuk"
+  description: "Kenali ciri rumah tropis modern: naungan, ventilasi silang, bukaan, pengendalian panas, dan pemilihan material untuk iklim Indonesia."
 excerpt: Rumah tropis modern menggabungkan tampilan kekinian dengan kebutuhan iklim panas dan lembap. Kenali ciri, material, dan tips desainnya agar rumah sejuk dan hemat energi.
 category: arsitektur
 image: gallery/arsitek-01.jpg

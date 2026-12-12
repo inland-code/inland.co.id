@@ -3,8 +3,8 @@ translationKey: post-renovation-steps
 slug: house-renovation-steps
 title: "House Renovation Steps from Start to Handover: The Right Order of Works"
 seo:
-  title: "House Renovation Steps: The Right Order of Works"
-  description: "The right order for a house renovation: planning, design, budget, PBG permit, structure, services, roof, finishing, and handover, with tips to avoid rework."
+  title: "House Renovation Steps from Plan to Finishing"
+  description: "Understand the order of a renovation: survey, design, cost plan, permits, demolition, structure, services, finishing, and final inspection."
 excerpt: "A renovation done in the wrong order means rework and higher costs. Here are the right steps, from idea to handing over the keys."
 category: konstruksi
 image: pembangunan/progres-dinding.jpg

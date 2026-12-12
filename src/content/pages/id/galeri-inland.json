@@ -4,8 +4,8 @@
   "template": "gallery",
   "slugVerified": true,
   "seo": {
-    "title": "Galeri Proyek Inland: Arsitektur & Perawatan Gedung",
-    "description": "Galeri proyek Inland: desain arsitektur rumah, interior, konstruksi, hingga pembersihan kaca gedung dengan metode rope access."
+    "title": "Galeri Proyek Inland | Arsitektur, Konstruksi & Gedung",
+    "description": "Lihat dokumentasi proyek Inland: desain arsitektur, interior, pembangunan, renovasi, serta pekerjaan maintenance dan pembersihan kaca gedung."
   },
   "hero": {
     "title": "Galeri Inland",
@@ -121,7 +121,7 @@
       "title": "Hubungi Kami untuk Konsultasi",
       "text": "Jika Anda memiliki pertanyaan atau ingin berkonsultasi mengenai proyek yang sedang direncanakan, jangan ragu untuk menghubungi kami. Kami siap membantu Anda mewujudkan visi dan impian Anda.",
       "button": {
-        "label": "Konsultasi Gratis",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       }
     }

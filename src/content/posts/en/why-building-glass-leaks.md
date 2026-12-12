@@ -3,8 +3,8 @@ translationKey: post-penyebab-kaca-gedung-bocor
 slug: why-building-glass-leaks
 title: "Why Building Glass Leaks: 5 Common Causes and How to Fix Them"
 seo:
-  title: "Why Building Glass Leaks: 5 Causes and How to Fix Them"
-  description: The most common causes of leaking building glass, the signs that sealant needs replacing, and the correct re-sealing process for high-rise facades.
+  title: "Leaking Building Glass: Sealant Causes & Repairs"
+  description: "Learn what causes building glass to leak, signs of failed sealant, how joints are inspected, and the steps of re-sealing."
 excerpt: Water stains on inside walls or wet carpet by the windows every time it rains? Learn the five most common causes of leaking building glass, the warning signs, and how proper re-sealing fixes them.
 category: maintenance
 image: sealant/aplikasi-sealant.jpg

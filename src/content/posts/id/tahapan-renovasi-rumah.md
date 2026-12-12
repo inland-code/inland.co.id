@@ -3,8 +3,8 @@ translationKey: post-renovation-steps
 slug: tahapan-renovasi-rumah
 title: "Tahapan Renovasi Rumah dari Awal sampai Serah Terima: Urutan yang Benar"
 seo:
-  title: "Tahapan Renovasi Rumah: Urutan Kerja yang Benar"
-  description: "Urutan renovasi rumah yang benar: desain, RAB, izin PBG, pembongkaran, struktur, instalasi, atap, finishing, hingga serah terima, tanpa bongkar ulang."
+  title: "Tahapan Renovasi Rumah dari Rencana hingga Finishing"
+  description: "Pahami urutan renovasi rumah: survei, desain, RAB, izin, pembongkaran, struktur, instalasi, finishing, dan pemeriksaan akhir."
 excerpt: "Renovasi yang urutannya salah membuat pekerjaan dibongkar ulang dan biaya membengkak. Ini tahapan renovasi rumah yang benar, dari ide sampai serah terima kunci."
 category: konstruksi
 image: pembangunan/progres-dinding.jpg

@@ -4,8 +4,8 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "House Renovation: Interior, Exterior & Structural",
-    "description": "Inland house renovation: interiors, facades, kitchens and bathrooms, extensions, structural repair and restoration of older homes."
+    "title": "House Renovation: Interior, Facade & Structure | Inland",
+    "description": "House renovation for interiors, exteriors, kitchens, bathrooms, extra rooms, and building repairs based on an inspection of the building’s condition."
   },
   "hero": {
     "title": "House Renovation Services by Inland",
@@ -48,8 +48,8 @@
           "text": "From light refreshes, facades, and kitchens to extra storeys and structural repair."
         },
         {
-          "title": "On-Time Delivery",
-          "text": "Clear schedules and regular supervision keep renovations on time."
+          "title": "Clear Schedule",
+          "text": "A clear work schedule and regular supervision help keep renovation progress on track."
         }
       ]
     },
@@ -180,5 +180,6 @@
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "House Renovation"
 }

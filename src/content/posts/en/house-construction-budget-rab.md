@@ -3,8 +3,8 @@ translationKey: post-rab-rumah
 slug: house-construction-budget-rab
 title: "House Construction Budget (RAB): What It Includes and How to Prepare One"
 seo:
-  title: "House Construction Budget (RAB): How to Prepare One"
-  description: What is a RAB, Indonesia's itemised house construction budget? Learn what it includes, how to calculate quantities and unit prices, and how to avoid cost overruns.
+  title: "House Cost Plan (RAB): Contents, Example & How to Calculate"
+  description: "Learn what goes into a house cost plan (RAB), how to calculate quantities and unit prices, the cost components, and how to control budget changes."
 excerpt: A RAB is the key to keeping a build or renovation budget under control. Learn what goes into it, how to prepare one step by step, and the most common mistakes.
 category: konstruksi
 image: pembangunan/material-bata.jpg

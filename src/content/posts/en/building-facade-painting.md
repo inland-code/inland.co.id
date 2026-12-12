@@ -3,8 +3,8 @@ translationKey: post-facade-painting
 slug: building-facade-painting
 title: "Building Facade Painting: When It's Needed, Surface Preparation, and Methods"
 seo:
-  title: "Building Facade Painting: When and How to Do It"
-  description: "A guide to repainting building facades: signs paint needs renewing, surface preparation, choosing exterior paint, rope access or gondola methods, and timing."
+  title: "Building Facade Painting: Preparation, Methods & Cost"
+  description: "When does a building facade need repainting? Learn the signs of paint failure, surface preparation, exterior paint options, and access methods."
 excerpt: "Facade paint is not just about looks; it protects walls from rain and heat. When a facade needs repainting and how to do it on a multi-storey building."
 category: maintenance
 image: gallery/perawatan-02.jpg

@@ -4,13 +4,12 @@
   "template": "home",
   "slugVerified": true,
   "seo": {
-    "title": "Inland: Architect, Contractor & Building Maintenance",
-    "description": "Inland is a trusted partner for architectural design, home construction and renovation, building maintenance and glass cleaning in Greater Jakarta."
+    "title": "Inland | Architect, Contractor & Building Maintenance",
+    "description": "Inland provides architect services, interior design, house construction and renovation, plus building maintenance and glass cleaning in Greater Jakarta."
   },
   "hero": {
-    "title": "Welcome to Inland",
-    "tagline": "The Best Solution for Construction, Architecture, and Maintenance.",
-    "body": "Inland is your trusted partner in bringing your building vision to life, from architectural design and construction to building maintenance. We make sure every detail of your project is handled with professionalism and dedication.",
+    "title": "Architect, Contractor & Building Maintenance in Greater Jakarta",
+    "body": "Plan, build, and maintain your property with Inland. We provide architecture, construction, and building maintenance for homes and commercial buildings across Greater Jakarta: from design and planning, through construction or renovation, to maintaining building areas that need specialist handling.",
     "image": "home/hero-rumah-modern-carport.jpg",
     "imageAlt": "Modern two-storey house design with carport by Inland",
     "ctas": [
@@ -20,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -31,38 +30,38 @@
       "type": "trust",
       "items": [
         {
-          "icon": "chat",
-          "title": "Free Consultation",
-          "text": "Discuss your project needs at no cost."
-        },
-        {
           "icon": "architect",
-          "title": "Design to Construction",
-          "text": "One team for architecture, building and renovation."
+          "title": "Design to Maintenance",
+          "text": "Architecture, construction, and building maintenance in one company."
         },
         {
-          "icon": "shield",
-          "title": "Certified Rope Access",
-          "text": "Work at height to proper safety standards."
+          "icon": "ruler",
+          "title": "Scope Agreed Up Front",
+          "text": "Scope, specifications, and costs are discussed before work is agreed."
         },
         {
-          "icon": "clock",
-          "title": "On Time & On Budget",
-          "text": "Transparent schedules and costs."
+          "icon": "rope",
+          "title": "Method Fits the Site",
+          "text": "Building access methods are chosen after the site is reviewed."
+        },
+        {
+          "icon": "chat",
+          "title": "Start on WhatsApp",
+          "text": "Send your location and photos so the first conversation is focused."
         }
       ]
     },
     {
       "type": "service-cards",
       "eyebrow": "Services",
-      "title": "Our Services",
-      "intro": "End-to-end solutions for your building: from design drawings and construction to routine maintenance.",
+      "title": "Inland Services",
+      "intro": "Three service groups to plan, build, renovate, and maintain buildings.",
       "items": [
         {
           "icon": "architect",
-          "title": "Architect Services",
+          "title": "Architecture & Design",
           "href": "service-architect",
-          "text": "We offer architectural design covering interiors and exteriors for homes, offices, and buildings. With creativity and attention to detail, we create designs that are both beautiful and functional.",
+          "text": "Space planning, architectural concepts, visualisation, and working drawings to suit the project scope, plus house design and interior design: space concepts, 3D visuals, materials, and furniture.",
           "links": [
             {
               "label": "Interior Design",
@@ -76,9 +75,9 @@
         },
         {
           "icon": "contractor",
-          "title": "Contractor Services",
+          "title": "Building & Renovation Contractor",
           "href": "service-contractor",
-          "text": "Inland provides construction services, from building homes to renovating buildings. With a professional team and high-quality materials, we deliver projects on time and on budget.",
+          "text": "House construction, interior and exterior renovation, structural work, and commercial buildings.",
           "links": [
             {
               "label": "House Construction",
@@ -92,9 +91,9 @@
         },
         {
           "icon": "maintenance",
-          "title": "Maintenance Services",
+          "title": "Building Maintenance",
           "href": "service-maintenance",
-          "text": "We provide building maintenance, including glass cleaning using safe rope access methods, designed to keep your building clean and safe on a regular basis.",
+          "text": "Glass cleaning, facade care, sealant work, painting, and repairs based on a site review.",
           "links": [
             {
               "label": "Building Glass Cleaning",
@@ -110,30 +109,66 @@
     },
     {
       "type": "accordion-media",
-      "eyebrow": "Why us",
-      "title": "Why Inland?",
-      "tone": "brand",
+      "eyebrow": "How We Work",
+      "title": "One Process from Planning to Execution",
+      "tone": "light",
       "imageSide": "right",
       "image": "home/interior-ruang-tamu-mewah.jpg",
       "imageAlt": "Luxury living room interior with crystal chandelier designed by Inland",
+      "numbered": true,
       "items": [
         {
-          "title": "Professional & Experienced",
-          "text": "Our team of architects, contractors, and technicians is ready to bring your project to life."
+          "title": "Understand the need",
+          "text": "A well-planned project starts with a clear picture of the space requirements and the building’s condition."
         },
         {
-          "title": "Excellent Service",
-          "text": "We support you from the first consultation to handover, with open communication and fast responses."
+          "title": "Define scope and specifications",
+          "text": "We help set out the scope of work and discuss the design and specifications with you."
         },
         {
-          "title": "Attention to Detail",
-          "text": "Every stage is handled carefully, from material selection to finishing, for a neat and durable result."
+          "title": "Prepare a cost estimate",
+          "text": "A cost estimate is prepared before work is agreed, so you have a clear reference."
+        },
+        {
+          "title": "Carry out the work",
+          "text": "Work proceeds as agreed in the project. For maintenance, technical needs and access methods depend on site conditions."
         }
-      ],
-      "cta": {
-        "label": "See All Our Services",
-        "href": "services"
-      }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "title": "Who Is Inland For?",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Homeowners",
+          "text": "Planning to build or renovate a house.",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Property owners",
+          "text": "Owners of apartments, shophouses, offices, and commercial property.",
+          "links": []
+        },
+        {
+          "icon": "maintenance",
+          "title": "Building managers",
+          "text": "Needing glass cleaning, facade care, or sealant repairs.",
+          "links": []
+        },
+        {
+          "icon": "contractor",
+          "title": "Contractors & consultants",
+          "text": "Project owners who need support for specialist work.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "title": "Why a Clear Process Matters",
+      "text": "Before work starts, make sure the scope, specifications, schedule, payment stages, responsibilities, and change process are in writing. This gives everyone the same reference throughout the project."
     },
     {
       "type": "stats",
@@ -222,6 +257,26 @@
       ]
     },
     {
+      "type": "service-cards",
+      "title": "Brands in the Inland Group",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Kanopikaca",
+          "text": "Glass canopies on hollow steel frames, from frame fabrication to installation.",
+          "href": "https://kanopikaca.id/en/",
+          "links": []
+        },
+        {
+          "icon": "rope",
+          "title": "Rope Access Center",
+          "text": "Training and work-at-height services using rope access.",
+          "href": "https://ropeaccesscenter.id/en/",
+          "links": []
+        }
+      ]
+    },
+    {
       "type": "latest-posts",
       "eyebrow": "Articles",
       "title": "Latest Insights & Tips",
@@ -233,10 +288,10 @@
     },
     {
       "type": "cta",
-      "title": "Start Your Consultation Today",
-      "text": "Ready to start your project? Click the button below to talk directly with our team and get the solution you need.",
+      "title": "Tell Us About Your Project",
+      "text": "Send the location, photos of the building, approximate area, and type of work on WhatsApp so the first consultation is focused.",
       "button": {
-        "label": "Free Consultation",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"

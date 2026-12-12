@@ -3,8 +3,8 @@ translationKey: post-rope-access-adalah
 slug: rope-access-adalah
 title: "Rope Access Adalah: Cara Kerja, Keunggulan, dan Standar Keselamatannya"
 seo:
-  title: "Rope Access Adalah: Cara Kerja, Keunggulan & Keselamatan"
-  description: Rope access adalah metode kerja di ketinggian dengan sistem tali ganda. Pelajari cara kerja, keunggulan dibanding scaffolding dan gondola, serta regulasi K3-nya.
+  title: "Rope Access: Cara Kerja, Kegunaan & Keselamatan"
+  description: "Apa itu rope access? Pelajari prinsip akses tali, jenis pekerjaan, tahapan penilaian risiko, peralatan, dan pengendalian keselamatan."
 excerpt: Rope access adalah metode kerja di ketinggian dengan sistem tali ganda yang aman dan efisien. Simak cara kerjanya, keunggulannya, jenis pekerjaannya, dan standar keselamatannya di Indonesia.
 category: maintenance
 image: kaca/teknisi-rope-access.jpg

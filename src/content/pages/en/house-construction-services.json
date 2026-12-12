@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "House Construction Services: From Ground Up to Move-In",
-    "description": "Inland house construction: private homes, villas and housing clusters with transparent process, quality materials and on-time delivery."
+    "title": "House Construction from the Ground Up | Inland",
+    "description": "House construction from site preparation, foundations, structure, walls, roof, and services through to finishing. Discuss design, cost plan, and location."
   },
   "hero": {
-    "title": "House Construction Services by Inland",
-    "body": "Building your dream home takes careful planning, technical expertise, and a commitment to quality. Inland is here to guide you through every stage of construction, from the foundation to the final finishing.",
+    "title": "House Construction from Planning to Move-In",
+    "body": "Building a house means coordinating design, structure, materials, labour, and budget. Inland helps discuss your construction needs so every stage has a clear reference.",
     "image": "pembangunan/hero-pengecoran-dak.jpg",
     "imageAlt": "Concrete slab rebar work on an Inland house construction project",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -28,110 +28,42 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Why Choose Inland to Build Your Home?",
+      "title": "Construction Stages",
       "tone": "light",
       "imageSide": "right",
       "image": "pembangunan/struktur-bata.jpg",
       "imageAlt": "Two-storey house under construction",
-      "numbered": false,
-      "items": [
-        {
-          "title": "Experience and Expertise",
-          "text": "With years in the construction industry, we have completed home building projects of many sizes and styles. Our team of architects, engineers, and specialists is ready to deliver the best result."
-        },
-        {
-          "title": "Transparency and Open Communication",
-          "text": "We report budgets and progress regularly so you always know where the project stands."
-        },
-        {
-          "title": "Quality Materials and Workmanship",
-          "text": "Quality materials and the right construction methods for a solid, durable home."
-        },
-        {
-          "title": "On Time and On Budget",
-          "text": "Measured schedules and close supervision keep the project on time and on budget."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Our House Construction Services",
-      "tone": "brand",
-      "imageSide": "left",
-      "image": "pembangunan/material-bata.jpg",
-      "imageAlt": "Bricks and stone on a construction site",
       "numbered": true,
       "items": [
         {
-          "title": "New Home Construction",
-          "text": "We build homes from the ground up to move-in ready, covering site preparation, foundations, structure, and finishing, with care at every step."
+          "title": "Preparation",
+          "text": "Site preparation and early works."
         },
         {
-          "title": "Custom Home Development",
-          "text": "Your home built to your own design, including layout and material adjustments."
+          "title": "Foundations and structure",
+          "text": "According to drawings and structural calculations."
         },
         {
-          "title": "Project Supervision",
-          "text": "Site supervisors make sure all work follows the drawings and quality standards."
+          "title": "Walls and roof",
+          "text": "Walls, roof, frames, and room layout."
         },
         {
-          "title": "Design & Construction Consulting",
-          "text": "No design yet? Our architects can help from planning to working drawings."
-        }
-      ]
-    },
-    {
-      "type": "service-cards",
-      "title": "Projects We Handle",
-      "items": [
-        {
-          "title": "Private Homes",
-          "text": "Comfortable, functional, and beautiful homes built to your preferences."
+          "title": "Services",
+          "text": "Electrical, water, sanitation, and mechanical work within scope."
         },
         {
-          "title": "Villas & Holiday Homes",
-          "text": "Attractive holiday properties designed to blend with nature."
+          "title": "Finishing",
+          "text": "Ceilings, floors, painting, and finishing."
         },
         {
-          "title": "Clusters & Housing Estates",
-          "text": "The team and resources to deliver large-scale housing efficiently."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "How We Build Your Home",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "pembangunan/progres-dinding.jpg",
-      "imageAlt": "House walls under construction",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Initial Consultation",
-          "text": "We start by understanding your vision: size, style, layout, and budget."
-        },
-        {
-          "title": "Planning & Design",
-          "text": "Designs, working drawings, and a cost plan are prepared and agreed together."
-        },
-        {
-          "title": "Construction",
-          "text": "From site preparation and foundations to structure, roof, and finishing."
-        },
-        {
-          "title": "Supervision & Quality Control",
-          "text": "Every stage is inspected for quality and compliance with the plan."
-        },
-        {
-          "title": "Completion & Handover",
-          "text": "Your home is handed over move-in ready after a final joint inspection."
+          "title": "Handover",
+          "text": "Inspection and handover per the contract."
         }
       ]
     },
     {
       "type": "table",
-      "title": "House Construction Cost per m²",
+      "title": "Cost Planning",
       "columns": ["Build class", "Market range*", "Typical specification"],
       "rows": [
         ["Standard", "IDR 3 – 4.5 million / m²", "Standard materials, simple finishing"],
@@ -140,44 +72,46 @@
         ["Labour only", "IDR 1.3 – 1.5 million / m²", "Materials supplied by the owner"]
       ],
       "note": "*General Greater Jakarta market ranges for 2026 compiled from various providers — not an official Inland quote. Exact pricing follows a site survey. Excludes land, design, and building approval (PBG).",
-      "eyebrow": "Cost"
+      "eyebrow": "Cost",
+      "intro": "Construction cost depends on floor area, number of storeys, soil conditions, design, material specifications, site access, and scope. A per-m² estimate is only a starting point; the project cost plan should be built from drawings and quantities."
+    },
+    {
+      "type": "banner",
+      "title": "Documents Before You Start",
+      "text": "Make sure the design, working drawings, specifications, cost plan, schedule, contract, and any building approval (PBG) requirements have been checked against local rules."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Frequently Asked Questions",
       "items": [
         {
           "q": "How much does it cost to build a house per m² in Greater Jakarta?",
-          "a": "2026 market ranges are roughly IDR 3–5.5 million per m² for standard to mid-range builds and IDR 6–7 million per m² for premium. Inland prepares a detailed cost plan for your design and specification."
+          "a": "Market ranges in 2026 are around Rp3–5.5 million per m² for standard to mid-range, and Rp6–7 million per m² for premium. These are not Inland’s rates; the project cost plan is built from drawings and quantities."
         },
         {
           "q": "Does the price include the building permit?",
-          "a": "Per-m² prices usually exclude the building approval (PBG). Our team can help prepare the drawings and technical documents required."
+          "a": "Per-m² prices usually exclude the building approval (PBG). The technical documents needed for PBG are discussed according to local rules."
         },
         {
           "q": "Does Inland build homes from scratch?",
-          "a": "Yes. We handle everything from site preparation, foundations, structure, and roofing to finishing and handover."
+          "a": "Yes. The scope can cover site preparation, foundations, structure, roof, services, through to finishing and handover per the contract."
         },
         {
-          "q": "How do I get a cost estimate?",
-          "a": "After a consultation and site survey, we prepare a detailed, transparent cost plan before work begins."
-        },
-        {
-          "q": "Which areas do you serve?",
-          "a": "Jakarta, Bogor, Depok, Tangerang, South Tangerang, and Bekasi."
+          "q": "What should I send for a consultation?",
+          "a": "Land size, location, planned floor area, number of floors, design drawings, and a budget range."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Ready to Build Your Dream Home?",
-      "text": "With Inland, building your home is simple, transparent, and high quality. Contact us today to get started.",
+      "title": "Plan Your Build with Clear Data",
+      "text": "Contact Inland and send your land size and building needs.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "House Construction"
 }

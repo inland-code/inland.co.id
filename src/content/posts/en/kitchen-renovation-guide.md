@@ -3,8 +3,8 @@ translationKey: post-kitchen-renovation
 slug: kitchen-renovation-guide
 title: "Kitchen Renovation: Layout, the Work Triangle, and the Technical Details to Plan"
 seo:
-  title: "Kitchen Renovation: Layout and the Work Triangle"
-  description: "A kitchen renovation guide: layout options (I, L, U, island), the work triangle, ventilation, plumbing and electrics, materials, and the right order of works."
+  title: "Kitchen Renovation: Layout, Work Triangle & Cost"
+  description: "A kitchen renovation guide: choose an I, L, U, or island layout and plan the workflow, ventilation, electrics, plumbing, materials, and budget."
 excerpt: "A comfortable kitchen starts with the right layout. Learn the layout options, the work triangle, and the technical details to plan before renovating."
 category: arsitektur
 image: interior/hero-dapur.jpg

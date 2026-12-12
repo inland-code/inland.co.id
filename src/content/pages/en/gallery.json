@@ -4,8 +4,8 @@
   "template": "gallery",
   "slugVerified": true,
   "seo": {
-    "title": "Inland Project Gallery: Architecture & Building Care",
-    "description": "Inland project gallery: house architecture, interiors, construction and rope access building glass cleaning."
+    "title": "Inland Project Gallery | Architecture, Construction & Buildings",
+    "description": "See Inland project documentation: architecture, interiors, construction, renovation, plus building maintenance and glass cleaning work."
   },
   "hero": {
     "title": "Inland Gallery",
@@ -121,7 +121,7 @@
       "title": "Contact Us for a Consultation",
       "text": "If you have questions or would like to discuss a project you are planning, do not hesitate to contact us. We are ready to help you realise your vision.",
       "button": {
-        "label": "Free Consultation",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       }
     }

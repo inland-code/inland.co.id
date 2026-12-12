@@ -1,4 +1,5 @@
 ---
+import { crumbName } from '@/lib/crumbs';
 /** Blok interlinking di halaman: artikel panduan terkait + layanan terkait. */
 import Icon from '@/components/icons/Icon.astro';
 import PostCard from '@/components/PostCard.astro';
@@ -46,7 +47,7 @@ const { locale, posts, pages } = Astro.props;
                   href={p.path}
                   class="inline-flex items-center gap-2 rounded-full bg-card px-4 py-2 text-sm font-medium text-ink ring-1 ring-line transition hover:text-accent-strong hover:ring-brand-300"
                 >
-                  {p.entry.data.hero.title}
+                  {crumbName(p.entry.data)}
                   <Icon name="arrow" class="size-3.5" />
                 </a>
               </li>

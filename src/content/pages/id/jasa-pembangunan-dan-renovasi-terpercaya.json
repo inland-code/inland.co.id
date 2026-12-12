@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Jasa Pembangunan dan Renovasi Rumah Terpercaya",
-    "description": "Jasa pembangunan dan renovasi rumah terpercaya di Jabodetabek, dari perencanaan dan desain hingga serah terima kunci. Konsultasi gratis."
+    "title": "Jasa Pembangunan & Renovasi Rumah | Inland",
+    "description": "Jasa pembangunan dan renovasi rumah di Jabodetabek. Inland membantu perencanaan, RAB, pelaksanaan konstruksi, dan pemeriksaan hasil pekerjaan."
   },
   "hero": {
-    "title": "Jasa Pembangunan dan Renovasi Terpercaya",
-    "body": "Inland menyediakan jasa pembangunan dan renovasi terpercaya profesional di Jabodetabek: pembangunan rumah baru maupun renovasi, dari perencanaan, desain, hingga serah terima kunci. Setiap proyek dikerjakan tim berpengalaman dengan perencanaan matang, anggaran transparan, dan hasil yang rapi.",
+    "title": "Jasa Pembangunan dan Renovasi Rumah",
+    "body": "Ingin membangun rumah baru atau memperbarui bangunan yang sudah ada? Inland membantu membahas kebutuhan proyek dari tahap perencanaan hingga pelaksanaan. Lingkup, spesifikasi, biaya, dan jadwal dibicarakan sebelum pekerjaan dimulai.",
     "image": "pembangunan/struktur-bata.jpg",
     "imageAlt": "Jasa Pembangunan dan Renovasi Terpercaya oleh Inland",
     "ctas": [
@@ -20,7 +20,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasi Gratis",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -29,93 +29,57 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Mengapa Memilih Inland untuk Pembangunan dan Renovasi?",
+      "title": "Pembangunan dan Renovasi",
       "tone": "light",
       "imageSide": "right",
       "image": "pembangunan/struktur-bata.jpg",
       "imageAlt": "Proyek pembangunan dan renovasi oleh Inland",
-      "numbered": false,
+      "numbered": true,
       "items": [
         {
-          "title": "Tim Berpengalaman",
-          "text": "Tim arsitek dan tukang Inland terbiasa menangani proyek pembangunan dan renovasi di Jabodetabek, dari skala kecil hingga besar."
+          "title": "Pembangunan rumah",
+          "text": "Pekerjaan dapat mencakup persiapan lahan, pondasi, struktur, dinding, atap, instalasi, pintu-jendela, dan finishing sesuai gambar serta kontrak."
         },
         {
-          "title": "RAB Transparan",
-          "text": "Rencana anggaran biaya rinci sebelum pekerjaan dimulai, tanpa biaya tersembunyi."
-        },
-        {
-          "title": "Material Berkualitas",
-          "text": "Material dipilih sesuai fungsi dan anggaran, dengan hasil pengerjaan yang rapi dan awet."
-        },
-        {
-          "title": "Tepat Waktu",
-          "text": "Jadwal kerja jelas dan progres dilaporkan secara berkala."
+          "title": "Renovasi bangunan",
+          "text": "Untuk bangunan yang sudah ada, pekerjaan dimulai dengan pemeriksaan kondisi. Perbaikan struktur, perubahan tata ruang, penggantian material, dan pembaruan instalasi ditentukan berdasarkan kebutuhan dan kondisi aktual."
         }
       ]
     },
     {
-      "type": "service-cards",
-      "title": "Lingkup Pekerjaan",
-      "items": [
-        {
-          "icon": "home",
-          "title": "Renovasi Interior",
-          "text": "Dapur, kamar mandi, kamar tidur, ruang keluarga, plafon, dan lantai."
-        },
-        {
-          "icon": "architect",
-          "title": "Renovasi Eksterior",
-          "text": "Fasad, teras, pagar, carport, kanopi, dan atap."
-        },
-        {
-          "icon": "contractor",
-          "title": "Tambah Ruang & Lantai",
-          "text": "Perluasan bangunan dan penambahan lantai dengan perhitungan struktur."
-        },
-        {
-          "icon": "shield",
-          "title": "Perbaikan Struktur",
-          "text": "Atasi retak, rembes, dan kebocoran secara tuntas."
-        }
-      ]
+      "type": "banner",
+      "title": "Satu Dokumen Acuan Proyek",
+      "text": "Gambar, RAB, spesifikasi, jadwal, dan kontrak perlu saling konsisten. Perubahan selama pelaksanaan dicatat sebagai pekerjaan tambah/kurang dan disetujui kedua pihak."
     },
     {
       "type": "accordion-media",
-      "title": "Proses Kerja Kami",
-      "tone": "brand",
-      "imageSide": "right",
+      "title": "Langkah Awal",
+      "tone": "light",
+      "imageSide": "left",
       "image": "pembangunan/progres-dinding.jpg",
       "imageAlt": "Progres pekerjaan renovasi",
       "numbered": true,
       "items": [
         {
-          "title": "Survei & Konsultasi",
-          "text": "Tim kami datang ke lokasi untuk memahami kondisi bangunan dan kebutuhan Anda."
+          "title": "Siapkan data proyek",
+          "text": "Lokasi, luas bangunan, foto kondisi, dan gambar jika tersedia."
         },
         {
-          "title": "Desain & RAB",
-          "text": "Kami menyusun desain dan rencana anggaran yang jelas untuk Anda setujui."
-        },
-        {
-          "title": "Pelaksanaan",
-          "text": "Pekerjaan dilakukan sesuai jadwal dengan pengawasan rutin."
-        },
-        {
-          "title": "Serah Terima",
-          "text": "Hasil diperiksa bersama sebelum serah terima."
+          "title": "Sampaikan kebutuhan",
+          "text": "Kebutuhan ruang dan kisaran anggaran."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Konsultasi Pembangunan dan Renovasi Gratis",
-      "text": "Ceritakan rencana Anda dan dapatkan survei serta estimasi biaya pembangunan dan renovasi dari tim Inland.",
+      "title": "Diskusikan Rencana Bangun atau Renovasi",
+      "text": "Diskusikan rencana bangun atau renovasi Anda dengan Inland. Sertakan lokasi dan dokumen proyek yang sudah tersedia.",
       "button": {
-        "label": "Konsultasi Sekarang",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Pembangunan & Renovasi"
 }

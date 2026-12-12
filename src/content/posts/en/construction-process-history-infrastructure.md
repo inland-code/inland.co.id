@@ -4,8 +4,8 @@ slug: construction-process-history-infrastructure
 slugVerified: true
 title: "Construction: Its Process, History, and Vital Role in Infrastructure Development"
 seo:
-  title: "Construction: Process, History & Role in Infrastructure"
-  description: Understand the construction process, how construction evolved, and why it matters for modern infrastructure and homes.
+  title: "The Construction Process: Stages and Their Role"
+  description: "Understand the stages of construction, from planning, design, procurement, and execution to supervision and project handover."
 excerpt: The stages of the construction process, how construction has evolved, and its role in building infrastructure.
 category: konstruksi
 image: articles/konstruksi.jpg

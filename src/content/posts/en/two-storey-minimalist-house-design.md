@@ -3,8 +3,8 @@ translationKey: post-two-storey-house
 slug: two-storey-minimalist-house-design
 title: "Two-Storey Minimalist House Design: Layout, Stairs, and Often-Forgotten Technical Details"
 seo:
-  title: "Two-Storey Minimalist House Design: Layout Tips"
-  description: "Two-storey minimalist house design tips: splitting rooms between floors, stair position, daylight, structure, and technical items to settle before building."
+  title: "Two-Storey Minimalist House Design: Layout & Tips"
+  description: "Plan a two-storey minimalist house: room layout, stair position, lighting, ventilation, structure, and your family’s needs."
 excerpt: "A two-storey house gives more space on a small plot. To make it comfortable and efficient, plan the room split, stair position, daylight, and structure from the start."
 category: arsitektur
 image: desain-rumah/hero-rumah-2-lantai.jpg

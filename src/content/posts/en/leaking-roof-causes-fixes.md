@@ -3,8 +3,8 @@ translationKey: post-leaking-roof
 slug: leaking-roof-causes-fixes
 title: "Leaking Roof: Causes, How to Trace the Source, and How to Fix It"
 seo:
-  title: "Leaking Roof: Causes, Tracing the Source, and Fixes"
-  description: "Common causes of a leaking roof (tiles, gutters, ridges, slab joints), how to trace a hidden leak, repair steps, and when the whole roof should be replaced."
+  title: "Leaking Roof: Causes, How to Check & Repairs"
+  description: "A roof leak can come from tiles, gutters, ridges, flashing, or a concrete deck. Learn how to trace the source and decide on the repair."
 excerpt: "A roof leak rarely starts where the water drips. The most common causes, how to trace the source, and when a repair is enough or the roof needs replacing."
 category: maintenance
 image: about/hero-rumah-klasik.jpg

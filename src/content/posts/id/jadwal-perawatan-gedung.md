@@ -3,8 +3,8 @@ translationKey: post-building-maintenance-schedule
 slug: jadwal-perawatan-gedung
 title: "Jadwal Perawatan Gedung: Daftar Periksa Harian, Bulanan, dan Tahunan untuk Pengelola"
 seo:
-  title: "Jadwal Perawatan Gedung: Checklist untuk Pengelola"
-  description: "Contoh jadwal perawatan gedung: pemeriksaan harian, bulanan, enam bulanan, dan tahunan untuk fasad, kaca, sealant, atap, beserta dasar aturannya."
+  title: "Jadwal Perawatan Gedung: Checklist Bulanan & Tahunan"
+  description: "Buat jadwal perawatan gedung untuk kaca, fasad, sealant, atap, instalasi, dan area bersama melalui checklist berkala."
 excerpt: "Perawatan gedung yang terjadwal lebih murah daripada perbaikan darurat. Contoh daftar periksa harian sampai tahunan, dengan fokus pada bagian luar gedung."
 category: maintenance
 image: gallery/perawatan-01.jpg

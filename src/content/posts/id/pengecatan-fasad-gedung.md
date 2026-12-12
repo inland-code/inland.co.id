@@ -3,8 +3,8 @@ translationKey: post-facade-painting
 slug: pengecatan-fasad-gedung
 title: "Pengecatan Fasad Gedung: Kapan Perlu, Persiapan Permukaan, dan Metode Kerjanya"
 seo:
-  title: "Pengecatan Fasad Gedung: Kapan Perlu & Metodenya"
-  description: "Panduan pengecatan ulang fasad gedung: tanda cat perlu diperbarui, persiapan permukaan, cat eksterior, metode rope access atau gondola, dan waktunya."
+  title: "Pengecatan Fasad Gedung: Persiapan, Metode & Biaya"
+  description: "Kapan fasad gedung perlu dicat ulang? Kenali tanda kerusakan cat, persiapan permukaan, pilihan cat eksterior, dan metode akses."
 excerpt: "Cat fasad bukan hanya soal tampilan, tetapi juga pelindung dinding dari hujan dan panas. Kapan fasad perlu dicat ulang dan bagaimana mengerjakannya di gedung bertingkat."
 category: maintenance
 image: gallery/perawatan-02.jpg

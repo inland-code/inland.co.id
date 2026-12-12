@@ -3,8 +3,8 @@ translationKey: post-biaya-bangun-rumah-per-meter
 slug: house-construction-cost-per-square-meter
 title: "House Construction Cost in 2026: Type 36, 45, and 70 Homes per Square Meter"
 seo:
-  title: "House Construction Cost 2026: Type 36, 45, 70 per m²"
-  description: 2026 house construction cost estimates per square meter in Greater Jakarta, sample budgets for type 36, 45, and 70 homes, and the costs people often forget.
+  title: "House Construction Cost per m²: Type 36, 45 & 70"
+  description: "See what drives house construction cost per m², with example estimates for type 36, 45, and 70 homes, and items often missed in a budget."
 excerpt: Sample 2026 construction budgets for type 36, 45, and 70 homes based on per-m² market ranges in Greater Jakarta, including the cost items that are often overlooked.
 category: konstruksi
 image: pembangunan/struktur-bata.jpg

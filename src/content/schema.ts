@@ -278,6 +278,7 @@ export const pageSchema = z.object({
   seo: seoSchema,
   hero: heroSchema,
   sections: z.array(sectionSchema).default([]).meta({ title: 'Section' }),
+  breadcrumb: s('Nama di breadcrumb', 'Nama pendek di jejak menu (Beranda / …). Kosong = judul hero.').optional(),
   parent: s(
     'Halaman induk (kunci terjemahan)',
     'Untuk breadcrumb & layanan terkait. Kosong = "services" untuk halaman layanan.',

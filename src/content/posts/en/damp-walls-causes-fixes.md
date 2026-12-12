@@ -3,8 +3,8 @@ translationKey: post-damp-walls
 slug: damp-walls-causes-fixes
 title: "Damp and Leaking Walls at Home: Causes, How to Tell Them Apart, and Fixes"
 seo:
-  title: "Damp & Leaking Walls at Home: Causes and Fixes"
-  description: "What causes damp, leaking walls: rising damp, penetrating damp, and condensation. How to identify each type and the right fix for each cause."
+  title: "Damp and Seeping Walls: Causes and Solutions"
+  description: "Find out what causes damp walls: rain seepage, rising damp, leaking pipes, or condensation. Choose the fix based on the source."
 excerpt: "Bubbling paint, mould stains, and a musty smell usually mean damp walls. Learn the three main causes, because the fix is different for each."
 category: maintenance
 image: about/interior-ruang-makan.jpg

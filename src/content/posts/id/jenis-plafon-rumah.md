@@ -3,8 +3,8 @@ translationKey: post-ceiling-types
 slug: jenis-plafon-rumah
 title: "Jenis Plafon Rumah: Gypsum, PVC, GRC, dan Kayu — Mana yang Cocok?"
 seo:
-  title: "Jenis Plafon Rumah: Gypsum, PVC, GRC, Mana Terbaik?"
-  description: "Perbandingan jenis plafon rumah gypsum, PVC, GRC, dan kayu: ketahanan air, kerapian, perawatan, dan ruangan yang paling cocok untuk tiap material."
+  title: "Jenis Plafon Rumah: Gypsum, PVC, GRC & Kayu"
+  description: "Bandingkan plafon gypsum, PVC, GRC, dan kayu berdasarkan ketahanan lembap, tampilan, biaya, perawatan, serta ruang yang cocok."
 excerpt: "Gypsum rapi, PVC tahan air, GRC kuat, kayu hangat. Perbandingan jenis plafon rumah agar Anda memilih material yang tepat untuk setiap ruangan."
 category: konstruksi
 image: interior/ruang-keluarga.jpg

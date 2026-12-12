@@ -3,8 +3,8 @@ translationKey: post-damp-walls
 slug: dinding-rumah-lembap
 title: "Dinding Rumah Lembap dan Rembes: Penyebab, Cara Mengenali, dan Solusinya"
 seo:
-  title: "Dinding Rumah Lembap & Rembes: Penyebab dan Solusi"
-  description: "Penyebab dinding rumah lembap dan rembes: air naik dari tanah, rembesan dari luar, dan kondensasi. Cara mengenali jenisnya dan solusi yang tepat."
+  title: "Dinding Rumah Lembap dan Rembes: Penyebab & Solusi"
+  description: "Kenali penyebab dinding lembap: rembesan hujan, kapilaritas dari tanah, kebocoran pipa, atau kondensasi. Pilih solusi berdasarkan sumbernya."
 excerpt: "Cat menggelembung, noda jamur, dan bau apak biasanya tanda dinding lembap. Kenali tiga penyebab utamanya, karena solusinya berbeda untuk tiap penyebab."
 category: maintenance
 image: about/interior-ruang-makan.jpg

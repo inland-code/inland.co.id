@@ -3,8 +3,8 @@ translationKey: post-concrete-roof-waterproofing
 slug: concrete-roof-deck-waterproofing
 title: "Concrete Roof Deck Waterproofing: Types, Application, and Cost Factors"
 seo:
-  title: "Concrete Deck Waterproofing: Types and Cost Factors"
-  description: "A guide to waterproofing concrete roof decks: cementitious coatings, elastic coatings and membranes, correct application, flood testing, and what drives the cost."
+  title: "Concrete Deck Waterproofing: Types, Steps & Cost"
+  description: "Learn the types of concrete deck waterproofing, surface preparation, coating or membrane application, flood testing, and cost factors."
 excerpt: "A leaking concrete deck damages the ceilings and walls below it. The types of waterproofing, how to apply it properly, and what determines the cost."
 category: konstruksi
 image: pembangunan/hero-pengecoran-dak.jpg

@@ -3,8 +3,8 @@ translationKey: post-subsidized-house-renovation
 slug: subsidized-house-renovation
 title: "Renovating a Type 36 Subsidized House: Rules, Limits, and Layout Ideas"
 seo:
-  title: "Subsidized House Renovation in Indonesia: Rules"
-  description: "Can a subsidized house in Indonesia be renovated? The rules and limits, when to inform the bank, priorities for a type 36 house, and ideas to add space."
+  title: "Renovating a Subsidised House: Rules, Permits & Safe Ideas"
+  description: "Can a subsidised house be renovated? Learn the limits on changes, financing terms, local permits, and renovation priorities for a type 36 home."
 excerpt: "Subsidized houses can be renovated, but there are limits. The rules to check, the work to prioritise, and layout ideas for a type 36 house."
 category: arsitektur
 image: about/hero-rumah-klasik.jpg

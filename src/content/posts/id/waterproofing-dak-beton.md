@@ -3,8 +3,8 @@ translationKey: post-concrete-roof-waterproofing
 slug: waterproofing-dak-beton
 title: "Waterproofing Dak Beton: Jenis, Cara Aplikasi, dan Faktor Biayanya"
 seo:
-  title: "Waterproofing Dak Beton: Jenis, Cara, dan Biaya"
-  description: "Panduan waterproofing dak beton: coating semen, coating elastis, dan membran, langkah aplikasi yang benar, uji rendam, serta faktor penentu biaya."
+  title: "Waterproofing Dak Beton: Jenis, Tahapan & Biaya"
+  description: "Pelajari jenis waterproofing dak beton, persiapan permukaan, aplikasi coating atau membran, uji rendam, dan faktor biaya."
 excerpt: "Dak beton yang bocor merusak plafon dan dinding di bawahnya. Kenali jenis waterproofing, cara aplikasi yang benar, dan apa saja yang menentukan biayanya."
 category: konstruksi
 image: pembangunan/hero-pengecoran-dak.jpg

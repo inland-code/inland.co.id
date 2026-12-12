@@ -4,8 +4,8 @@ slug: konstruksi-proses-sejarah-dan-peran-penting-dalam-pembangunan-infrastruktu
 slugVerified: true
 title: "Konstruksi: Proses, Sejarah, dan Peran Penting dalam Pembangunan Infrastruktur"
 seo:
-  title: "Konstruksi: Proses, Sejarah & Peran dalam Infrastruktur"
-  description: Memahami proses konstruksi, sejarah perkembangannya, dan peran pentingnya dalam pembangunan infrastruktur modern.
+  title: "Proses Konstruksi: Tahapan dan Perannya dalam Pembangunan"
+  description: "Pahami tahapan proses konstruksi dari perencanaan, desain, pengadaan, pelaksanaan, pengawasan, hingga serah terima proyek."
 excerpt: Memahami tahapan proses konstruksi, sejarah perkembangannya, serta perannya dalam pembangunan infrastruktur.
 category: konstruksi
 image: articles/konstruksi.jpg

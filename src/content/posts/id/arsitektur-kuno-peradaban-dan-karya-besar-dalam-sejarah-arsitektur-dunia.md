@@ -4,8 +4,8 @@ slug: arsitektur-kuno-peradaban-dan-karya-besar-dalam-sejarah-arsitektur-dunia
 slugVerified: true
 title: "Arsitektur Kuno: Peradaban dan Karya Besar dalam Sejarah Arsitektur Dunia"
 seo:
-  title: "Arsitektur Kuno: Peradaban & Karya Besar Dunia"
-  description: Menjelajahi arsitektur kuno Mesir, Mesopotamia, Yunani, Romawi, India, Tiongkok, dan Mesoamerika serta pengaruhnya pada desain modern.
+  title: "Arsitektur Kuno: Peradaban dan Karya Besar Dunia"
+  description: "Jelajahi arsitektur Mesir, Mesopotamia, Yunani, Romawi, India, Tiongkok, dan Mesoamerika serta pengaruhnya pada bangunan masa kini."
 excerpt: Menjelajahi karya besar arsitektur peradaban kuno dan bagaimana prinsip-prinsipnya masih membentuk desain dan konstruksi modern.
 category: arsitektur
 image: articles/arsitektur-kuno.jpg

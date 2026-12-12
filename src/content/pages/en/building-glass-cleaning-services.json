@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "High-Rise Glass Cleaning with Rope Access",
-    "description": "Inland high-rise glass cleaning by certified rope access technicians: safe, fast and cost-effective with no scaffolding needed."
+    "title": "Building Glass Cleaning with Rope Access | Inland",
+    "description": "Building glass cleaning using rope access. Access, personnel, ground protection, and work procedures are planned around the building’s conditions."
   },
   "hero": {
-    "title": "Rope Access Building Glass Cleaning by Inland",
-    "body": "High-rise buildings need special care, especially for exterior cleaning such as glass and facade walls. Inland provides building cleaning using rope access, a safe and efficient technique to reach hard-to-access areas without scaffolding.",
+    "title": "Building Glass Cleaning with Rope Access",
+    "body": "For buildings with facade areas that are hard to reach, rope access can be one option. Its suitability is assessed based on the structure, anchor points, facade shape, weather, and risk control.",
     "image": "kaca/hero-pembersihan-kaca.jpg",
     "imageAlt": "Inland rope access technicians cleaning high-rise glass",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -28,89 +28,58 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Advantages of Rope Access",
+      "title": "What Is Rope Access?",
       "tone": "light",
       "imageSide": "right",
       "image": "kaca/fasad-louver.jpg",
       "imageAlt": "Rope access technicians on a louvred facade",
-      "numbered": false,
+      "numbered": true,
       "items": [
         {
-          "title": "Fast and Efficient",
-          "text": "Rope access lets our technicians move freely around the building, saving the time needed to erect and dismantle scaffolding — faster cleaning without compromising quality."
+          "title": "Rope-based access",
+          "text": "Rope access is a way of working at height using a rope system and specific safety procedures."
         },
         {
-          "title": "Proven Safety",
-          "text": "Certified technicians work with standard safety equipment and twin-rope systems."
-        },
-        {
-          "title": "Cost Saving",
-          "text": "No scaffolding or extra gondolas means a more efficient budget."
-        },
-        {
-          "title": "Suits Any Building",
-          "text": "Offices, apartments, hotels, and facades with complex shapes."
+          "title": "No full scaffolding",
+          "text": "It can reach facade areas without full scaffolding, where site conditions and the access system allow."
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Building Cleaning Services We Offer",
-      "tone": "brand",
+      "title": "Work Stages",
+      "tone": "light",
       "imageSide": "left",
       "image": "services/hero-rope-access-kaca.jpg",
       "imageAlt": "Technician cleaning glass panels",
       "numbered": true,
       "items": [
         {
-          "title": "Building Glass Cleaning",
-          "text": "Building glass gets dirty from dust, pollution, and moss. Our high-quality glass cleaning leaves your building looking clean, bright, and professional."
+          "title": "Review",
+          "text": "Reviewing the building, access, and anchor points."
         },
         {
-          "title": "Exterior Wall Cleaning",
-          "text": "ACP, granite, and painted walls cleaned of stains and mould."
+          "title": "Risk assessment",
+          "text": "Identifying hazards and assessing risk."
         },
         {
-          "title": "Sunshade & Decorative Facade Cleaning",
-          "text": "Hard-to-reach facade elements cleaned safely using rope access."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Our Rope Access Cleaning Process",
-      "tone": "light",
-      "imageSide": "right",
-      "image": "kaca/teknisi-rope-access.jpg",
-      "imageAlt": "Rope access technician working at height",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Site Survey & Consultation",
-          "text": "We survey the building to assess cleaning needs and surfaces and choose the best tools and techniques."
+          "title": "Planning",
+          "text": "Choosing the method, personnel, equipment, and ground-level protection."
         },
         {
-          "title": "Planning & Scheduling",
-          "text": "Work is scheduled to avoid disrupting building activity."
+          "title": "Execution",
+          "text": "Following the approved work procedure."
         },
         {
-          "title": "Rope Access Cleaning",
-          "text": "Technicians work systematically from top to bottom with safe equipment and cleaning agents."
-        },
-        {
-          "title": "Supervision & Quality Control",
-          "text": "A supervisor checks the result in every area."
-        },
-        {
-          "title": "Completion & Report",
-          "text": "A report with documentation is handed to building management."
+          "title": "Documentation",
+          "text": "Inspecting and documenting the results."
         }
       ]
     },
     {
       "type": "banner",
-      "title": "Safety Is Our Priority",
-      "text": "We understand the importance of safety when working at height. Inland applies the highest safety standards on every building cleaning project. Our technicians are fully equipped with protective gear and follow strict safety procedures to protect themselves and everyone around them."
+      "title": "When Is This Method Considered?",
+      "text": "Rope access can be considered for tall or confined facade areas that are hard to reach by other methods. The final decision should be backed by a technical and safety assessment."
     },
     {
       "type": "table",
@@ -122,32 +91,32 @@
         ["Mould / heavy scale on glass", "IDR 50,000 – 80,000 / m²", "Special chemicals and repeated passes"]
       ],
       "note": "*General Greater Jakarta market ranges for 2026 compiled from various providers — not an official Inland quote. Exact pricing follows a site survey. Cost drivers: glass area, level of dirt, height, facade shape, and schedule.",
-      "eyebrow": "Cost"
+      "eyebrow": "Cost",
+      "intro": "For a quote, include the building height, address, facade photos, area, type of work, building operating hours, and any access restrictions."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Frequently Asked Questions",
       "items": [
         {
           "q": "How much does building glass cleaning cost per m²?",
-          "a": "As a guide, Greater Jakarta market rates are typically IDR 15,000–50,000 per m², higher for mould-stained glass. Inland quotes an exact price after surveying the area, glass condition, and building height."
+          "a": "As a guide, Greater Jakarta market prices are usually Rp15,000–Rp50,000 per m² and can be higher for heavily stained glass. These are not Inland’s rates; the quote follows a review of area, glass condition, height, and access."
         },
         {
           "q": "How often should building glass be cleaned?",
-          "a": "Usually every 3–6 months; buildings near main roads, industrial areas, or the coast often need more frequent cleaning."
+          "a": "It depends on the location and how dirty the glass gets. Buildings near main roads, industrial areas, or the coast usually need a tighter schedule."
         },
         {
-          "q": "Is rope access safe?",
-          "a": "Yes. Work is carried out by certified technicians using twin-rope systems, standard safety equipment, and strict procedures."
+          "q": "How is safety managed?",
+          "a": "Work at height requires competent personnel, work procedures, suitable equipment, ground-level protection, a communication plan, and emergency readiness. The relevant documents and competencies are confirmed for each project."
         },
         {
           "q": "Will cleaning disrupt building activity?",
-          "a": "No. We schedule the work with building management so normal activity can continue."
+          "a": "The schedule and work areas are planned with building management to reduce disruption."
         },
         {
           "q": "Which buildings can you clean?",
-          "a": "Offices, apartments, hotels, hospitals, and commercial buildings with glass, ACP, or granite facades."
+          "a": "Offices, apartments, hotels, hospitals, and commercial buildings with glass, ACP, or granite facades, once the access method has been assessed."
         }
       ]
     },
@@ -163,13 +132,14 @@
     },
     {
       "type": "cta",
-      "title": "A Cleaner, More Professional Building with Inland",
-      "text": "Regular cleaning protects your building’s appearance and value. Contact us for a free consultation and our best quote for safe, efficient rope access cleaning.",
+      "title": "Send Your Building Details for an Initial Review",
+      "text": "The Inland team will discuss possible work methods and the technical information needed.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Glass Cleaning"
 }

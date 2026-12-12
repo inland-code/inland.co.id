@@ -3,8 +3,8 @@ translationKey: post-biaya-renovasi-rumah-per-meter
 slug: house-renovation-cost-per-square-meter
 title: "House Renovation Cost per Square Meter in Greater Jakarta (2026): Breakdown and Ways to Save"
 seo:
-  title: House Renovation Cost per m² in Greater Jakarta 2026
-  description: 2026 market ranges for house renovation cost per m² in Greater Jakarta for light, medium, and major renovations, plus key cost factors and ways to save.
+  title: "House Renovation Cost per m²: Light, Medium & Major"
+  description: "Learn typical house renovation costs per m² for light, medium, and major work, and the factors that shape the cost plan."
 excerpt: How much does a house renovation cost per square meter in 2026? See typical market ranges for light, medium, and major renovations in Greater Jakarta, what drives the cost, and how to keep your budget under control.
 category: konstruksi
 image: pembangunan/progres-dinding.jpg
