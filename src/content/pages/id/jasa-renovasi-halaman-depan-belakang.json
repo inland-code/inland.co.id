@@ -110,6 +110,16 @@
     },
     {
       "type": "cta",
+      "title": "Mau Pasang Kanopi Kaca di Carport atau Teras?",
+      "text": "Untuk kanopi kaca rangka besi hollow, kami punya brand spesialis dalam grup Inland: Kanopikaca. Fabrikasi di workshop sendiri dan pemasangan di Jabodetabek.",
+      "button": {
+        "label": "Lihat Kanopi Kaca Carport",
+        "href": "https://kanopikaca.id/kanopi-kaca-carport/"
+      },
+      "tone": "brand"
+    },
+    {
+      "type": "cta",
       "title": "Konsultasi Renovasi Halaman Depan & Belakang Gratis",
       "text": "Ceritakan rencana Anda dan dapatkan survei serta estimasi biaya renovasi halaman depan & belakang dari tim Inland.",
       "button": {

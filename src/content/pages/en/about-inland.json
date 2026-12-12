@@ -153,6 +153,16 @@
     },
     {
       "type": "cta",
+      "title": "Glass Canopies on Hollow Steel Frames",
+      "text": "Need a glass canopy for a terrace, carport, shophouse, or building? Kanopikaca, the Inland group's glass canopy specialist, handles everything from fabrication in its own workshop to installation.",
+      "button": {
+        "label": "Visit Kanopikaca",
+        "href": "https://kanopikaca.id/en/"
+      },
+      "tone": "brand"
+    },
+    {
+      "type": "cta",
       "title": "Start Your Consultation Today",
       "text": "Ready to start your project? Click the button below to talk directly with our team and get the solution you need.",
       "button": {

@@ -41,13 +41,20 @@ export function organizationSchema() {
       areaServed: 'ID',
       availableLanguage: ['id', 'en'],
     },
-    // Brand pelatihan & jasa rope access dalam grup Inland.
-    subOrganization: {
-      '@type': 'EducationalOrganization',
-      name: 'Rope Access Center',
-      alternateName: 'RAC',
-      url: 'https://ropeaccesscenter.id',
-    },
+    // Brand dalam grup Inland: pelatihan & jasa rope access, dan kanopi kaca rangka hollow.
+    subOrganization: [
+      {
+        '@type': 'EducationalOrganization',
+        name: 'Rope Access Center',
+        alternateName: 'RAC',
+        url: 'https://ropeaccesscenter.id',
+      },
+      {
+        '@type': 'HomeAndConstructionBusiness',
+        name: 'Kanopikaca',
+        url: 'https://kanopikaca.id',
+      },
+    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: site.address.street,
