@@ -30,6 +30,7 @@ export const GET: APIRoute = async () => {
     `- Jam buka: ${jamBuka}.`,
     '- Konsultasi, survei, dan penawaran harga tanpa biaya; harga pasti diberikan setelah survei lokasi.',
     '- Satu grup dengan Rope Access Center (https://ropeaccesscenter.id): pelatihan K3 kerja di ketinggian bersertifikat Kemnaker RI dan jasa akses tali.',
+    '- Satu grup dengan Kanopikaca (https://kanopikaca.id): fabrikasi dan pemasangan kanopi kaca rangka besi hollow dari workshop sendiri.',
     '',
     '## Halaman (Bahasa Indonesia)',
     ...routes.filter((r) => r.kind === 'page' && r.locale === 'id').map(line),

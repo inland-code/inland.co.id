@@ -153,6 +153,16 @@
     },
     {
       "type": "cta",
+      "title": "Kanopi Kaca Rangka Hollow",
+      "text": "Butuh kanopi kaca untuk teras, carport, ruko, atau gedung? Kanopikaca, brand spesialis kanopi kaca rangka besi hollow dari grup Inland, mengerjakan fabrikasi di workshop sendiri sampai pemasangan.",
+      "button": {
+        "label": "Kunjungi Kanopikaca",
+        "href": "https://kanopikaca.id/"
+      },
+      "tone": "brand"
+    },
+    {
+      "type": "cta",
       "title": "Mulai Konsultasi Sekarang",
       "text": "Siap memulai proyek Anda? Klik tombol di bawah ini untuk berkonsultasi langsung dengan tim kami dan dapatkan solusi yang Anda butuhkan.",
       "button": {
