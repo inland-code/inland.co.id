@@ -3,8 +3,8 @@ translationKey: post-bathroom-leak
 slug: kamar-mandi-bocor-rembes
 title: "Kamar Mandi Bocor Merembes ke Bawah: Penyebab dan Cara Mengatasinya"
 seo:
-  title: "Kamar Mandi Bocor Merembes: Penyebab & Solusinya"
-  description: "Kamar mandi lantai atas bocor hingga plafon bawah bernoda? Kenali penyebabnya: waterproofing, nat keramik, pipa, dan floor drain, serta cara perbaikannya."
+  title: "Kamar Mandi Bocor ke Lantai Bawah: Penyebab & Solusi"
+  description: "Kamar mandi lantai atas bocor ke plafon bawah? Kenali sumber dari waterproofing, nat, pipa, floor drain, dan kloset serta cara pemeriksaannya."
 excerpt: "Noda di plafon tepat di bawah kamar mandi hampir selalu berarti ada air yang lolos. Kenali empat sumber utamanya dan urutan perbaikan yang benar."
 category: maintenance
 image: pembangunan/progres-dinding.jpg

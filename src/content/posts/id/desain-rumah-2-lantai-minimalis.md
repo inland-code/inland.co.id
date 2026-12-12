@@ -3,8 +3,8 @@ translationKey: post-two-storey-house
 slug: desain-rumah-2-lantai-minimalis
 title: "Desain Rumah 2 Lantai Minimalis: Tata Ruang, Tangga, dan Hal Teknis yang Sering Terlupa"
 seo:
-  title: "Desain Rumah 2 Lantai Minimalis: Tips Tata Ruang"
-  description: "Tips desain rumah 2 lantai minimalis: pembagian ruang atas dan bawah, posisi tangga, pencahayaan, struktur, dan hal teknis sebelum membangun."
+  title: "Desain Rumah 2 Lantai Minimalis: Tata Ruang & Tips"
+  description: "Rencanakan rumah 2 lantai minimalis dengan pembagian ruang, posisi tangga, pencahayaan, ventilasi, struktur, dan kebutuhan keluarga."
 excerpt: "Rumah dua lantai memberi ruang lebih di lahan terbatas. Agar nyaman dan efisien, perhatikan pembagian ruang, posisi tangga, cahaya alami, dan perhitungan struktur sejak awal."
 category: arsitektur
 image: desain-rumah/hero-rumah-2-lantai.jpg

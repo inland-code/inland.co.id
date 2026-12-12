@@ -3,8 +3,8 @@ translationKey: post-penyebab-kaca-gedung-bocor
 slug: penyebab-kaca-gedung-bocor
 title: "Penyebab Kaca Gedung Bocor dan Cara Mengatasinya dengan Re-Sealant"
 seo:
-  title: "Penyebab Kaca Gedung Bocor & Cara Mengatasinya"
-  description: Kenali penyebab kaca gedung bocor — sealant retak akibat UV, pemuaian, dan pemasangan kurang tepat — tanda sealant harus diganti, serta proses re-sealant yang benar.
+  title: "Kaca Gedung Bocor: Penyebab Sealant & Cara Perbaikan"
+  description: "Kenali penyebab kebocoran kaca gedung, tanda sealant rusak, proses pemeriksaan sambungan, dan tahapan re-sealant."
 excerpt: Rembesan di sekitar kaca gedung hampir selalu berawal dari sealant yang gagal. Kenali penyebabnya, tanda-tanda sealant harus diganti, dan cara mengatasinya dengan re-sealant.
 category: maintenance
 image: sealant/aplikasi-sealant.jpg

@@ -84,7 +84,7 @@
     {
       "type": "cta",
       "title": "Jadwalkan Perawatan Gedung Anda",
-      "text": "Hubungi kami untuk survei lokasi dan penawaran harga terbaik.",
+      "text": "Hubungi kami untuk survei lokasi dan penawaran.",
       "button": {
         "label": "Konsultasi Sekarang",
         "href": "#whatsapp"

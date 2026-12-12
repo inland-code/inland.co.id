@@ -3,8 +3,8 @@ translationKey: post-building-maintenance-schedule
 slug: building-maintenance-schedule
 title: "Building Maintenance Schedule: Daily, Monthly, and Annual Checklists for Managers"
 seo:
-  title: "Building Maintenance Schedule: A Checklist for Managers"
-  description: "A sample building maintenance schedule for managers: daily, monthly, six-monthly, and annual checks for facade, glass, sealant, roof, and regulations."
+  title: "Building Maintenance Schedule: Monthly & Yearly Checklist"
+  description: "Build a maintenance schedule for glass, facades, sealant, roofs, building services, and shared areas with a regular checklist."
 excerpt: "Scheduled building maintenance costs less than emergency repairs. A sample checklist from daily to annual, focused on the building exterior."
 category: maintenance
 image: gallery/perawatan-01.jpg

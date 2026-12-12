@@ -5,12 +5,12 @@
   "slugVerified": true,
   "contentStatus": "draft",
   "seo": {
-    "title": "Jasa Pembersihan Kaca Gedung Tinggi Bersertifikasi Rope Access",
-    "description": "Jasa pembersihan kaca gedung tinggi dan bertingkat oleh teknisi rope access bersertifikat. Aman, cepat, hemat biaya tanpa scaffolding."
+    "title": "Jasa Pembersihan Kaca Gedung Tinggi | Inland",
+    "description": "Jasa pembersihan kaca gedung dan fasad bertingkat oleh tim Inland. Metode akses disesuaikan dengan tinggi, bentuk bangunan, kondisi lokasi, dan kebutuhan K3."
   },
   "hero": {
-    "title": "Jasa Pembersihan Kaca Gedung Tinggi Bertingkat",
-    "body": "Inland menyediakan jasa pembersihan kaca gedung tinggi dan bertingkat dengan teknisi bersertifikasi rope access. Aman, cepat, dan hemat biaya tanpa scaffolding, untuk perkantoran, apartemen, hotel, dan gedung komersial.",
+    "title": "Jasa Pembersihan Kaca Gedung dan Fasad",
+    "body": "Kaca gedung yang terpapar debu, polusi, dan cuaca membutuhkan jadwal pembersihan yang terencana. Inland menyediakan layanan pembersihan kaca dan fasad dengan metode kerja yang ditentukan setelah peninjauan kondisi gedung.",
     "image": "gallery/perawatan-01.jpg",
     "imageAlt": "Teknisi rope access Inland membersihkan kaca gedung bertingkat",
     "ctas": [
@@ -20,7 +20,7 @@
         "variant": "light"
       },
       {
-        "label": "Konsultasi Gratis",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -29,51 +29,52 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Layanan Pembersihan Gedung yang Kami Tawarkan",
-      "tone": "brand",
-      "imageSide": "left",
+      "eyebrow": "Metode",
+      "title": "Penentuan Metode Kerja",
+      "tone": "light",
+      "imageSide": "right",
       "image": "services/hero-rope-access-kaca.jpg",
       "imageAlt": "Teknisi membersihkan panel kaca gedung",
       "numbered": true,
       "items": [
         {
-          "title": "Pembersihan Kaca Gedung",
-          "text": "Kaca gedung sering kali kotor karena debu, polusi, atau lumut. Kami menawarkan pembersihan kaca berkualitas tinggi, menjadikan gedung Anda tampak bersih, terang, dan profesional."
+          "title": "Pilihan metode akses",
+          "text": "Rope access, gondola, atau sistem akses lain, sesuai kondisi gedung."
         },
         {
-          "title": "Pembersihan Dinding Eksterior",
-          "text": "Dinding ACP, granit, maupun cat eksterior dibersihkan dari noda dan jamur."
+          "title": "Dasar penentuan",
+          "text": "Tinggi bangunan, bentuk fasad, titik jangkar, akses lokasi, dan analisis risiko."
         },
         {
-          "title": "Pembersihan Pelindung Matahari (Sunshades) dan Fasad Dekoratif",
-          "text": "Elemen fasad yang sulit dijangkau dibersihkan dengan aman menggunakan rope access."
+          "title": "Bukan soal harga saja",
+          "text": "Metode tidak ditentukan hanya berdasarkan harga atau kecepatan."
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Keunggulan Metode Akses Tali",
+      "title": "Lingkup Layanan",
       "tone": "light",
-      "imageSide": "right",
+      "imageSide": "left",
       "image": "kaca/fasad-louver.jpg",
       "imageAlt": "Teknisi rope access di fasad louver gedung",
-      "numbered": false,
+      "numbered": true,
       "items": [
         {
-          "title": "Efisien dan Cepat",
-          "text": "Metode akses tali memungkinkan teknisi kami untuk bergerak lebih leluasa di sekitar gedung, menghemat waktu yang biasanya dibutuhkan untuk pemasangan dan pembongkaran scaffolding. Ini membuat proses pembersihan lebih cepat tanpa mengurangi kualitas hasil."
+          "title": "Kaca eksterior",
+          "text": "Pembersihan panel kaca eksterior."
         },
         {
-          "title": "Keamanan Terjamin",
-          "text": "Teknisi bersertifikat bekerja dengan peralatan standar keselamatan dan sistem tali ganda."
+          "title": "Area fasad",
+          "text": "Pembersihan area fasad sesuai material dan metode yang disepakati."
         },
         {
-          "title": "Menghemat Biaya",
-          "text": "Tanpa scaffolding atau gondola tambahan, biaya pekerjaan menjadi lebih efisien."
+          "title": "Pemeriksaan visual",
+          "text": "Pemeriksaan visual kondisi sealant atau sambungan yang terlihat selama pekerjaan, jika termasuk lingkup."
         },
         {
-          "title": "Fleksibel untuk Berbagai Jenis Gedung",
-          "text": "Cocok untuk gedung perkantoran, apartemen, hotel, hingga fasad dengan bentuk rumit."
+          "title": "Laporan",
+          "text": "Pelaporan area yang memerlukan pemeriksaan atau perbaikan lanjutan."
         }
       ]
     },
@@ -99,40 +100,9 @@
       ]
     },
     {
-      "type": "accordion-media",
-      "title": "Proses Pembersihan dengan Metode Akses Tali",
-      "tone": "light",
-      "imageSide": "right",
-      "image": "kaca/teknisi-rope-access.jpg",
-      "imageAlt": "Teknisi rope access berseragam oranye bekerja di ketinggian",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Survey Lokasi dan Konsultasi",
-          "text": "Kami akan melakukan survei terhadap kondisi gedung untuk menilai kebutuhan pembersihan, jenis permukaan yang akan dibersihkan, dan menentukan alat serta teknik terbaik yang akan digunakan."
-        },
-        {
-          "title": "Perencanaan dan Jadwal Pembersihan",
-          "text": "Jadwal disusun agar tidak mengganggu aktivitas gedung."
-        },
-        {
-          "title": "Pembersihan dengan Metode Akses Tali",
-          "text": "Teknisi bekerja sistematis dari atas ke bawah dengan peralatan dan bahan pembersih yang aman."
-        },
-        {
-          "title": "Pengawasan dan Kontrol Kualitas",
-          "text": "Supervisor memeriksa hasil di setiap area."
-        },
-        {
-          "title": "Penyelesaian dan Laporan Pembersihan",
-          "text": "Laporan dan dokumentasi pekerjaan diserahkan kepada pengelola gedung."
-        }
-      ]
-    },
-    {
       "type": "banner",
-      "title": "Keamanan adalah Prioritas Kami",
-      "text": "Kami memahami pentingnya keselamatan dalam pekerjaan di ketinggian. Inland menerapkan standar keselamatan tertinggi dalam setiap proyek pembersihan gedung yang kami lakukan. Teknisi kami dibekali dengan peralatan pelindung lengkap dan selalu mematuhi prosedur keamanan yang ketat untuk memastikan keselamatan mereka dan lingkungan di sekitarnya."
+      "title": "Keselamatan dan Persiapan",
+      "text": "Pekerjaan di ketinggian membutuhkan personel kompeten, prosedur kerja, peralatan yang sesuai, pengamanan area bawah, rencana komunikasi, dan kesiapan tanggap darurat. Dokumen dan kompetensi yang relevan perlu dikonfirmasi untuk setiap proyek."
     },
     {
       "type": "table",
@@ -144,44 +114,45 @@
         ["Kaca berjamur / berkerak", "Rp50.000 – Rp80.000 / m²", "Butuh bahan khusus dan pengerjaan berulang"]
       ],
       "note": "*Kisaran umum harga pasar di Jabodetabek tahun 2026 yang dihimpun dari berbagai penyedia, bukan penawaran resmi Inland. Harga pasti diberikan setelah survei lokasi. Faktor penentu: total luas kaca, tingkat kotoran, ketinggian, bentuk fasad, dan jadwal kerja.",
-      "eyebrow": "Biaya"
+      "eyebrow": "Biaya",
+      "intro": "Faktor penawaran: luas dan tinggi fasad, jenis kaca dan tingkat kotoran, akses serta metode kerja, kebutuhan pengamanan area dan jadwal kerja, serta frekuensi layanan dan lingkup tambahan."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Pertanyaan yang Sering Diajukan",
       "items": [
         {
           "q": "Berapa biaya pembersihan kaca gedung per m²?",
-          "a": "Sebagai gambaran, harga pasar di Jabodetabek umumnya Rp15.000–Rp50.000 per m², dan bisa lebih tinggi untuk kaca berjamur. Inland memberikan harga pasti setelah survei luas, kondisi kaca, dan ketinggian gedung."
+          "a": "Sebagai gambaran, harga pasar di Jabodetabek umumnya Rp15.000–Rp50.000 per m² dan bisa lebih tinggi untuk kaca berjamur. Angka ini bukan tarif Inland; penawaran disusun setelah luas, kondisi kaca, ketinggian, dan akses ditinjau."
         },
         {
           "q": "Seberapa sering kaca gedung perlu dibersihkan?",
-          "a": "Umumnya setiap 3–6 bulan. Gedung di dekat jalan raya, area industri, atau pesisir biasanya perlu jadwal lebih rapat."
+          "a": "Bergantung pada lokasi dan tingkat kotoran. Gedung di dekat jalan raya, area industri, atau pesisir biasanya perlu jadwal lebih rapat."
         },
         {
-          "q": "Apakah metode rope access aman?",
-          "a": "Ya. Pekerjaan dilakukan oleh teknisi bersertifikat dengan sistem tali ganda dan peralatan keselamatan standar, serta prosedur kerja yang ketat."
+          "q": "Bagaimana keselamatan pekerjaan diatur?",
+          "a": "Pekerjaan di ketinggian membutuhkan personel kompeten, prosedur kerja, peralatan yang sesuai, pengamanan area bawah, rencana komunikasi, dan kesiapan tanggap darurat. Dokumen dan kompetensi yang relevan dikonfirmasi untuk setiap proyek."
         },
         {
           "q": "Apakah pembersihan mengganggu aktivitas gedung?",
-          "a": "Tidak. Jadwal pembersihan disusun bersama pengelola gedung agar aktivitas tetap berjalan normal."
+          "a": "Jadwal dan area kerja disusun bersama pengelola gedung untuk mengurangi gangguan terhadap aktivitas."
         },
         {
           "q": "Gedung seperti apa yang bisa dibersihkan?",
-          "a": "Perkantoran, apartemen, hotel, rumah sakit, dan gedung komersial dengan fasad kaca, ACP, maupun granit."
+          "a": "Perkantoran, apartemen, hotel, rumah sakit, dan gedung komersial dengan fasad kaca, ACP, maupun granit, setelah metode akses dinilai sesuai."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Gedung Anda Terlihat Lebih Bersih dan Profesional dengan Inland",
-      "text": "Pembersihan gedung yang rutin akan menjaga tampilan dan nilai properti Anda. Inland siap membantu Anda dengan layanan pembersihan gedung berkualitas tinggi menggunakan metode akses tali yang aman dan efisien. Hubungi kami sekarang untuk mendapatkan konsultasi gratis dan penawaran harga terbaik.",
+      "title": "Ajukan Peninjauan Pembersihan Kaca",
+      "text": "Kirim alamat, tinggi bangunan, foto fasad, perkiraan luas kaca, dan jadwal yang diinginkan.",
       "button": {
-        "label": "Konsultasi Sekarang",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Pembersihan Kaca Gedung"
 }

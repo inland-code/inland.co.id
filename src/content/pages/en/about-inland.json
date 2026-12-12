@@ -4,12 +4,12 @@
   "template": "about",
   "slugVerified": true,
   "seo": {
-    "title": "About Inland - Architect, Contractor & Maintenance",
-    "description": "Get to know Inland: an architecture, construction and maintenance company guided by integrity, quality and sustainability."
+    "title": "About Inland | Architecture, Construction & Maintenance",
+    "description": "Get to know Inland, an architecture, construction, and building maintenance company. See our service focus, how we work, and the brands in the Inland group."
   },
   "hero": {
     "title": "About Inland",
-    "body": "Inland is a company specialising in architecture, construction, and maintenance, committed to delivering the best solution in every aspect of building. We serve individuals and businesses with a professional, quality-driven approach.",
+    "body": "Inland works in architecture, construction, and building maintenance. We support residential and commercial projects through planning, construction, renovation, and building care.",
     "image": "about/hero-rumah-klasik.jpg",
     "imageAlt": "Modern classic house facade designed by Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -30,72 +30,32 @@
       "type": "value-cards",
       "items": [
         {
-          "title": "Vision",
-          "text": "To lead the architecture, construction, and maintenance industry by delivering results that exceed client expectations."
+          "title": "What We Do",
+          "text": "Inland’s services cover architect and interior design, construction and renovation, and building maintenance and facade work. Every job starts by understanding the building’s function, the site conditions, the client’s goals, and the scope required.",
+          "bullets": []
         },
         {
-          "title": "Mission",
+          "title": "How We Work",
           "bullets": [
             {
-              "title": "Design Innovation",
-              "text": "Delivering modern, creative, and functional architectural design for homes and businesses."
+              "title": "Transparency",
+              "text": "Scope, specifications, and costs are discussed before work is agreed."
             },
             {
-              "title": "Quality Construction",
-              "text": "Completing construction projects to the highest standards of safety, comfort, and aesthetics."
+              "title": "Attention to detail",
+              "text": "Design details, materials, methods, and site conditions are handled to suit each project type."
             },
             {
-              "title": "Reliable Maintenance",
-              "text": "Providing efficient, dependable building maintenance that keeps buildings looking and working at their best."
-            }
-          ]
-        },
-        {
-          "title": "Values",
-          "bullets": [
-            {
-              "title": "Integrity",
-              "text": "We earn our clients’ trust through honest and transparent service."
-            },
-            {
-              "title": "Quality",
-              "text": "We are committed to high-quality results in every project we take on."
+              "title": "Collaboration",
+              "text": "Key decisions are discussed with the client and other parties involved."
             },
             {
               "title": "Sustainability",
-              "text": "Every design and build we deliver takes environmental sustainability into account."
+              "text": "Design and construction choices consider function, durability, and efficient use of the building."
             }
           ]
         }
       ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Why Inland?",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "about/interior-ruang-makan.jpg",
-      "imageAlt": "Modern dining room interior with staircase designed by Inland",
-      "numbered": false,
-      "items": [
-        {
-          "title": "Broad Experience",
-          "text": "Over the years we have handled projects ranging from private homes to commercial buildings."
-        },
-        {
-          "title": "Professional Team",
-          "text": "Our architects, contractors, and technicians are trained and experienced, including certified rope access technicians for work at height."
-        },
-        {
-          "title": "Tailored Approach",
-          "text": "Every project is designed around your needs, style, and budget — never a one-size-fits-all solution."
-        },
-        {
-          "title": "Modern Technology",
-          "text": "We use 3D visualisation, modern materials, and up-to-date equipment for more precise, efficient results."
-        }
-      ],
-      "eyebrow": "Why us"
     },
     {
       "type": "stats",
@@ -144,7 +104,7 @@
     {
       "type": "cta",
       "title": "Certified Technicians & Kemnaker Training",
-      "text": "Need Kemnaker-certified TKPK/TKBT training for your team, standby rescue, or extra rope access technicians? Talk to Rope Access Center (RAC), the rope access training and services brand of the Inland group.",
+      "text": "Rope Access Center (RAC) provides training and work-at-height services using rope access, including Kemnaker RI-certified TKPK/TKBT training.",
       "button": {
         "label": "Visit Rope Access Center",
         "href": "https://ropeaccesscenter.id/en/training/"
@@ -154,7 +114,7 @@
     {
       "type": "cta",
       "title": "Glass Canopies on Hollow Steel Frames",
-      "text": "Need a glass canopy for a terrace, carport, shophouse, or building? Kanopikaca, the Inland group's glass canopy specialist, handles everything from fabrication in its own workshop to installation.",
+      "text": "Kanopikaca focuses on making and installing glass canopies on hollow steel frames for homes, carports, shophouses, and buildings.",
       "button": {
         "label": "Visit Kanopikaca",
         "href": "https://kanopikaca.id/en/"
@@ -163,10 +123,10 @@
     },
     {
       "type": "cta",
-      "title": "Start Your Consultation Today",
-      "text": "Ready to start your project? Click the button below to talk directly with our team and get the solution you need.",
+      "title": "Find the Right Service",
+      "text": "Want to know which service fits your property? Contact Inland with a short description of your project to start the conversation.",
       "button": {
-        "label": "Free Consultation",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"

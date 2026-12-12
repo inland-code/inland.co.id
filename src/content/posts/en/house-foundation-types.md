@@ -3,8 +3,8 @@ translationKey: post-foundation-types
 slug: house-foundation-types
 title: "House Foundation Types: Rubble Stone, Pad Footing, Strauss Pile, and Bored Pile — Which Fits?"
 seo:
-  title: "House Foundation Types and How to Choose One"
-  description: "Common house foundations in Indonesia: rubble stone, pad footing, Strauss pile, and bored pile. Strengths, limits, and how to choose by soil and storeys."
+  title: "House Foundation Types: Stone, Footplate & Bored Pile"
+  description: "Learn about house foundation types such as rubble stone, footplate, Strauss pile, and bored pile, and the factors behind choosing one."
 excerpt: "The foundation sets the life of the whole building. The foundation types commonly used for houses, when each fits, and why checking the soil matters."
 category: konstruksi
 image: pembangunan/struktur-bata.jpg

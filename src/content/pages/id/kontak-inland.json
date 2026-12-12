@@ -4,8 +4,8 @@
   "template": "contact",
   "slugVerified": true,
   "seo": {
-    "title": "Kontak Inland - Konsultasi Gratis via WhatsApp",
-    "description": "Hubungi Inland di Pamulang, Tangerang Selatan untuk konsultasi gratis jasa arsitek, kontraktor, dan perawatan gedung. Telepon, email, atau WhatsApp."
+    "title": "Kontak Inland | Konsultasi Arsitek & Kontraktor",
+    "description": "Hubungi Inland untuk konsultasi jasa arsitek, desain interior, pembangunan, renovasi, dan perawatan gedung. Kirim lokasi serta kebutuhan proyek."
   },
   "hero": {
     "title": "Kontak Kami",
@@ -37,7 +37,7 @@
     {
       "type": "banner",
       "title": "Kami Siap Membantu Anda!",
-      "text": "Apakah Anda siap untuk memulai proyek baru atau memerlukan bantuan dengan pemeliharaan bangunan Anda? Hubungi kami hari ini dan dapatkan konsultasi gratis!",
+      "text": "Siap memulai proyek baru atau butuh bantuan perawatan bangunan? Kirim lokasi, foto kondisi, dan jenis pekerjaan melalui WhatsApp agar konsultasi awal lebih terarah.",
       "button": {
         "label": "WhatsApp Kami untuk Bantuan Cepat",
         "href": "#whatsapp"

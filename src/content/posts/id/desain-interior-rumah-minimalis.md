@@ -3,8 +3,8 @@ translationKey: post-desain-interior-rumah-minimalis
 slug: desain-interior-rumah-minimalis
 title: "Desain Interior Rumah Minimalis: 12 Ide agar Rumah Kecil Terasa Lega"
 seo:
-  title: "Desain Interior Rumah Minimalis: 12 Ide Rumah Kecil"
-  description: 12 ide desain interior rumah minimalis agar rumah kecil terasa lega — warna, pencahayaan, furnitur multifungsi, penyimpanan built-in, hingga tata ruang terbuka.
+  title: "Desain Interior Rumah Minimalis: 12 Ide Hemat Ruang"
+  description: "Cari ide desain interior rumah minimalis agar ruang terasa lega melalui warna, cahaya, furnitur multifungsi, penyimpanan, dan layout."
 excerpt: Rumah kecil tidak harus terasa sempit. Berikut 12 ide desain interior minimalis yang praktis, mulai dari palet warna, cahaya alami, hingga furnitur multifungsi dan penyimpanan built-in.
 category: arsitektur
 image: interior/ruang-keluarga.jpg

@@ -3,8 +3,8 @@ translationKey: post-biaya-renovasi-rumah-per-meter
 slug: biaya-renovasi-rumah-per-meter
 title: "Biaya Renovasi Rumah per Meter 2026 di Jabodetabek: Rincian dan Cara Menghemat"
 seo:
-  title: Biaya Renovasi Rumah per Meter 2026 di Jabodetabek
-  description: Kisaran biaya renovasi rumah per m² 2026 di Jabodetabek untuk renovasi ringan, sedang, dan berat, plus faktor penentu biaya dan cara menghematnya.
+  title: "Biaya Renovasi Rumah per m²: Ringan, Sedang & Berat"
+  description: "Pelajari kisaran biaya renovasi rumah per m² berdasarkan lingkup ringan, sedang, dan berat serta faktor yang memengaruhi RAB."
 excerpt: Berapa biaya renovasi rumah per meter tahun 2026? Simak kisaran harga renovasi ringan, sedang, dan berat di Jabodetabek, faktor penentunya, serta tips agar anggaran tidak membengkak.
 category: konstruksi
 image: pembangunan/progres-dinding.jpg

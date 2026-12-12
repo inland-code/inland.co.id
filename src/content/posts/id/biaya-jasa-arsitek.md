@@ -3,8 +3,8 @@ translationKey: post-architect-fees
 slug: biaya-jasa-arsitek
 title: "Biaya Jasa Arsitek 2026: Cara Hitung Persentase IAI dan Tarif per Meter"
 seo:
-  title: "Biaya Jasa Arsitek: Persentase IAI & Tarif per Meter"
-  description: "Cara menghitung biaya jasa arsitek: persentase biaya bangunan menurut tabel IAI, kisaran tarif per meter di pasar, apa yang didapat, dan tipsnya."
+  title: "Biaya Jasa Arsitek: Tarif per m² dan Persentase IAI"
+  description: "Pelajari faktor biaya jasa arsitek, model tarif per m² atau persentase proyek, lingkup gambar, revisi, dan pengawasan."
 excerpt: "Berapa biaya jasa arsitek untuk rumah? Ada dua cara hitung yang umum dipakai: persentase dari biaya bangunan dan tarif per meter persegi. Ini penjelasan dan contohnya."
 category: arsitektur
 image: gallery/arsitek-02.jpg

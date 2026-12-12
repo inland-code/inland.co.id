@@ -4,8 +4,8 @@ slug: architecture-history-elements-role-civilization
 slugVerified: true
 title: "Architecture: Its History, Elements, and Role in the Development of Human Civilization"
 seo:
-  title: "Architecture: History, Elements & Role in Civilization"
-  description: The history of architecture from ancient times to today, its core elements — space, form, structure, material, and light — and their functions.
+  title: "History of Architecture: Development, Elements & Role"
+  description: "Learn the history of architecture and its core elements: space, form, structure, material, light, and how buildings relate to society."
 excerpt: The history of architecture through the ages, its core elements, and its physical, psychological, and social functions for people.
 category: arsitektur
 image: articles/arsitektur-sejarah.jpg

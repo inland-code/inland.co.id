@@ -3,8 +3,8 @@ translationKey: post-roof-tiles
 slug: choosing-roof-tiles
 title: "Choosing Roof Tiles: Clay, Ceramic, Concrete, or Metal?"
 seo:
-  title: "Choosing Roof Tiles: Clay, Ceramic, Concrete or Metal"
-  description: "Clay, ceramic, concrete, and metal roof tiles compared: weight, durability, heat, roof pitch, and the frame each needs, so your roof lasts and stays watertight."
+  title: "Roof Tile Types: Clay, Concrete, Ceramic & Metal"
+  description: "Compare clay, concrete, ceramic, and metal roof tiles by weight, durability, heat, roof pitch, and the roof frame they need."
 excerpt: "The type of tile decides roof weight, frame requirements, indoor heat, and leak risk. A comparison of the most common roof tiles in Indonesia."
 category: konstruksi
 image: home/hero-rumah-modern-carport.jpg

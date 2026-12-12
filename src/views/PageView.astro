@@ -8,6 +8,7 @@ import Sections from '@/components/sections/Sections.astro';
 import { alternatesFor, getRoutes, hrefFor, type Route } from '@/lib/routes';
 import { parentKeyOf, relatedForPage, siblingPages } from '@/lib/related';
 import { ogPath } from '@/lib/og';
+import { crumbName } from '@/lib/crumbs';
 import { absoluteUrl, breadcrumbSchema, faqSchema, ORG_ID, serviceSchema } from '@/lib/seo';
 import { t } from '@/i18n/ui';
 
@@ -34,8 +35,8 @@ for (let key = parentKeyOf(route), guard = 0; key && guard < 4; guard++) {
 }
 const crumbs = [
   { name: t(locale, 'breadcrumb.home'), path: homePath },
-  ...ancestors.map((p) => ({ name: p.entry.data.hero.title, path: p.path })),
-  { name: data.hero.title, path: route.path },
+  ...ancestors.map((p) => ({ name: crumbName(p.entry.data), path: p.path })),
+  { name: crumbName(data), path: route.path },
 ];
 
 // Interlinking: artikel & layanan terkait, disisipkan sebelum CTA penutup.

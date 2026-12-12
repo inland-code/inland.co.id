@@ -3,8 +3,8 @@ translationKey: post-foundation-types
 slug: jenis-pondasi-rumah
 title: "Jenis Pondasi Rumah: Batu Kali, Footplat, Strauss Pile, dan Bore Pile — Mana yang Cocok?"
 seo:
-  title: "Jenis Pondasi Rumah dan Cara Memilihnya"
-  description: "Jenis pondasi rumah di Indonesia: batu kali, footplat, strauss pile, dan bore pile. Kelebihan, batasan, dan cara memilih sesuai tanah dan jumlah lantai."
+  title: "Jenis Pondasi Rumah: Batu Kali, Footplat & Bore Pile"
+  description: "Kenali jenis pondasi rumah seperti batu kali, footplat, strauss pile, dan bore pile. Pahami fungsi serta faktor pemilihannya."
 excerpt: "Pondasi menentukan umur seluruh bangunan. Kenali jenis pondasi yang umum dipakai untuk rumah, kapan masing-masing cocok, dan mengapa pemeriksaan tanah penting."
 category: konstruksi
 image: pembangunan/struktur-bata.jpg

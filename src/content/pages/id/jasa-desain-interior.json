@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Jasa Desain Interior Rumah, Kantor & Komersial",
-    "description": "Jasa desain interior Inland: konsultasi, desain konseptual, visualisasi 3D, pengadaan furnitur, hingga pengawasan proyek."
+    "title": "Jasa Desain Interior Rumah, Apartemen & Kantor | Inland",
+    "description": "Jasa desain interior Inland untuk rumah, apartemen, kantor, dan ruang komersial. Mulai dari konsep, tata ruang, visualisasi 3D, hingga dukungan pelaksanaan."
   },
   "hero": {
-    "title": "Jasa Desain Interior oleh Inland",
-    "body": "Inland menyediakan layanan desain interior yang menggabungkan keindahan dan fungsionalitas untuk menciptakan ruang yang nyaman dan mencerminkan karakter Anda. Kami percaya bahwa desain yang baik tidak hanya soal estetika, tetapi juga bagaimana ruangan tersebut mendukung aktivitas sehari-hari, baik di rumah maupun di tempat kerja.",
+    "title": "Jasa Desain Interior untuk Rumah dan Ruang Komersial",
+    "body": "Ruang yang nyaman berawal dari tata letak yang tepat. Inland membantu merancang interior berdasarkan aktivitas pengguna, karakter ruang, kebutuhan penyimpanan, pencahayaan, material, dan anggaran.",
     "image": "interior/hero-dapur.jpg",
     "imageAlt": "Desain interior dapur putih modern karya Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Hubungi Kami",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -28,109 +28,103 @@
   "sections": [
     {
       "type": "accordion-media",
-      "title": "Mengapa Memilih Inland untuk Desain Interior Anda?",
+      "title": "Lingkup Desain Interior",
       "tone": "light",
       "imageSide": "right",
       "image": "interior/ruang-keluarga.jpg",
       "imageAlt": "Desain ruang keluarga modern dengan panel marmer",
-      "numbered": false,
+      "numbered": true,
       "items": [
         {
-          "title": "Pendekatan Personal",
-          "text": "Setiap ruang memiliki cerita dan kebutuhan unik. Kami bekerja sama dengan Anda untuk memahami preferensi, gaya hidup, dan fungsi ruangan, sehingga desain yang kami buat sepenuhnya mencerminkan kepribadian dan kebutuhan Anda."
+          "title": "Konsultasi",
+          "text": "Membahas kebutuhan dan gaya ruang."
         },
         {
-          "title": "Desain Berkelas",
-          "text": "Kami memadukan tren desain terkini dengan prinsip estetika yang abadi untuk menghasilkan ruang yang elegan dan tidak lekang oleh waktu."
+          "title": "Konsep",
+          "text": "Konsep desain, moodboard, dan palet material."
         },
         {
-          "title": "Material Berkualitas",
-          "text": "Kami memilih material yang tahan lama dan sesuai fungsi ruang, sehingga interior tetap indah dan mudah dirawat."
+          "title": "Tata letak",
+          "text": "Pengembangan tata letak furnitur dan pencahayaan."
         },
         {
-          "title": "Detail yang Tepat",
-          "text": "Pencahayaan, warna, tekstur, hingga tata letak furnitur kami rancang dengan teliti agar setiap sudut terasa selaras."
+          "title": "Visualisasi 3D",
+          "text": "Untuk meninjau rancangan sebelum dikerjakan."
+        },
+        {
+          "title": "Gambar detail",
+          "text": "Gambar detail dan rekomendasi material sesuai lingkup."
+        },
+        {
+          "title": "Dukungan pelaksanaan",
+          "text": "Pengadaan furnitur atau pengawasan pelaksanaan, jika termasuk dalam paket."
+        }
+      ]
+    },
+    {
+      "type": "service-cards",
+      "title": "Ruang yang Dapat Dirancang",
+      "items": [
+        {
+          "icon": "home",
+          "title": "Hunian",
+          "text": "Ruang keluarga, kamar tidur, dapur, dan kamar mandi.",
+          "links": []
+        },
+        {
+          "icon": "home",
+          "title": "Apartemen",
+          "text": "Interior apartemen dan hunian vertikal.",
+          "links": []
+        },
+        {
+          "icon": "office",
+          "title": "Kantor",
+          "text": "Kantor dan ruang kerja.",
+          "links": []
+        },
+        {
+          "icon": "store",
+          "title": "Ruang komersial",
+          "text": "Toko, kafe, restoran, serta ruang komersial lain.",
+          "links": []
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Layanan yang Kami Tawarkan",
-      "tone": "brand",
+      "title": "Proses Desain",
+      "tone": "light",
       "imageSide": "left",
       "image": "interior/dapur-island.jpg",
       "imageAlt": "Desain dapur dengan kitchen island marmer",
       "numbered": true,
       "items": [
         {
-          "title": "Konsultasi Desain",
-          "text": "Kami memulai setiap proyek dengan memahami kebutuhan Anda melalui konsultasi yang mendalam. Kami akan membantu Anda merumuskan konsep desain yang sesuai dengan visi dan tujuan Anda."
+          "title": "Diskusi",
+          "text": "Membahas kebutuhan, aktivitas, ukuran, dan anggaran."
         },
         {
-          "title": "Desain Konseptual",
-          "text": "Kami menyusun moodboard, palet warna, dan konsep tata ruang sebagai arah desain yang jelas sebelum detail dikerjakan."
+          "title": "Pengukuran",
+          "text": "Pengukuran dan dokumentasi ruang."
         },
         {
-          "title": "3D Visualisasi",
-          "text": "Anda dapat melihat gambaran nyata ruangan melalui visualisasi 3D sebelum pengerjaan dimulai, sehingga keputusan lebih mudah dan tepat."
+          "title": "Konsep dan layout",
+          "text": "Penyusunan konsep dan layout."
         },
         {
-          "title": "Pengadaan Furnitur dan Dekorasi",
-          "text": "Kami membantu memilih dan mengadakan furnitur, pencahayaan, serta dekorasi yang sesuai dengan konsep desain."
+          "title": "Visualisasi dan revisi",
+          "text": "Visualisasi dan revisi sesuai ketentuan paket."
         },
         {
-          "title": "Pengawasan Proyek",
-          "text": "Tim kami mengawasi pelaksanaan di lapangan agar hasil akhir sesuai desain, standar kualitas, dan jadwal."
-        }
-      ]
-    },
-    {
-      "type": "service-cards",
-      "title": "Ruang yang Kami Desain",
-      "items": [
-        {
-          "icon": "home",
-          "title": "Rumah Tinggal",
-          "text": "Dari ruang tamu, kamar tidur, hingga dapur, kami menghadirkan desain yang menyatu dengan gaya hidup Anda."
-        },
-        {
-          "icon": "office",
-          "title": "Kantor",
-          "text": "Menciptakan lingkungan kerja yang produktif dan inspiratif melalui desain interior yang fungsional dan menarik."
-        },
-        {
-          "icon": "store",
-          "title": "Ruang Komersial",
-          "text": "Baik untuk toko, kafe, atau restoran, kami mendesain ruang komersial yang menarik perhatian pelanggan dan meningkatkan pengalaman mereka."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Proses Kami",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "interior/meja-kopi.jpg",
-      "imageAlt": "Detail meja kopi hitam mengilap di ruang keluarga",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Konsultasi Awal",
-          "text": "Kami mendengarkan visi dan kebutuhan Anda serta mendiskusikan gaya dan konsep desain yang diinginkan."
-        },
-        {
-          "title": "Perancangan dan Visualisasi",
-          "text": "Kami menyusun desain detail dan visualisasi 3D, lalu menyempurnakannya bersama Anda hingga sesuai harapan."
-        },
-        {
-          "title": "Pelaksanaan Desain",
-          "text": "Desain diwujudkan oleh tim berpengalaman dengan pengawasan ketat hingga ruang siap digunakan."
+          "title": "Finalisasi",
+          "text": "Finalisasi gambar dan spesifikasi untuk pelaksanaan."
         }
       ]
     },
     {
       "type": "table",
-      "title": "Estimasi Biaya Jasa Desain Interior",
+      "title": "Biaya Desain Interior",
       "columns": ["Model biaya", "Kisaran harga pasar*", "Keterangan"],
       "rows": [
         ["Fee desain per m²", "Rp150.000 – Rp1.000.000 / m²", "Tergantung kompleksitas dan tingkat kemewahan"],
@@ -138,24 +132,24 @@
         ["Desain + produksi (terima jadi)", "Mulai ±Rp2,5 juta / m²", "Termasuk furnitur custom dan instalasi"]
       ],
       "note": "*Kisaran umum harga pasar di Jabodetabek tahun 2026 yang dihimpun dari berbagai penyedia, bukan penawaran resmi Inland. Harga pasti diberikan setelah survei lokasi.",
-      "eyebrow": "Biaya"
+      "eyebrow": "Biaya",
+      "intro": "Biaya dipengaruhi luas ruang, kompleksitas, detail gambar, jumlah revisi, kebutuhan furnitur custom, serta apakah pekerjaan mencakup pelaksanaan. Minta penawaran dengan rincian output dan batas revisi agar beberapa penyedia dapat dibandingkan secara setara."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Pertanyaan yang Sering Diajukan",
       "items": [
         {
           "q": "Berapa biaya jasa desain interior?",
-          "a": "Sebagai gambaran pasar, fee desain sekitar Rp150 ribu–Rp1 juta per m² atau 5–8% dari anggaran proyek, sedangkan paket desain dan produksi mulai sekitar Rp2,5 juta per m². Inland menyesuaikan paket dengan kebutuhan dan anggaran Anda."
+          "a": "Sebagai gambaran pasar, fee desain sekitar Rp150 ribu–Rp1 juta per m² atau 5–8% dari anggaran proyek, sedangkan paket desain dan produksi mulai sekitar Rp2,5 juta per m². Angka ini bukan tarif Inland; penawaran Inland disusun setelah kebutuhan dan lingkup dibahas."
         },
         {
           "q": "Apa saja yang termasuk dalam jasa desain interior Inland?",
-          "a": "Konsultasi desain, konsep dan moodboard, visualisasi 3D, gambar kerja, rekomendasi material, pengadaan furnitur dan dekorasi, hingga pengawasan pelaksanaan."
+          "a": "Tergantung paket: konsultasi, konsep dan moodboard, visualisasi 3D, gambar detail, rekomendasi material, serta dukungan pengadaan furnitur atau pengawasan pelaksanaan bila disepakati."
         },
         {
           "q": "Apakah saya bisa melihat hasil desain sebelum dikerjakan?",
-          "a": "Bisa. Kami menyiapkan visualisasi 3D sehingga Anda dapat melihat dan merevisi desain sebelum pengerjaan dimulai."
+          "a": "Bisa. Visualisasi 3D disiapkan agar rancangan dapat ditinjau dan direvisi sesuai ketentuan paket sebelum pengerjaan dimulai."
         },
         {
           "q": "Ruang apa saja yang bisa didesain?",
@@ -165,13 +159,14 @@
     },
     {
       "type": "cta",
-      "title": "Konsultasi Desain Interior Sekarang",
-      "text": "Ingin mewujudkan ruang impian Anda? Mulai perjalanan Anda bersama kami. Hubungi tim Inland untuk mendapatkan konsultasi desain interior yang kustom dan berkualitas.",
+      "title": "Mulai Diskusi Desain Interior",
+      "text": "Kirim denah atau ukuran ruang, foto kondisi saat ini, referensi gaya, dan kisaran anggaran. Tim Inland akan membantu membahas kebutuhan desain interior Anda.",
       "button": {
-        "label": "Konsultasi Sekarang",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Jasa Desain Interior"
 }

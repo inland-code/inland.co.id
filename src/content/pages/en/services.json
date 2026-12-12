@@ -4,12 +4,12 @@
   "template": "services",
   "slugVerified": true,
   "seo": {
-    "title": "Inland Services: Architect, Contractor & Building Maintenance",
-    "description": "Inland services: interior and house design, home construction and renovation, and rope access building glass cleaning."
+    "title": "Inland Services | Architect, Contractor & Maintenance",
+    "description": "See Inland’s services for house and interior design, construction and renovation, and building glass cleaning, sealant, and facade care."
   },
   "hero": {
-    "title": "Inland Services",
-    "body": "Inland offers a range of architecture, construction, and maintenance services designed to meet your project needs from start to finish. Every service is delivered by an experienced professional team, ensuring the best result for every client.",
+    "title": "Inland Architecture, Construction & Maintenance Services",
+    "body": "Every building needs a different approach. Inland provides design, construction, and maintenance services to help property owners plan work, define the scope, and run projects to suit their needs.",
     "image": "services/hero-rope-access-kaca.jpg",
     "imageAlt": "Inland rope access technician cleaning building glass",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -28,135 +28,115 @@
   "sections": [
     {
       "type": "service-detail",
-      "title": "Architect Services",
-      "text": "Building or renovating requires careful planning, especially in design. As an experienced architecture firm, Inland offers modern, functional architectural design tailored to your vision and needs. We combine creativity, aesthetics, and technology to create buildings that are not only beautiful but also comfortable and efficient.",
-      "bars": [
-        {
-          "label": "Residential Architecture",
-          "value": 98
-        },
-        {
-          "label": "Office Architecture",
-          "value": 95
-        },
-        {
-          "label": "Building Architecture",
-          "value": 93
-        },
-        {
-          "label": "Interior Design",
-          "value": 97
-        },
-        {
-          "label": "Exterior Design",
-          "value": 96
-        }
-      ],
+      "title": "Architecture and Design",
+      "text": "Planning buildings and spaces, from concept to working drawings.",
+      "bars": [],
       "cards": [
         {
-          "title": "Interior Design Services",
-          "text": "Our interior design focuses on aesthetics and comfort, creating spaces in harmony with your lifestyle or business needs. We deliver tailored solutions that match each client’s taste and character, from first concept to completion.",
+          "title": "Architect Services",
+          "text": "Concept, space planning, architectural design, and working drawings according to the package.",
           "cta": {
-            "label": "View Interior Design",
-            "href": "service-interior"
+            "label": "See Architect Services",
+            "href": "service-architect"
           }
         },
         {
-          "title": "House Design Services",
-          "text": "We design homes that are not only beautiful but comfortable and efficient to live in. Each design follows your wishes — modern, minimalist, classic, or tropical — while staying functional and suited to the local environment.",
+          "title": "House Design",
+          "text": "House planning based on space needs, style, site conditions, and budget.",
           "cta": {
-            "label": "View House Design",
+            "label": "See House Design",
             "href": "service-house-design"
+          }
+        },
+        {
+          "title": "Interior Design",
+          "text": "Space concepts, 3D visuals, materials, furniture, and support during execution.",
+          "cta": {
+            "label": "See Interior Design",
+            "href": "service-interior"
           }
         }
       ]
     },
     {
       "type": "service-detail",
-      "title": "Contractor Services",
-      "text": "Turning a design into reality takes precise, professional execution. As an experienced contractor, Inland offers comprehensive construction services, from building new homes to renovation. We are committed to high-quality buildings delivered on time and on budget, making Inland the ideal partner for your construction project.",
-      "bars": [
-        {
-          "label": "House Construction",
-          "value": 98
-        },
-        {
-          "label": "House Renovation",
-          "value": 97
-        },
-        {
-          "label": "Building Construction",
-          "value": 93
-        },
-        {
-          "label": "Structural Repair & Maintenance",
-          "value": 96
-        }
-      ],
+      "title": "Construction and Renovation",
+      "text": "Building and renovation work with the scope agreed up front.",
+      "bars": [],
       "cards": [
         {
-          "title": "House Construction Services",
-          "text": "We build homes from the ground up to move-in ready, making sure every detail meets the agreed standards. Our process is transparent from planning through execution to completion, so you can follow every step of progress.",
+          "title": "House Construction",
+          "text": "From site preparation, structure, architecture, and services to finishing, per the contract.",
           "cta": {
-            "label": "View House Construction",
+            "label": "See House Construction",
             "href": "service-house-construction"
           }
         },
         {
-          "title": "House Renovation Services",
-          "text": "Want to refresh or extend your home? Our renovation service transforms your home into a more comfortable, refined place, with full attention to quality and timing.",
+          "title": "House and Building Renovation",
+          "text": "Updating spaces, facades, roofs, services, and structural work based on an inspection.",
           "cta": {
-            "label": "View House Renovation",
+            "label": "See Renovation Services",
             "href": "service-renovation"
+          }
+        },
+        {
+          "title": "Contractor Services",
+          "text": "Offices, apartments, shophouses, and commercial property, with scope adapted to the building and management rules.",
+          "cta": {
+            "label": "See Contractor Services",
+            "href": "service-contractor"
           }
         }
       ]
     },
     {
       "type": "service-detail",
-      "title": "Professional Maintenance Services",
-      "text": "Proper maintenance is essential to protect the condition and value of your building. Inland provides comprehensive maintenance to keep your property in top condition, safe, and comfortable to use, with solutions tailored to everything from homes to commercial buildings.",
-      "bars": [
-        {
-          "label": "Building Glass Cleaning",
-          "value": 98
-        },
-        {
-          "label": "Exterior Wall Care",
-          "value": 97
-        },
-        {
-          "label": "Interior Painting & Repair",
-          "value": 93
-        }
-      ],
+      "title": "Building Maintenance",
+      "text": "Building care with work methods chosen after a site review.",
+      "bars": [],
       "cards": [
         {
           "title": "Building Glass Cleaning",
-          "text": "Building glass cleaning is one of our flagship services. We use modern equipment and safe methods to keep your glass clean and your building looking its best — for offices, apartments, and other high-rise buildings.",
+          "text": "Access method chosen based on height, facade shape, access, and site conditions.",
           "cta": {
-            "label": "View Glass Cleaning",
+            "label": "See Glass Cleaning",
             "href": "service-glass-cleaning"
           }
         },
         {
-          "title": "Building Glass Sealant Services",
-          "text": "Building glass leaking when it rains? We re-seal and repair leaking glass, curtain wall, and ACP joints on high-rise buildings using rope access, with no scaffolding and no disruption to building activity.",
+          "title": "Building Glass Sealant",
+          "text": "Joint inspection, removal of old sealant where needed, surface preparation, and re-application.",
           "cta": {
-            "label": "View Glass Sealant Services",
+            "label": "See Glass Sealant",
             "href": "service-glass-sealant"
+          }
+        },
+        {
+          "title": "Facade Care and Painting",
+          "text": "Surface inspection, material selection, and access method.",
+          "cta": {
+            "label": "See Building Maintenance",
+            "href": "service-maintenance"
           }
         }
       ]
     },
     {
       "type": "banner",
-      "title": "Contact Us for a Consultation",
-      "text": "If you have questions or would like to discuss a project you are planning, do not hesitate to contact us. We are ready to help you realise your vision.",
+      "title": "How to Choose a Service",
+      "text": "Choose a service based on the problem or the result you want. For projects that involve several areas, share the full picture so design, construction, and supporting work can be coordinated."
+    },
+    {
+      "type": "cta",
+      "title": "Not Sure Which Service You Need?",
+      "text": "Send photos, the location, and a short description of the building’s condition. The Inland team will help identify the right first step.",
       "button": {
-        "label": "Free Consultation",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
-      }
+      },
+      "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Services"
 }

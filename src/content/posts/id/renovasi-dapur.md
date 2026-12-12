@@ -3,8 +3,8 @@ translationKey: post-kitchen-renovation
 slug: renovasi-dapur
 title: "Renovasi Dapur: Tata Letak, Segitiga Kerja, dan Hal Teknis yang Perlu Direncanakan"
 seo:
-  title: "Renovasi Dapur: Tata Letak dan Segitiga Kerja"
-  description: "Panduan renovasi dapur: tata letak (I, L, U, island), segitiga kerja, ventilasi, instalasi air dan listrik, material, dan urutan pekerjaan yang benar."
+  title: "Renovasi Dapur: Layout, Segitiga Kerja & Biaya"
+  description: "Panduan renovasi dapur: pilih layout I, L, U, atau island; atur alur kerja, ventilasi, listrik, air, material, dan anggaran."
 excerpt: "Dapur yang nyaman dimulai dari tata letak yang tepat. Pelajari pilihan bentuk dapur, konsep segitiga kerja, dan hal teknis yang harus direncanakan sebelum renovasi."
 category: arsitektur
 image: interior/hero-dapur.jpg

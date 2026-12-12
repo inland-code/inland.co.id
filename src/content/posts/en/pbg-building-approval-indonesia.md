@@ -3,8 +3,8 @@ translationKey: post-pbg-pengganti-imb
 slug: pbg-building-approval-indonesia
 title: "PBG, the Building Approval That Replaced the IMB in Indonesia: Requirements and Process"
 seo:
-  title: "PBG Building Approval in Indonesia: Requirements & Process"
-  description: "What is the PBG that replaced Indonesia's IMB building permit? When a house needs one, required documents, applying via SIMBG, and renovation rules."
+  title: "PBG Replaces IMB: Requirements and How to Apply"
+  description: "Understand Indonesia’s Building Approval (PBG): when it is needed, the technical documents, the SIMBG process, and how it relates to renovations."
 excerpt: Since 2021, Indonesia's IMB building permit has been replaced by the PBG. Learn when a house needs a PBG, which documents are required, how to apply online through SIMBG, and what changes for existing homes.
 category: konstruksi
 image: desain-rumah/hero-rumah-2-lantai.jpg

@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Jasa Desain Rumah Minimalis, Modern, Klasik & Tropis",
-    "description": "Jasa desain rumah Inland: desain konseptual, 3D, rencana detail, tata ruang, dan lanskap untuk rumah minimalis, modern, klasik, dan tropis."
+    "title": "Jasa Desain Rumah Minimalis, Modern & Tropis | Inland",
+    "description": "Jasa desain rumah Inland untuk konsep minimalis, modern, klasik, dan tropis. Rancang tata ruang, fasad, visualisasi 3D, dan gambar kerja sesuai lahan."
   },
   "hero": {
-    "title": "Jasa Desain Rumah oleh Inland",
-    "body": "Mewujudkan rumah impian adalah langkah besar dalam hidup, dan Inland siap menjadi partner Anda dalam menciptakan hunian yang tidak hanya indah, tetapi juga fungsional dan nyaman. Kami menawarkan layanan desain rumah yang disesuaikan dengan gaya hidup, kebutuhan, dan visi Anda.",
+    "title": "Jasa Desain Rumah Sesuai Kebutuhan Keluarga",
+    "body": "Rumah perlu dirancang mengikuti cara penghuninya beraktivitas. Inland membantu menyusun desain rumah dengan mempertimbangkan ukuran lahan, kebutuhan ruang, privasi, pencahayaan alami, ventilasi, dan rencana anggaran.",
     "image": "desain-rumah/hero-rumah-2-lantai.jpg",
     "imageAlt": "Desain rumah modern dua lantai karya Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Hubungi Kami",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -27,140 +27,122 @@
   },
   "sections": [
     {
-      "type": "accordion-media",
-      "title": "Mengapa Memilih Inland untuk Desain Rumah Anda?",
-      "tone": "light",
-      "imageSide": "right",
-      "image": "home/hero-rumah-modern-carport.jpg",
-      "imageAlt": "Rumah modern atap pelana dengan carport",
-      "numbered": false,
+      "type": "service-cards",
+      "title": "Desain Rumah yang Dapat Dikembangkan",
       "items": [
         {
-          "title": "Desain Sesuai Keinginan",
-          "text": "Kami memahami bahwa setiap klien memiliki impian unik tentang rumah ideal mereka. Oleh karena itu, setiap desain yang kami buat sepenuhnya dipersonalisasi, mengikuti keinginan, gaya arsitektur, dan kebutuhan spesifik Anda."
+          "icon": "home",
+          "title": "Minimalis",
+          "text": "Tata ruang efisien.",
+          "links": []
         },
         {
-          "title": "Fungsionalitas dan Estetika",
-          "text": "Kami menyeimbangkan keindahan tampilan dengan tata ruang yang efisien, sirkulasi udara, dan pencahayaan alami."
+          "icon": "home",
+          "title": "Modern",
+          "text": "Komposisi bentuk dan material yang sederhana.",
+          "links": []
         },
         {
-          "title": "Beragam Gaya Desain",
-          "text": "Minimalis, modern, klasik, hingga tropis — kami berpengalaman merancang berbagai gaya arsitektur."
+          "icon": "home",
+          "title": "Tropis",
+          "text": "Memperhatikan naungan, ventilasi, dan respons terhadap iklim.",
+          "links": []
         },
         {
-          "title": "Kualitas Material Terbaik",
-          "text": "Kami merekomendasikan material yang tepat untuk iklim dan anggaran Anda agar rumah awet dan nyaman."
+          "icon": "home",
+          "title": "Klasik atau perpaduan",
+          "text": "Sesuai karakter pemilik.",
+          "links": []
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Layanan Desain Rumah Kami",
-      "tone": "brand",
+      "title": "Apa yang Direncanakan?",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "home/hero-rumah-modern-carport.jpg",
+      "imageAlt": "Rumah modern atap pelana dengan carport",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Ruang dan denah",
+          "text": "Denah, tata ruang, area servis, serta hubungan ruang dalam dan luar."
+        },
+        {
+          "title": "Tampak dan fasad",
+          "text": "Tampak, potongan, dan fasad rumah."
+        },
+        {
+          "title": "Dokumen teknis",
+          "text": "Detail gambar dan dokumen teknis mengikuti lingkup paket yang disepakati."
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "title": "Tahapan Desain Rumah",
+      "tone": "light",
       "imageSide": "left",
       "image": "about/hero-rumah-klasik.jpg",
       "imageAlt": "Rumah bergaya klasik modern",
       "numbered": true,
       "items": [
         {
-          "title": "Konsultasi Desain",
-          "text": "Setiap proyek dimulai dengan konsultasi mendalam untuk memahami keinginan dan kebutuhan Anda. Kami membahas gaya hidup, preferensi desain, dan fungsi ruang yang Anda butuhkan untuk mewujudkan rumah impian."
+          "title": "Diskusi",
+          "text": "Membahas jumlah penghuni, aktivitas, kebutuhan ruang, dan anggaran."
         },
         {
-          "title": "Desain Konseptual",
-          "text": "Kami menerjemahkan kebutuhan Anda menjadi konsep denah dan tampak bangunan sebagai dasar pengembangan desain."
+          "title": "Peninjauan lahan",
+          "text": "Meninjau lahan dan aturan lingkungan yang relevan."
         },
         {
-          "title": "Desain 3D dan Rencana Detail",
-          "text": "Visualisasi 3D eksterior dan interior serta gambar kerja detail yang siap digunakan untuk pembangunan."
+          "title": "Konsep dan denah",
+          "text": "Penyusunan konsep dan alternatif denah."
         },
         {
-          "title": "Perencanaan Tata Ruang dan Sirkulasi Udara",
-          "text": "Tata ruang dirancang efisien dengan sirkulasi udara dan cahaya alami yang baik untuk iklim tropis."
+          "title": "Fasad dan 3D",
+          "text": "Pengembangan fasad dan visualisasi 3D."
         },
         {
-          "title": "Desain Lanskap (Opsional)",
-          "text": "Taman, carport, dan area luar dirancang menyatu dengan bangunan utama."
+          "title": "Finalisasi",
+          "text": "Finalisasi gambar sesuai paket pekerjaan."
         }
       ]
     },
     {
-      "type": "service-cards",
-      "title": "Tipe Rumah yang Kami Desain",
-      "items": [
-        {
-          "title": "Rumah Minimalis",
-          "text": "Desain yang sederhana namun elegan, dengan penekanan pada ruang yang efisien dan material yang bersih dan modern."
-        },
-        {
-          "title": "Rumah Modern",
-          "text": "Gaya arsitektur dengan garis tegas, tata letak terbuka, dan penggunaan teknologi terbaru untuk menciptakan rumah yang fungsional dan bergaya."
-        },
-        {
-          "title": "Rumah Klasik",
-          "text": "Desain rumah dengan sentuhan arsitektur tradisional, memberikan kesan elegan dan mewah dengan detail ornamen yang indah."
-        },
-        {
-          "title": "Rumah Tropis",
-          "text": "Rumah yang dirancang untuk iklim tropis, dengan sirkulasi udara yang baik, banyak jendela, dan elemen alam yang menonjol."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Proses Kami",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "gallery/arsitek-01.jpg",
-      "imageAlt": "Desain rumah modern tiga lantai",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Konsultasi Awal",
-          "text": "Kami mendiskusikan kebutuhan, anggaran, dan preferensi Anda dalam desain rumah, memastikan bahwa setiap aspek sesuai dengan visi Anda."
-        },
-        {
-          "title": "Pengembangan Desain",
-          "text": "Konsep dikembangkan menjadi denah, tampak, dan visualisasi 3D yang lengkap."
-        },
-        {
-          "title": "Revisi dan Penyempurnaan",
-          "text": "Kami menyempurnakan desain bersama Anda hingga setiap detail sesuai harapan."
-        },
-        {
-          "title": "Finalisasi Desain",
-          "text": "Gambar kerja final dan rincian material diserahkan, siap untuk tahap pembangunan."
-        }
-      ]
+      "type": "banner",
+      "title": "Siapkan sebelum Konsultasi",
+      "text": "Kirim ukuran lahan, lokasi, foto lingkungan, kebutuhan jumlah kamar, rencana jumlah lantai, serta referensi rumah yang disukai. Sampaikan pula apakah desain akan dipakai untuk pembangunan dalam waktu dekat atau sebagai perencanaan jangka panjang."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Pertanyaan yang Sering Diajukan",
       "items": [
         {
           "q": "Gaya rumah apa saja yang bisa didesain Inland?",
-          "a": "Minimalis, modern, klasik, tropis, maupun perpaduannya, disesuaikan dengan keinginan dan kondisi lahan Anda."
+          "a": "Minimalis, modern, klasik, tropis, maupun perpaduannya, disesuaikan dengan kebutuhan dan kondisi lahan Anda."
         },
         {
           "q": "Apa saja hasil yang saya terima dari jasa desain rumah?",
-          "a": "Konsep desain, denah, tampak, visualisasi 3D eksterior dan interior, serta gambar kerja detail yang siap digunakan untuk pembangunan."
+          "a": "Tergantung paket yang disepakati, misalnya konsep desain, denah, tampak, potongan, visualisasi 3D, dan gambar kerja."
         },
         {
           "q": "Apakah Inland juga bisa membangun rumah dari desain tersebut?",
-          "a": "Bisa. Inland menyediakan jasa kontraktor sehingga desain dapat langsung dilanjutkan ke tahap pembangunan oleh tim yang sama."
+          "a": "Bisa. Inland juga menyediakan jasa kontraktor, sehingga desain dapat dilanjutkan ke tahap pembangunan sesuai kesepakatan proyek."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Siap Mewujudkan Rumah Impian Anda?",
-      "text": "Mulailah perjalanan Anda bersama kami di Inland. Kami siap membantu Anda merancang rumah impian yang indah, fungsional, dan sesuai dengan kebutuhan Anda. Hubungi kami untuk konsultasi desain rumah yang personal dan berkualitas.",
+      "title": "Mulai dari Kebutuhan Keluarga dan Kondisi Lahan",
+      "text": "Hubungi Inland dengan mengirim ukuran tanah serta daftar ruang yang Anda butuhkan.",
       "button": {
-        "label": "Konsultasi Sekarang",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Jasa Desain Rumah"
 }

@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "House Design: Minimalist, Modern, Classic & Tropical",
-    "description": "Inland house design: concept design, 3D, detailed plans, space planning and landscape for minimalist, modern, classic and tropical homes."
+    "title": "House Design: Minimalist, Modern & Tropical | Inland",
+    "description": "Inland house design for minimalist, modern, classic, and tropical homes. Plan the layout, facade, 3D visuals, and working drawings to suit your site."
   },
   "hero": {
-    "title": "House Design Services by Inland",
-    "body": "Building your dream home is a big step in life, and Inland is ready to be your partner in creating a home that is not only beautiful but also functional and comfortable. Our house design service is tailored to your lifestyle, needs, and vision.",
+    "title": "House Design Built Around Your Family",
+    "body": "A house should be designed around how its occupants live. Inland helps develop house designs that consider land size, space needs, privacy, natural light, ventilation, and budget.",
     "image": "desain-rumah/hero-rumah-2-lantai.jpg",
     "imageAlt": "Modern two-storey house design by Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -27,140 +27,122 @@
   },
   "sections": [
     {
-      "type": "accordion-media",
-      "title": "Why Choose Inland for Your House Design?",
-      "tone": "light",
-      "imageSide": "right",
-      "image": "home/hero-rumah-modern-carport.jpg",
-      "imageAlt": "Modern gable-roof house with carport",
-      "numbered": false,
+      "type": "service-cards",
+      "title": "House Styles We Can Develop",
       "items": [
         {
-          "title": "Designed Around You",
-          "text": "Every client has a unique picture of their ideal home, so every design we create is fully personalised to your wishes, architectural style, and specific needs."
+          "icon": "home",
+          "title": "Minimalist",
+          "text": "An efficient layout.",
+          "links": []
         },
         {
-          "title": "Function and Beauty",
-          "text": "We balance good looks with efficient layouts, airflow, and natural light."
+          "icon": "home",
+          "title": "Modern",
+          "text": "Simple compositions of form and material.",
+          "links": []
         },
         {
-          "title": "A Range of Styles",
-          "text": "Minimalist, modern, classic, or tropical — we design across architectural styles."
+          "icon": "home",
+          "title": "Tropical",
+          "text": "Attention to shade, ventilation, and climate.",
+          "links": []
         },
         {
-          "title": "The Right Materials",
-          "text": "We recommend materials suited to the climate and your budget for a lasting, comfortable home."
+          "icon": "home",
+          "title": "Classic or mixed",
+          "text": "To suit the owner’s character.",
+          "links": []
         }
       ]
     },
     {
       "type": "accordion-media",
-      "title": "Our House Design Services",
-      "tone": "brand",
+      "title": "What Gets Planned?",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "home/hero-rumah-modern-carport.jpg",
+      "imageAlt": "Modern gable-roof house with carport",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Spaces and plans",
+          "text": "Floor plans, layout, service areas, and indoor–outdoor connections."
+        },
+        {
+          "title": "Elevations and facade",
+          "text": "Elevations, sections, and the house facade."
+        },
+        {
+          "title": "Technical documents",
+          "text": "Drawing detail and technical documents follow the agreed package."
+        }
+      ]
+    },
+    {
+      "type": "accordion-media",
+      "title": "House Design Stages",
+      "tone": "light",
       "imageSide": "left",
       "image": "about/hero-rumah-klasik.jpg",
       "imageAlt": "Modern classic house",
       "numbered": true,
       "items": [
         {
-          "title": "Design Consultation",
-          "text": "Each project starts with an in-depth consultation about your lifestyle, design preferences, and the spaces you need."
+          "title": "Discussion",
+          "text": "Number of occupants, activities, space needs, and budget."
         },
         {
-          "title": "Concept Design",
-          "text": "Your needs become floor plan and elevation concepts as the basis for design development."
+          "title": "Site review",
+          "text": "Reviewing the site and relevant local rules."
         },
         {
-          "title": "3D Design & Detailed Drawings",
-          "text": "3D exterior and interior visuals plus detailed working drawings ready for construction."
+          "title": "Concept and plans",
+          "text": "Concept and alternative floor plans."
         },
         {
-          "title": "Space Planning & Ventilation",
-          "text": "Efficient layouts with good cross-ventilation and natural light for the tropical climate."
+          "title": "Facade and 3D",
+          "text": "Facade development and 3D visualisation."
         },
         {
-          "title": "Landscape Design (Optional)",
-          "text": "Gardens, carports, and outdoor areas designed to work with the main building."
+          "title": "Finalisation",
+          "text": "Final drawings according to the work package."
         }
       ]
     },
     {
-      "type": "service-cards",
-      "title": "House Styles We Design",
-      "items": [
-        {
-          "title": "Minimalist",
-          "text": "Simple yet elegant, with efficient spaces and clean, modern materials."
-        },
-        {
-          "title": "Modern",
-          "text": "Strong lines, open layouts, and current technology for a functional, stylish home."
-        },
-        {
-          "title": "Classic",
-          "text": "Traditional architectural touches with elegant ornamental detail."
-        },
-        {
-          "title": "Tropical",
-          "text": "Designed for the tropics with great airflow, generous windows, and natural elements."
-        }
-      ]
-    },
-    {
-      "type": "accordion-media",
-      "title": "Our Process",
-      "tone": "brand",
-      "imageSide": "right",
-      "image": "gallery/arsitek-01.jpg",
-      "imageAlt": "Modern three-storey house design",
-      "numbered": true,
-      "items": [
-        {
-          "title": "Initial Consultation",
-          "text": "We discuss your needs, budget, and preferences to make sure every aspect matches your vision."
-        },
-        {
-          "title": "Design Development",
-          "text": "The concept is developed into plans, elevations, and full 3D visuals."
-        },
-        {
-          "title": "Revisions & Refinement",
-          "text": "We refine the design with you until every detail is right."
-        },
-        {
-          "title": "Final Design",
-          "text": "Final working drawings and material specifications are handed over, ready to build."
-        }
-      ]
+      "type": "banner",
+      "title": "Prepare Before the Consultation",
+      "text": "Send the land size, location, photos of the surroundings, number of bedrooms, planned number of floors, and houses you like. Also tell us whether the design is for construction soon or for long-term planning."
     },
     {
       "type": "faq",
-      "eyebrow": "FAQ",
       "title": "Frequently Asked Questions",
       "items": [
         {
           "q": "Which house styles can Inland design?",
-          "a": "Minimalist, modern, classic, tropical, or a blend, tailored to your wishes and your plot."
+          "a": "Minimalist, modern, classic, tropical, or a mix, adapted to your needs and site conditions."
         },
         {
-          "q": "What do I receive from the house design service?",
-          "a": "Design concept, floor plans, elevations, 3D exterior and interior visuals, and detailed working drawings ready for construction."
+          "q": "What will I receive from the house design service?",
+          "a": "It depends on the agreed package, for example design concept, floor plans, elevations, sections, 3D visuals, and working drawings."
         },
         {
-          "q": "Can Inland also build the house?",
-          "a": "Yes. Inland also provides contractor services, so the same team can take your design straight into construction."
+          "q": "Can Inland also build the house from the design?",
+          "a": "Yes. Inland also provides contractor services, so the design can move on to construction as agreed in the project."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Ready to Design Your Dream Home?",
-      "text": "Start your journey with Inland. We will help you design a home that is beautiful, functional, and right for you.",
+      "title": "Start from Your Family’s Needs and the Site",
+      "text": "Contact Inland with your land size and the list of rooms you need.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "House Design"
 }

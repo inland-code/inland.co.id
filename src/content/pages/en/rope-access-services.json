@@ -4,14 +4,14 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Certified Rope Access Services for High-Rise Buildings",
-    "description": "Inland rope access for work at height: glass cleaning, glass sealant and facade maintenance by certified technicians."
+    "title": "Rope Access Services for High-Rise Buildings | Inland",
+    "description": "Rope access services for facade work, glass cleaning, visual inspection, and building sealant. The method is chosen through a site risk assessment."
   },
   "hero": {
-    "title": "Professional, Certified Rope Access Services",
-    "body": "Inland provides rope access services for work at height, such as building glass cleaning and sealant installation on high-rise buildings, carried out by certified technicians to the highest safety standards.",
+    "title": "Rope Access Services for High-Rise Buildings",
+    "body": "Inland provides rope access for work at height, such as glass cleaning, visual inspection, and sealant work on tall and multi-storey buildings. The work method is chosen after a building review and a site risk assessment.",
     "image": "kaca/teknisi-rope-access.jpg",
-    "imageAlt": "Certified rope access technician working at height",
+    "imageAlt": "Rope access technician working at height on a building facade",
     "ctas": [
       {
         "label": "Building Glass Cleaning",
@@ -64,8 +64,8 @@
           "text": "Rope access lets our technicians move freely around the building, saving the time needed to erect and dismantle scaffolding — faster cleaning without compromising quality."
         },
         {
-          "title": "Proven Safety",
-          "text": "Certified technicians work with standard safety equipment and twin-rope systems."
+          "title": "Safety Procedures",
+          "text": "Work follows set procedures, safety equipment, and a twin-rope system."
         },
         {
           "title": "Cost Saving",
@@ -110,8 +110,8 @@
     },
     {
       "type": "banner",
-      "title": "Safety Is Our Priority",
-      "text": "We understand the importance of safety when working at height. Inland applies the highest safety standards on every building cleaning project. Our technicians are fully equipped with protective gear and follow strict safety procedures to protect themselves and everyone around them."
+      "title": "Safety and Preparation",
+      "text": "Work at height requires competent personnel, work procedures, suitable equipment, ground-level protection, a communication plan, and emergency readiness (a rescue plan). The relevant documents and competencies are confirmed for each project."
     },
     {
       "type": "faq",
@@ -145,12 +145,13 @@
     {
       "type": "cta",
       "title": "Need Work Done at Height?",
-      "text": "Talk to Inland’s certified rope access team. Free survey and quote.",
+      "text": "Discuss your building’s needs with Inland’s rope access team. Send the building height, facade photos, type of work, and preferred schedule.",
       "button": {
         "label": "Get in Touch",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Rope Access"
 }

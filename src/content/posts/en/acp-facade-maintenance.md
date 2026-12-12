@@ -3,8 +3,8 @@ translationKey: post-acp-facade-care
 slug: acp-facade-maintenance
 title: "ACP Facade Maintenance: How to Clean It and How Often"
 seo:
-  title: "ACP Facade Maintenance: Safe Cleaning Guide"
-  description: "How to care for an aluminium composite panel (ACP) facade: safe and banned cleaners, cleaning frequency, sealant checks, and access methods for tall buildings."
+  title: "How to Clean and Maintain ACP Building Facades"
+  description: "A guide to ACP facade care: cleaning methods, products to avoid, sealant checks, and choosing a safe way to access the building."
 excerpt: "ACP facades look durable, but the wrong cleaner can ruin the coating. Safe cleaning methods, a routine schedule, and what to inspect at the same time."
 category: maintenance
 image: kaca/fasad-louver.jpg

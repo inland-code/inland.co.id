@@ -3,8 +3,8 @@ translationKey: post-desain-interior-rumah-minimalis
 slug: minimalist-home-interior-design
 title: "Minimalist Home Interior Design: 12 Ideas to Make a Small House Feel Spacious"
 seo:
-  title: "Minimalist Home Interior Design: 12 Ideas for Small Homes"
-  description: "12 minimalist interior design ideas to make a small home feel bigger: colour palette, natural light, multifunctional furniture, built-in storage, and room tips."
+  title: "Minimalist Home Interior Design: 12 Space-Saving Ideas"
+  description: "Ideas for minimalist home interiors that make rooms feel larger through colour, light, multi-purpose furniture, storage, and layout."
 excerpt: A small home doesn't have to feel cramped. These 12 minimalist interior design ideas—from colour and light to multifunctional furniture and built-in storage—make it feel open and comfortable.
 category: arsitektur
 image: interior/ruang-keluarga.jpg

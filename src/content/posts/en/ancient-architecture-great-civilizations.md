@@ -4,8 +4,8 @@ slug: ancient-architecture-great-civilizations
 slugVerified: true
 title: "Ancient Architecture: Civilizations and Great Works in World Architectural History"
 seo:
-  title: "Ancient Architecture: Great Civilizations & Their Works"
-  description: Explore the ancient architecture of Egypt, Mesopotamia, Greece, Rome, India, China, and Mesoamerica — and its influence on modern design.
+  title: "Ancient Architecture: Great Civilizations and Works"
+  description: "Explore the architecture of Egypt, Mesopotamia, Greece, Rome, India, China, and Mesoamerica, and how it still shapes buildings today."
 excerpt: A tour of the great architectural works of ancient civilizations and how their principles still shape modern design and construction.
 category: arsitektur
 image: articles/arsitektur-kuno.jpg

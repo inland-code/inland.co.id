@@ -3,8 +3,8 @@ translationKey: post-biaya-bangun-rumah-per-meter
 slug: biaya-bangun-rumah-per-meter
 title: "Biaya Bangun Rumah 2026: Hitungan Tipe 36, 45, dan 70 per Meter Persegi"
 seo:
-  title: "Biaya Bangun Rumah 2026: Tipe 36, 45, 70 per m²"
-  description: Estimasi biaya bangun rumah 2026 per meter persegi di Jabodetabek, contoh hitungan rumah tipe 36, 45, dan 70, serta biaya yang sering terlupakan.
+  title: "Biaya Bangun Rumah per m²: Simulasi Tipe 36, 45 & 70"
+  description: "Cari tahu faktor biaya bangun rumah per m² dan contoh simulasi tipe 36, 45, dan 70. Pahami item yang sering luput dari anggaran."
 excerpt: Simulasi biaya bangun rumah tahun 2026 untuk tipe 36, 45, dan 70 berdasarkan kisaran harga per m² di Jabodetabek, lengkap dengan komponen biaya yang sering terlupakan.
 category: konstruksi
 image: pembangunan/struktur-bata.jpg

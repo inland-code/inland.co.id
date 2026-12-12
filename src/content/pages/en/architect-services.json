@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Professional Architect Services - House & Interior Design",
-    "description": "Inland architect services: aesthetic and functional design for homes, offices, buildings, interiors and exteriors."
+    "title": "Architect Services for Homes, Offices & Buildings | Inland",
+    "description": "Inland architect services for homes, offices, and commercial buildings. Plan the layout, concept, visualisation, and working drawings your project needs."
   },
   "hero": {
-    "title": "Architect Services",
-    "body": "Building or renovating requires careful planning, especially in design. As an experienced architecture firm, Inland delivers modern, functional architectural design solutions tailored to your vision and needs.",
+    "title": "Architect Services for Homes and Buildings",
+    "body": "Good design is more than looks. Layout, occupants’ needs, site conditions, lighting, circulation, structure, and budget need to be considered from the start. Inland helps plan homes and buildings around your project’s needs.",
     "image": "gallery/arsitek-01.jpg",
     "imageAlt": "Modern three-storey house design by Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Contact Us",
+        "label": "Discuss Your Project",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -27,80 +27,107 @@
   },
   "sections": [
     {
-      "type": "service-detail",
-      "title": "Architect Services",
-      "text": "Building or renovating requires careful planning, especially in design. As an experienced architecture firm, Inland offers modern, functional architectural design tailored to your vision and needs. We combine creativity, aesthetics, and technology to create buildings that are not only beautiful but also comfortable and efficient.",
-      "bars": [
+      "type": "accordion-media",
+      "title": "Scope of Architect Services",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "gallery/arsitek-01.jpg",
+      "imageAlt": "Modern three-storey house design by Inland",
+      "numbered": true,
+      "items": [
         {
-          "label": "Residential Architecture",
-          "value": 98
+          "title": "Needs consultation",
+          "text": "Discussing space requirements and building style."
         },
         {
-          "label": "Office Architecture",
-          "value": 95
+          "title": "Concept and layout",
+          "text": "Developing the concept and space planning."
         },
         {
-          "label": "Building Architecture",
-          "value": 93
+          "title": "Elevations, plans, and sections",
+          "text": "Prepared according to the agreed scope."
         },
         {
-          "label": "Interior Design",
-          "value": 97
+          "title": "3D visualisation",
+          "text": "Helps you understand the design before it is built."
         },
         {
-          "label": "Exterior Design",
-          "value": 96
-        }
-      ],
-      "cards": [
-        {
-          "title": "Interior Design Services",
-          "text": "Our interior design focuses on aesthetics and comfort, creating spaces in harmony with your lifestyle or business needs. We deliver tailored solutions that match each client’s taste and character, from first concept to completion.",
-          "cta": {
-            "label": "View Interior Design",
-            "href": "service-interior"
-          }
-        },
-        {
-          "title": "House Design Services",
-          "text": "We design homes that are not only beautiful but comfortable and efficient to live in. Each design follows your wishes — modern, minimalist, classic, or tropical — while staying functional and suited to the local environment.",
-          "cta": {
-            "label": "View House Design",
-            "href": "service-house-design"
-          }
+          "title": "Working drawings",
+          "text": "Working drawings and technical coordination according to the agreed package."
         }
       ]
     },
     {
       "type": "service-cards",
-      "title": "Spaces We Design",
+      "title": "Building Types We Can Plan",
       "items": [
         {
           "icon": "home",
-          "title": "Homes",
-          "text": "From living rooms and bedrooms to kitchens, designs that fit your lifestyle."
+          "title": "Houses",
+          "text": "Single or multi-storey homes.",
+          "href": "service-house-design",
+          "links": []
         },
         {
           "icon": "office",
           "title": "Offices",
-          "text": "Productive, inspiring workplaces through functional, attractive design."
+          "text": "Offices and workspaces.",
+          "links": []
         },
         {
           "icon": "store",
-          "title": "Commercial & Buildings",
-          "text": "Shops, cafés, restaurants, and buildings that attract attention and improve visitor experience."
+          "title": "Commercial buildings",
+          "text": "Shops, cafés, and business facilities.",
+          "links": []
         }
       ]
     },
     {
+      "type": "accordion-media",
+      "title": "Design Stages",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "gallery/arsitek-01.jpg",
+      "imageAlt": "Modern three-storey house design by Inland",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Needs discussion",
+          "text": "Discussing needs, site area, budget, and design references."
+        },
+        {
+          "title": "Site data",
+          "text": "Survey or review of site and building data."
+        },
+        {
+          "title": "Concept",
+          "text": "Concept and alternative layouts."
+        },
+        {
+          "title": "Design development",
+          "text": "Design development and visualisation."
+        },
+        {
+          "title": "Technical drawings",
+          "text": "Technical drawings as agreed."
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "title": "What Should You Prepare?",
+      "text": "Prepare the site address or location, land size, photos of the surroundings, the number of rooms needed, the number of occupants or users, style references, and a budget range. Complete initial data makes the consultation more effective."
+    },
+    {
       "type": "cta",
-      "title": "Discuss Your Building Design",
-      "text": "Tell us about your project and Inland’s architects will help shape a beautiful, functional design within your budget.",
+      "title": "Plan Your Building with Inland",
+      "text": "Send the land size, location, space requirements, and design references to start the consultation.",
       "button": {
-        "label": "Get in Touch",
+        "label": "Discuss Your Project",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Architect Services"
 }

@@ -3,8 +3,8 @@ translationKey: post-architect-fees
 slug: architect-fees-indonesia
 title: "Architect Fees in Indonesia (2026): The IAI Percentage and Per-Metre Rates"
 seo:
-  title: "Architect Fees in Indonesia: IAI % and Per-m² Rates"
-  description: "How architect fees work in Indonesia: a percentage of building cost per the IAI table, market per-square-metre rates, what you should receive, and tips."
+  title: "Architect Fees: Per-m² Rates and IAI Percentages"
+  description: "Learn what drives architect fees, per-m² versus percentage-of-project pricing, drawing scope, revisions, and site supervision."
 excerpt: "How much does an architect cost for a house? Two common methods are used: a percentage of building cost and a per-square-metre rate. Here is how they work."
 category: arsitektur
 image: gallery/arsitek-02.jpg

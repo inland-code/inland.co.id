@@ -3,8 +3,8 @@ translationKey: post-cara-memilih-kontraktor-rumah
 slug: cara-memilih-kontraktor-rumah
 title: "Cara Memilih Kontraktor Rumah Terpercaya: 10 Hal yang Wajib Dicek"
 seo:
-  title: "Cara Memilih Kontraktor Rumah Terpercaya: 10 Tips"
-  description: Panduan memilih kontraktor rumah terpercaya — portofolio, legalitas, RAB, kontrak, termin pembayaran, garansi, hingga tanda-tanda kontraktor yang perlu dihindari.
+  title: "Cara Memilih Kontraktor Rumah: 10 Hal yang Dicek"
+  description: "Sebelum memilih kontraktor rumah, periksa portofolio, legalitas, RAB, spesifikasi, kontrak, jadwal, pembayaran, dan komunikasi proyek."
 excerpt: Jangan sampai proyek rumah mangkrak. Ini 10 hal yang wajib dicek sebelum memilih kontraktor, mulai dari portofolio, RAB, kontrak, hingga sistem pembayaran per progres.
 category: konstruksi
 image: pembangunan/hero-pengecoran-dak.jpg

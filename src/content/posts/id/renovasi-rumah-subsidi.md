@@ -3,8 +3,8 @@ translationKey: post-subsidized-house-renovation
 slug: renovasi-rumah-subsidi
 title: "Renovasi Rumah Subsidi Tipe 36: Aturan, Batasan, dan Ide Penataan"
 seo:
-  title: "Renovasi Rumah Subsidi Tipe 36: Aturan & Ide"
-  description: "Bolehkah rumah subsidi direnovasi? Aturan dan batasannya, kapan perlu izin bank, prioritas renovasi tipe 36, dan ide menambah ruang tanpa melanggar."
+  title: "Renovasi Rumah Subsidi: Aturan, Izin & Ide Aman"
+  description: "Bolehkah rumah subsidi direnovasi? Pahami batas perubahan, ketentuan pembiayaan, izin lingkungan, dan prioritas renovasi rumah tipe 36."
 excerpt: "Rumah subsidi boleh direnovasi, tetapi ada batasannya. Ketahui aturan yang perlu dicek, prioritas pekerjaan, dan ide penataan rumah tipe 36."
 category: arsitektur
 image: about/hero-rumah-klasik.jpg

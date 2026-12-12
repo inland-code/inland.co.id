@@ -4,12 +4,12 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Jasa Kontraktor Bangun & Renovasi Rumah",
-    "description": "Jasa kontraktor Inland: pembangunan rumah, renovasi, pembangunan gedung, serta perbaikan struktur dengan kualitas dan waktu terjamin."
+    "title": "Jasa Kontraktor Rumah & Bangunan | Inland",
+    "description": "Inland melayani pembangunan dan renovasi rumah, bangunan komersial, serta pekerjaan struktur. Bahas lingkup, RAB, spesifikasi, dan jadwal proyek."
   },
   "hero": {
-    "title": "Jasa Kontraktor",
-    "body": "Mewujudkan desain menjadi kenyataan memerlukan eksekusi yang tepat dan profesional. Sebagai kontraktor berpengalaman, Inland menawarkan layanan konstruksi yang komprehensif, mulai dari pembangunan rumah hingga renovasi.",
+    "title": "Jasa Kontraktor untuk Pembangunan dan Renovasi",
+    "body": "Pekerjaan konstruksi membutuhkan perencanaan, spesifikasi, dan koordinasi lapangan yang jelas. Inland membantu menjalankan proyek pembangunan dan renovasi dengan lingkup pekerjaan serta acuan biaya yang dibahas sebelum pelaksanaan.",
     "image": "pembangunan/struktur-bata.jpg",
     "imageAlt": "Proyek pembangunan rumah oleh kontraktor Inland",
     "ctas": [
@@ -19,7 +19,7 @@
         "variant": "light"
       },
       {
-        "label": "Hubungi Kami",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp",
         "variant": "dark"
       }
@@ -27,76 +27,104 @@
   },
   "sections": [
     {
-      "type": "service-detail",
-      "title": "Jasa Kontraktor",
-      "text": "Mewujudkan desain menjadi kenyataan memerlukan eksekusi yang tepat dan profesional. Sebagai kontraktor berpengalaman, Inland menawarkan layanan konstruksi yang komprehensif, mulai dari pembangunan rumah hingga renovasi. Kami berkomitmen untuk menghadirkan bangunan berkualitas tinggi, dengan ketepatan waktu dan anggaran yang sesuai dengan kebutuhan klien. Inland adalah mitra ideal untuk mewujudkan proyek konstruksi impian Anda.",
-      "bars": [
+      "type": "service-cards",
+      "title": "Lingkup Pekerjaan",
+      "items": [
         {
-          "label": "Jasa Pembangunan Rumah",
-          "value": 98
+          "icon": "home",
+          "title": "Pembangunan rumah",
+          "text": "Dari tahap persiapan hingga finishing.",
+          "href": "service-house-construction",
+          "links": []
         },
         {
-          "label": "Jasa Renovasi Rumah",
-          "value": 97
+          "icon": "contractor",
+          "title": "Renovasi rumah",
+          "text": "Renovasi interior dan eksterior rumah.",
+          "href": "reno-house",
+          "links": []
         },
         {
-          "label": "Jasa Pembangunan Gedung",
-          "value": 93
+          "icon": "shield",
+          "title": "Pekerjaan struktur",
+          "text": "Perbaikan sesuai hasil pemeriksaan teknis.",
+          "links": []
         },
         {
-          "label": "Perbaikan dan Perawatan Struktur",
-          "value": 96
-        }
-      ],
-      "cards": [
-        {
-          "title": "Jasa Pembangunan Rumah",
-          "text": "Kami menangani pembangunan rumah dari nol hingga siap huni, memastikan setiap detail dikerjakan sesuai dengan standar yang telah disepakati. Proses kami transparan, mulai dari perencanaan, pelaksanaan, hingga penyelesaian, sehingga Anda dapat mengikuti setiap perkembangan proyek.",
-          "cta": {
-            "label": "Lihat Layanan Pembangunan Rumah",
-            "href": "service-house-construction"
-          }
-        },
-        {
-          "title": "Jasa Renovasi Rumah",
-          "text": "Ingin memperbarui atau memperbesar rumah Anda? Layanan renovasi rumah kami menawarkan solusi untuk mengubah hunian Anda menjadi lebih nyaman dan berkelas. Kami memastikan setiap renovasi dilakukan dengan perhatian penuh terhadap kualitas dan ketepatan waktu.",
-          "cta": {
-            "label": "Lihat Layanan Renovasi Rumah",
-            "href": "service-renovation"
-          }
+          "icon": "store",
+          "title": "Bangunan komersial",
+          "text": "Sesuai kapasitas dan kesepakatan proyek.",
+          "href": "reno-building",
+          "links": []
         }
       ]
     },
     {
-      "type": "service-cards",
-      "title": "Proyek yang Kami Tangani",
+      "type": "accordion-media",
+      "title": "Dokumen dan Hal yang Perlu Disepakati",
+      "tone": "light",
+      "imageSide": "right",
+      "image": "pembangunan/struktur-bata.jpg",
+      "imageAlt": "Proyek pembangunan rumah oleh kontraktor Inland",
+      "numbered": true,
       "items": [
         {
-          "icon": "home",
-          "title": "Pembangunan Rumah Pribadi",
-          "text": "Rumah hunian yang nyaman, fungsional, dan estetis sesuai preferensi pribadi Anda."
+          "title": "Gambar dan spesifikasi",
+          "text": "Gambar kerja dan spesifikasi pekerjaan."
         },
         {
-          "icon": "contractor",
-          "title": "Renovasi Rumah & Gedung",
-          "text": "Pembaruan tampilan, penambahan ruang, hingga perbaikan struktural."
+          "title": "RAB",
+          "text": "Rincian volume serta harga satuan."
         },
         {
-          "icon": "office",
-          "title": "Cluster & Perumahan",
-          "text": "Tim dan sumber daya yang memadai untuk proyek skala besar dengan efisiensi tinggi."
+          "title": "Jadwal dan pembayaran",
+          "text": "Jadwal pelaksanaan dan tahapan pembayaran."
+        },
+        {
+          "title": "Material",
+          "text": "Material, merek, atau standar mutu yang disepakati."
+        },
+        {
+          "title": "Pekerjaan tambah/kurang",
+          "text": "Lingkup perubahan pekerjaan dan mekanisme persetujuannya."
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "title": "Tahapan Pelaksanaan",
+      "text": "Proyek dimulai dari survei dan pembahasan kebutuhan, penyiapan desain atau gambar kerja, penyusunan penawaran, kesepakatan kontrak, persiapan lokasi, pelaksanaan, pengawasan, dan pemeriksaan hasil. Urutan detail bergantung pada jenis proyek."
+    },
+    {
+      "type": "accordion-media",
+      "title": "Kontrol Anggaran",
+      "intro": "Baca juga panduan RAB rumah dan biaya bangun rumah di halaman artikel.",
+      "tone": "light",
+      "imageSide": "left",
+      "image": "pembangunan/struktur-bata.jpg",
+      "imageAlt": "Proyek pembangunan rumah oleh kontraktor Inland",
+      "numbered": true,
+      "items": [
+        {
+          "title": "RAB terperinci",
+          "text": "RAB yang terperinci membantu pemilik memahami komponen biaya."
+        },
+        {
+          "title": "Perubahan dicatat",
+          "text": "Perubahan desain atau kondisi tersembunyi di lapangan dapat memengaruhi biaya. Setiap perubahan sebaiknya dicatat dan disetujui sebelum dikerjakan."
         }
       ]
     },
     {
       "type": "cta",
-      "title": "Siap Memulai Proyek Konstruksi?",
-      "text": "Dapatkan rencana kerja dan anggaran yang transparan dari tim kontraktor Inland.",
+      "title": "Bahas Proyek Konstruksi Anda",
+      "text": "Kirim lokasi, foto kondisi bangunan, gambar rencana bila tersedia, dan target pekerjaan. Inland akan membantu membahas kebutuhan survei serta lingkup proyek.",
       "button": {
-        "label": "Konsultasi Sekarang",
+        "label": "Konsultasikan Proyek Anda",
         "href": "#whatsapp"
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Jasa Kontraktor"
 }

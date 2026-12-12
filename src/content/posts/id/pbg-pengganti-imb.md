@@ -3,8 +3,8 @@ translationKey: post-pbg-pengganti-imb
 slug: pbg-pengganti-imb
 title: "PBG Pengganti IMB: Kapan Wajib, Syarat, dan Cara Mengurusnya untuk Rumah"
 seo:
-  title: "PBG Pengganti IMB: Syarat & Cara Mengurus untuk Rumah"
-  description: Apa itu PBG pengganti IMB? Pelajari kapan rumah wajib PBG, syarat dokumen, alur pengajuan lewat SIMBG, dan apakah renovasi rumah perlu PBG.
+  title: "PBG Pengganti IMB: Syarat dan Cara Mengurusnya"
+  description: "Pahami Persetujuan Bangunan Gedung (PBG), kapan diperlukan, dokumen teknis, alur SIMBG, serta kaitannya dengan renovasi rumah."
 excerpt: Sejak berlakunya PP 16/2021, IMB digantikan PBG. Pahami kapan rumah wajib PBG, dokumen yang dibutuhkan, dan alur pengajuannya secara online.
 category: konstruksi
 image: desain-rumah/hero-rumah-2-lantai.jpg

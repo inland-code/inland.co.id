@@ -3,8 +3,8 @@ translationKey: post-biaya-pembersihan-kaca-gedung
 slug: building-window-cleaning-cost
 title: "Building Window Cleaning Cost per m² in 2026 and How Often to Clean"
 seo:
-  title: "Building Window Cleaning Cost per m² (2026)"
-  description: 2026 market ranges for high-rise window cleaning per m² in Greater Jakarta, what drives the price, rope access vs gondola, and how often to clean building glass.
+  title: "Building Glass Cleaning Cost per m²: Price Factors"
+  description: "See what drives building glass cleaning costs: area, height, access, how dirty the glass is, the work method, and service frequency."
 excerpt: How much does it cost to clean a building's glass, and how often should it be done? See 2026 per-m² market ranges in Greater Jakarta, the factors behind the price, and tips for choosing a provider.
 category: maintenance
 image: kaca/hero-pembersihan-kaca.jpg

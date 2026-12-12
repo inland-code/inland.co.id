@@ -3,8 +3,8 @@ translationKey: post-bathroom-leak
 slug: bathroom-leak-seeping-below
 title: "Bathroom Leaking into the Ceiling Below: Causes and Fixes"
 seo:
-  title: "Bathroom Leaking into the Ceiling Below: Fixes"
-  description: "Upstairs bathroom leaking and staining the ceiling below? The main causes: waterproofing, tile grout, pipes, and floor drains, and how to fix each one."
+  title: "Bathroom Leaking to the Floor Below: Causes & Fixes"
+  description: "Upstairs bathroom leaking into the ceiling below? Check waterproofing, grout, pipes, floor drains, and the toilet, and learn how to find the source."
 excerpt: "A stain on the ceiling right below a bathroom almost always means water is escaping. The four main sources and the right order of repair."
 category: maintenance
 image: pembangunan/progres-dinding.jpg

@@ -3,8 +3,8 @@ translationKey: post-cara-memilih-kontraktor-rumah
 slug: how-to-choose-a-home-contractor
 title: "How to Choose a Reliable Home Contractor: 10 Things to Check"
 seo:
-  title: "How to Choose a Reliable Home Contractor: 10 Tips"
-  description: A guide to choosing a reliable home contractor in Indonesia — portfolio, legal standing, cost estimate, contract, payment stages, warranty, and red flags to avoid.
+  title: "How to Choose a Home Contractor: 10 Things to Check"
+  description: "Before choosing a contractor, check their portfolio, legal status, cost plan, specifications, contract, schedule, payments, and communication."
 excerpt: Don't let your home project stall halfway. Here are 10 things to check before hiring a contractor, from portfolio and cost estimate to the contract and progress-based payments.
 category: konstruksi
 image: pembangunan/hero-pengecoran-dak.jpg

@@ -4,8 +4,8 @@
   "template": "service",
   "slugVerified": true,
   "seo": {
-    "title": "Jasa Renovasi Rumah Interior, Eksterior & Struktural",
-    "description": "Jasa renovasi rumah Inland: renovasi interior, fasad, dapur & kamar mandi, penambahan ruang, perbaikan struktur, dan restorasi rumah lama."
+    "title": "Jasa Renovasi Rumah: Interior, Fasad & Struktur | Inland",
+    "description": "Layanan renovasi rumah untuk interior, eksterior, dapur, kamar mandi, penambahan ruang, dan perbaikan bangunan berdasarkan pemeriksaan kondisi."
   },
   "hero": {
     "title": "Jasa Renovasi Rumah oleh Inland",
@@ -48,8 +48,8 @@
           "text": "Dari renovasi ringan, fasad, dapur, hingga penambahan lantai dan perbaikan struktur."
         },
         {
-          "title": "Pekerjaan Tepat Waktu",
-          "text": "Jadwal kerja yang jelas dan pengawasan rutin menjaga renovasi selesai tepat waktu."
+          "title": "Jadwal Kerja Jelas",
+          "text": "Jadwal kerja yang jelas dan pengawasan rutin membantu progres renovasi terpantau."
         }
       ]
     },
@@ -180,5 +180,6 @@
       },
       "tone": "light"
     }
-  ]
+  ],
+  "breadcrumb": "Renovasi Rumah"
 }

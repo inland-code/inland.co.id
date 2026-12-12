@@ -3,8 +3,8 @@ translationKey: post-leaking-roof
 slug: atap-rumah-bocor
 title: "Atap Rumah Bocor: Penyebab, Cara Melacak Sumbernya, dan Cara Memperbaiki"
 seo:
-  title: "Atap Rumah Bocor: Penyebab dan Cara Memperbaikinya"
-  description: "Penyebab atap rumah bocor (genteng, talang, nok, dak), cara melacak sumber bocor yang tersembunyi, langkah perbaikan, dan kapan perlu ganti atap total."
+  title: "Atap Rumah Bocor: Penyebab, Cara Cek & Perbaikan"
+  description: "Atap bocor bisa berasal dari genteng, talang, nok, flashing, atau dak. Pelajari cara melacak sumber dan menentukan perbaikannya."
 excerpt: "Atap bocor jarang berasal dari titik tempat air menetes. Ini penyebab yang paling umum, cara melacak sumbernya, dan kapan cukup diperbaiki atau perlu diganti."
 category: maintenance
 image: about/hero-rumah-klasik.jpg
